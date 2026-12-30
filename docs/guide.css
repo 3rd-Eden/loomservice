@@ -1,0 +1,144 @@
+/* Guide pages share type, navigation and color variables with the library. */
+:root{--body:#c6cede;--raised:#1a2133;--pink:#ff78bb;--ice:#a6cfff}
+body{font-size:17px;line-height:1.55;color:var(--body)}
+main{min-width:0}
+h1,h2,h3{font-weight:650;letter-spacing:-.045em;line-height:1.1;text-wrap:balance;color:var(--paper)}
+h1{letter-spacing:-.055em}
+h1,h2,h3,section,details,[id]{scroll-margin-top:24px}
+strong,b,summary,th,output{color:var(--paper)}
+li::marker,summary::marker{color:var(--pink)}
+summary{cursor:pointer}
+summary:hover{color:var(--pink)}
+small,footer,figcaption,.note,.basis,.notice,.summary,.sub{color:var(--sub)}
+footer{font-size:15px}
+.local-nav{display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap;font-size:15px;margin-bottom:32px;padding:22px 0;border-bottom:1px solid var(--line)}
+.local-nav .eyebrow{margin-right:auto}
+.local-nav a{font-weight:550;text-decoration:none}
+.local-nav a:hover{text-decoration:underline}
+.clamp main,.spring main,.twister main,.tape main,.options main,.study-page{width:min(1360px,100% - var(--side)*2);margin:0 auto 60px;padding:0}
+.tape main{max-width:1180px}
+.study-page{padding-top:48px}
+.study header{border:0;padding:0}
+.study section a{color:inherit;text-decoration:none}
+.study a:hover h2{color:var(--pink)}
+.study header strong,.study small,.options small,.label,.tag,.tape small,.meter span{
+  font:500 12px/1.5 var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--ice)
+}
+
+/* Long assembly notes */
+.manual main{max-width:1240px;padding-block:clamp(35px,4vw,70px) 55px}
+.manual .eyebrow a{color:inherit;text-decoration:none}
+.manual .eyebrow a:hover{color:var(--pink)}
+.manual .eyebrow span{color:var(--hot)}
+.reader{display:grid;grid-template-columns:minmax(0,1fr) clamp(215px,22vw,282px);column-gap:clamp(40px,6vw,92px);align-items:start}
+.reader article{grid-column:1;min-width:0;max-width:880px;overflow-wrap:anywhere;line-height:1.68}
+.reader h1{grid-column:1;font-size:clamp(38px,4.55vw,66px);line-height:1.05;margin:21px 0 25px}
+.reader h2{margin:1.45em 0 .58em;border-top:1px solid var(--line);padding-top:1.15em;font-size:clamp(28px,2.7vw,39px)}
+.reader h3{margin:1.45em 0 .6em;font-size:clamp(22px,2.05vw,29px);letter-spacing:-.032em}
+.reader article>p:first-child{margin-top:0}
+.reader p{margin:1em 0;max-width:82ch}
+.reader article>p:first-child:has(>a:first-child){font-size:15px;line-height:1.8}
+.reader img{display:block;width:100%;height:auto;border-radius:8px;margin:26px 0;border:1px solid var(--line);background:var(--panel)}
+.reader img[src="Fit.gif"]{max-width:384px;margin-inline:auto}
+.reader p:has(>img){max-width:none}
+.reader article ol,.reader article ul{padding-left:1.45em}
+.reader article li{padding-left:.3em;margin:.68em 0}
+.reader li::marker{font:500 .9em var(--mono)}
+.reader code{font:500 .88em var(--mono);padding:.12em .35em;color:#e0e9ff;background:var(--raised);border-radius:4px}
+.reader table{display:block;max-width:100%;overflow:auto;border-radius:8px;border:1px solid var(--line);margin:24px 0}
+table{border-collapse:collapse;font-size:15px;line-height:1.5;background:var(--panel)}
+th,td{font-variant-numeric:tabular-nums;vertical-align:top;padding:13px 15px;border-bottom:1px solid var(--line);text-align:left;overflow-wrap:normal;min-width:92px}
+th{background:#1b2337;color:#e0eaff}
+tbody tr:nth-child(even){background:#131926}
+tbody tr:last-child td{border-bottom:0}
+.contents{grid-column:2;grid-row:1/3;position:sticky;top:24px;margin-top:27px;border-top:1px solid var(--line);padding:20px 0;max-height:calc(100dvh - 48px);overflow:auto;font-size:15px}
+.contents summary{font:500 12px var(--mono);letter-spacing:.1em;color:var(--ice);text-transform:uppercase}
+.contents ol{margin:15px 0 18px;padding-left:23px}
+.contents li{padding-left:5px;margin:10px 0}
+.contents li::marker{font-size:12px}
+.contents a{color:var(--body);text-decoration:none}
+.contents>a{display:block;border-top:1px solid var(--line);padding-top:16px;color:var(--ice)}
+.contents a:hover{color:var(--pink)}
+.manual footer{display:flex;align-items:center;gap:14px 28px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:42px;padding-top:26px}
+.manual footer a:last-child{margin-left:auto}
+
+/* Controls and visual feedback for the interactive fixtures. */
+button,select,input{font-family:inherit;font-size:inherit;color:var(--paper);accent-color:var(--hot)}
+button,select,.jump,.downloads a,.tape article a{background:var(--raised);border:1px solid #3c465e;border-radius:6px;color:var(--paper);font-weight:600;cursor:pointer}
+button:enabled:hover,.jump:hover,.downloads a:hover,.tape article a:hover{background:#283553;border-color:var(--blue)}
+button[aria-pressed=true],button[aria-pressed=true]:enabled:hover,.downloads a:first-child,.jump,.tape article a:first-of-type{background:var(--blue);color:#071124;border-color:transparent}
+button.action,.controls .play,.downloads a:first-child:hover,.jump:hover,.tape article a:first-of-type:hover{background:var(--hot);color:#140a14;border-color:transparent}
+button.action:enabled:hover,.controls .play:enabled:hover{color:#140a14;background:#ff85c3}
+input[type=number]{background:var(--bg);color:var(--paper);border-color:#495475}
+:is(.clamp,.options,.tape) article,.clamp aside,.spring :is(figure,.card,.wide,.tool),.viewer,.box,.kit,.calc,.tape header,.tape details,dialog{
+  background:var(--panel);border:1px solid var(--line);border-radius:9px
+}
+.clamp #stage,.twister .scene,.drawing{border-radius:8px;background:radial-gradient(#8797df2b 1px,transparent 1.3px) center/20px 20px,radial-gradient(ellipse at 42% 38%,#232c45,#0a0d19 91%)}
+.clamp #stage{border:1px solid var(--line)}
+.clamp #status{font:500 13px var(--mono);color:var(--ice)}
+.stage,#cut,#fallback,.tape header img,.options #twist img{background:#0b0f1b}
+.clamp .tools button{background:#10141fea}
+.clamp #tip,.workflow small,.ticks,.inputs label,.kit .label,#speed,.meter span,.twister #hint{color:var(--sub)}
+.twister .stats strong{color:var(--paper)}
+.twister .stats #state,.steps button[aria-current=true]{color:var(--pink)}
+.workflow button{background:transparent;border-color:transparent}
+.workflow button:hover{background:var(--raised);border-color:#505f83}
+.workflow button[aria-pressed=true],.workflow button[aria-pressed=true]:hover{background:#1c2845;border-color:#4466a0;color:var(--paper)}
+.workflow b{background:#293044}
+.workflow button[aria-pressed=true] b{color:#09101f;background:var(--blue)}
+.results{background:#172748;color:#d4e5ff}
+.results.warn{background:#34182b;color:#ffd2e8}
+.results .read strong{color:var(--ice)}
+.results.warn .read strong{color:var(--pink)}
+.spring .steps button{border:0;background:transparent}
+.spring .wide .card{border:0}
+.kit svg{background:#273454}
+.tape aside,.spring aside,.twister .wide{padding:16px 21px;background:#231323;border-left:4px solid var(--hot);color:#f5ddee}
+.tape .step small,.options .copy small{color:var(--pink)}
+.tape article a{font-size:15px}
+.tape header p{color:var(--body)}
+.tape .note,.tape footer{color:var(--sub)}
+.options article>a::after{background:#080b17cc;color:var(--paper)}
+.options article>a:hover::after{background:#8c1f59}
+.options dialog{color:var(--body)}
+.options dialog::backdrop{background:#050610ed}
+@media(min-width:981px){
+  .options:has(#sheet:target) .mast,#sheet:target .local-nav{display:none}
+}
+@media(max-width:980px){
+  .reader{display:block}
+  .reader article{max-width:none}
+  .contents{position:static;max-height:none;overflow:visible;margin:0 0 18px;padding:13px 0;border-bottom:1px solid var(--line)}
+  .contents>a{display:none}
+  .contents ol{margin-bottom:0}
+  .local-nav{gap:9px 17px;margin-bottom:24px}
+  .local-nav .eyebrow{width:100%;margin-bottom:5px}
+}
+@media(max-width:730px){
+  body{font-size:16px}
+  .reader h1{font-size:clamp(32px,8.7vw,44px);margin:17px 0 20px}
+  .reader img{margin:20px 0}
+  .manual .eyebrow,.local-nav .eyebrow{font-size:11px;gap:10px;letter-spacing:.075em}
+  .manual footer a:last-child{margin-left:0}
+  .local-nav{font-size:14px}
+  .clamp main,.spring main,.twister main,.tape main,.options main{width:calc(100% - 32px)}
+  th,td{font-size:14px;padding:10px}
+  .spring table{display:block;max-width:100%;overflow-x:auto}
+}
+@media print{
+  :root{color-scheme:light;--bg:white;--line:#aaa;--panel:white;--sub:#333;--body:#181818;--paper:#000;--raised:#eee;--pink:#222;--ice:#222;--hot:#444}
+  body{font:10.5pt/1.4 Arial,sans-serif}
+  body,main,main *:not(svg,svg *){background:white!important;color:black!important;text-shadow:none!important}
+  .local-nav,.eyebrow,.contents,footer,.tools,.tabs,button,dialog,.spring .control{display:none!important}
+  .manual main,body main,.study-page{padding:0!important;margin:0!important;width:100%!important}
+  .reader,.wrap,.spring .tool{display:block}
+  .tape :is(header,.step,.grid){display:block}
+  .reader h1{font-size:24pt}.reader h2{font-size:17pt}.reader h3{font-size:13pt}
+  .reader article,.reader p{max-width:none;line-height:1.45}
+  .reader table,.spring table{display:table;overflow:visible;width:100%}
+  th,td{min-width:0;overflow-wrap:anywhere;padding:4px;font-size:9pt}
+  h1,h2,h3{break-after:avoid}
+  tr,img,figure,.kit,.reader p:has(>img){break-inside:avoid}
+  main img{max-height:42vh;object-fit:contain}
+  .spring .drawing,#stage{background:#14192b!important}
+}

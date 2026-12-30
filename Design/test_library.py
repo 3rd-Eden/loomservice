@@ -41,7 +41,7 @@ class Links(HTMLParser):
 def links():
     files = [
         *SITE.rglob("*.html"),
-        SITE / "library.css",
+        *SITE.glob("*.css"),
         *SITE.rglob("*.md"),
         ROOT / "Design/README.md",
         ROOT / "README.md",
@@ -56,6 +56,22 @@ def links():
         text = path.read_text()
         if path.suffix == ".html":
             page.feed(text)
+            if path.is_relative_to(SITE):
+                assert {"menu", "links"} <= page.ids, path
+                assert text.count('aria-label="Main"') == 1, path
+                assert not re.search(r"{{(site|navigation|heading|sections|root)}}", text), path
+                assets = {"site.css", "navigation.js"}
+                if path.is_relative_to(GUIDES):
+                    assets.add("guide.css")
+                    assert 'aria-current="location"' in text, path
+                if path.name == "Use.html":
+                    assets.add("tape.css")
+                if path == SITE / "index.html":
+                    assets.update({"library.css", "library.js"})
+                prefix = "../" * len(path.parent.relative_to(SITE).parts)
+                for asset in assets:
+                    version = hashlib.sha256((SITE / asset).read_bytes()).hexdigest()[:12]
+                    assert f"{prefix}{asset}?v={version}" in page.urls, (path, asset)
             page.urls += re.findall(r'url\(([^()]+\.woff2)\)', text)
         elif path.suffix == ".css":
             page.urls = re.findall(r'url\(([^()]+)\)', text)
@@ -77,6 +93,7 @@ def links():
     for target, fragment in links:
         if fragment and target in content:
             assert fragment in content[target].ids, (target, fragment)
+    assert "#prepare-the-board" in content[GUIDES / "Loom/START-guide.html"].urls
     shown = content[GUIDES / "Loom/Hold.html"].views
     assert set(shown) == {"Hold_trial", "Hold_pair", "Branch_set", "Braid_guides"}
     recipes = json.loads((ROOT / "manifest.json").read_text())["plates"]
@@ -85,9 +102,6 @@ def links():
     for plate, items in (shown | twister).items():
         assert items == recipes[plate]["parts"], (plate, items)
     start = set(content[SITE / "index.html"].urls)
-    for asset in ("library.css", "library.js"):
-        version = hashlib.sha256((SITE / asset).read_bytes()).hexdigest()[:12]
-        assert f"{asset}?v={version}" in start
     for folder in ("Print", "Parts"):
         for p in (SITE / folder).iterdir():
             if p.suffix in {".stl", ".3mf"}:

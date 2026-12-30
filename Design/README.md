@@ -147,7 +147,7 @@ Use [the guide](../docs/Guides/Tape/Use.html) for the assembly sequence. The two
 .venv/bin/python -B Design/publish_tools.py Tape
 ```
 
-Update [Tape.md](../docs/Guides/Tape.md) and [Use.html](../docs/Guides/Tape/Use.html) if the fit, operating sequence or slice estimates change. The build does not overwrite these instructions. Repeat the physical checks after a change in material or geometry.
+Update [Tape.md](../docs/Guides/Tape.md) and [the tape press template](pages/Guides/Tape/Use.html) if the fit, operating sequence or slice estimates change. The build publishes both guides. Repeat the physical checks after a change in material or geometry.
 
 ### Refresh the pull-down cutter
 
@@ -160,7 +160,13 @@ The [one-hand guide](../docs/Guides/Pull/Use.html) is separate from the button p
 .venv/bin/python -B Design/publish_tools.py Pull
 ```
 
-Review the pictures before publication. Update the assembly steps and estimates in Guides/Pull/Use.html when the design changes. The modeled strip bends at the edge. The post-cut view shows the cut strip after you place it on the rest. The model cannot predict adhesion, tear force or blade safety.
+Review the pictures before publication. Update the assembly steps and estimates in [the cutter template](pages/Guides/Pull/Use.html) when the design changes. The modeled strip bends at the edge. The post-cut view shows the cut strip after you place it on the rest. The model cannot predict adhesion, tear force or blade safety.
+
+## Maintain the site
+
+All pages use [one header](navigation.html), [shared styles](../docs/site.css) and [the same menu](../docs/navigation.js). Change [the guide styles](../docs/guide.css) for screen and print layouts. Use [the tape styles](../docs/tape.css) for the two tape cutters.
+
+Edit the assembly notes in `docs/Guides/*.md` and its subfolders. The [guide template](guide_page.html) uses the section headings for its index. Edit the clamp, spring jaw and twister views in `viewer.html`, `hold_view.html` and `pair_view.html`. Edit the other HTML sources in [pages](pages/). Run `./Rebuild.command` to publish the templates to `docs/`. The builder updates the asset URLs when the styles or scripts change.
 
 ## Maintain the library artwork
 

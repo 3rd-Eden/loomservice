@@ -5,14 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Loom Service · Pull-down tape cutter · Beta C45PRO DW</title>
 <link rel="icon" href="../../loom.svg" type="image/svg+xml">
-<style>
-*{box-sizing:border-box}body{margin:0;background:#f4f3ef;color:#19272e;font:16px/1.53 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1180px;margin:auto;padding:0 3vw 60px}a{color:#8e360e;text-underline-offset:3px}nav{display:flex;align-items:center;gap:12px 23px;flex-wrap:wrap;padding:22px 0;font-size:14px}nav b{margin-right:auto}header{background:#1c2b33;color:#fff;display:grid;grid-template-columns:45% 55%;border-radius:18px;overflow:hidden}header div{padding:clamp(20px,3vw,40px);align-self:center}h1,h2,h3{letter-spacing:-.03em;line-height:1.13;margin:0 0 .45em}h1{font-size:clamp(35px,4vw,55px)}h2{font-size:clamp(25px,3vw,35px)}h3{font-size:21px}p{margin:.65em 0}img{width:100%;display:block}header img{height:100%;object-fit:contain;background:#26353d}header p{color:#e1e9ed}small{display:block;color:#ffab65;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}aside{padding:14px 20px;margin:17px 0;background:#ffe8ce;border-left:5px solid #d55911;border-radius:4px}section{margin:34px 0}article{background:white;border:1px solid #dadbd8;border-radius:14px;padding:20px;min-width:0}section.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:15px 0}.step{display:grid;grid-template-columns:46% 1fr;gap:3vw;padding:26px 0;align-items:center;border-top:1px solid #d3d5d4;margin:0}.step>a img,.wide{border-radius:12px}.step small{color:#a04010}ol{margin:0;padding-left:22px}li{margin:8px 0}article a{display:inline-block;background:#22363e;color:white;font-size:14px;font-weight:bold;border-radius:6px;padding:8px 12px;text-decoration:none;margin:7px 5px 0 0}article a:first-of-type{background:#ad420b}article a:hover{background:#4b6067}.note,footer{font-size:14px;color:#42505a}details{border:1px solid #d3d5d4;border-radius:10px;padding:14px 18px;margin:20px 0}summary{cursor:pointer;font-weight:650}footer{margin-top:24px;border-top:1px solid #d3d5d4;padding-top:15px}.wide{margin:18px 0}strong{font-weight:680}
-@media(max-width:850px){header,.step,section.grid{grid-template-columns:1fr}header img{height:auto}.step{gap:16px}.step>a{order:2}main{padding:0 16px 30px}nav b{width:100%}}
-@media print{body{background:white;font-size:10pt}nav,article a{display:none}header,section,.step,aside{break-inside:avoid}header,header p,small{color:black}header img{height:auto}article{padding:8px}.step{padding:14px 0}.wide{width:78%}}
-</style>
+<link rel="stylesheet" href="../../site.css?v=5195a791abb9">
+<script defer src="../../navigation.js?v=9e30d10e3550"></script>
+<link rel="stylesheet" href="../../tape.css?v=7ec34eb94af6">
+<link rel="stylesheet" href="../../guide.css?v=8c0884611931">
+<meta name="theme-color" content="#070910">
+
 </head>
-<body><main>
-<nav><b>Beta C45PRO DW &nbsp; / &nbsp; Wiring bench</b><a href="../../index.html#pull">Print library</a><a href="../Tape/Use.html">Button press</a><a href="#motion">Cut tape</a><a href="#park">After the cut</a><a href="#setup">Assemble</a><a href="#service">Change the blade</a></nav>
+<body class="tape">
+<div class="mast">
+<nav class="bound" aria-label="Main">
+<a href="../../index.html" class="signature"><img src="../../brand/logo.svg" width="720" height="196" alt="Loom Service"></a>
+<button id="menu" aria-expanded="false" aria-controls="links">Menu <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 7H22M2 16H22"/></svg></button>
+<div id="links"><a href="../../index.html#setup">How it works</a><a href="../../index.html#first-mount">First print</a><a href="../../index.html#plates">Print library</a><a href="../../index.html#guides" aria-current="location">Build guides</a></div>
+<a class="git" href="https://github.com/3rd-Eden/loomservice"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.82-.25.82-.57v-2.24c-3.34.72-4.04-1.42-4.04-1.42-.55-1.4-1.34-1.77-1.34-1.77-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.3 3.49 1 .11-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.66 11.66 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.22v3.32c0 .32.22.68.83.57A12 12 0 0 0 12 .5Z"/></svg>GitHub <span aria-hidden="true">↗</span></a>
+</nav>
+</div>
+<main>
+<div class="local-nav"><span class="eyebrow"><i></i>Beta C45PRO DW</span><a href="../../index.html#pull">Cutter plates</a><a href="../Tape/Use.html">Button press</a><a href="#motion">Cut tape</a><a href="#park">After the cut</a><a href="#setup">Assemble</a><a href="#service">Change the blade</a></div>
 <header><div><small>One hand &nbsp; / &nbsp; 5, 10 and 19 mm tape</small><h1>Pull-down cutter</h1><p>Keep one hand on the loom. Guide the tape into the flared opening and pull down. Use the cut strip straight away or press one end onto the sloped rest on the right.</p></div><a href="PullFeed.png"><img src="PullFeed.png" alt="The blue tape feeds from the roll on the left. The free end angles down on the right."></a></header>
 <aside><strong>Test with the blunt insert first.</strong> The fixed blade stays in the tape path. Keep your fingers, wires and the loom outside the slot. These are CAD views. The guard, grip, wall loads and cuts still need a physical test.</aside>
 <section class="grid">

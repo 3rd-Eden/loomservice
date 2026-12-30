@@ -1,20 +1,6 @@
 'use strict';
 
-const menu = document.getElementById('menu');
 const links = document.getElementById('links');
-function showMenu(open) {
-  menu.setAttribute('aria-expanded', String(open));
-  links.classList.toggle('open', open);
-}
-menu.addEventListener('click', () => showMenu(!links.classList.contains('open')));
-links.addEventListener('click', () => showMenu(false));
-document.addEventListener('keydown', function dismissMenu(event) {
-  if (event.key === 'Escape' && links.classList.contains('open')) {
-    showMenu(false);
-    menu.focus();
-  }
-});
-
 const shots = document.querySelectorAll('.shots img');
 const captions = document.querySelectorAll('.caption a');
 let current = 0;
@@ -110,7 +96,6 @@ const main = document.querySelector('main');
 main.tabIndex = -1;
 document.querySelector('.skip').addEventListener('click', function skipNavigation(event) {
   event.preventDefault();
-  showMenu(false);
   main.focus({ preventScroll: true });
   main.scrollIntoView();
 });
@@ -120,7 +105,6 @@ function reveal() {
   for (const item of pages) item.hidden = item !== page;
   document.title =
     page === pages[0] ? homeTitle : `${page.querySelector('h2').textContent.slice(0, -1)} · Loom Service`;
-  showMenu(false);
   const route = target?.closest('#setup');
   const section = page.id || route?.id || target?.id;
   for (const link of links.querySelectorAll('a')) {

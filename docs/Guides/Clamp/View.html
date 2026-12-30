@@ -3,29 +3,64 @@
 <title>Loom Service · Connector clamp • Beta C45PRO</title>
 <link rel="icon" href="../../loom.svg" type="image/svg+xml">
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f4f3ef;color:#192429;font:16px/1.45 system-ui,sans-serif}
-main{width:min(1360px,96%);margin:0 auto 42px}a{color:#81350e;text-underline-offset:3px}h1{font-size:clamp(28px,4vw,47px);letter-spacing:-.05em;line-height:1.04;margin:6px 0 20px}
-nav,.tabs,.row,.tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}nav{justify-content:space-between;margin:22px 0}
-nav strong{font-size:12px;letter-spacing:2px}.wrap{display:grid;grid-template-columns:minmax(0,1fr) 325px;gap:16px;margin-top:12px}
-button,select{font:inherit;font-weight:600;cursor:pointer;background:white;border:1px solid #c9ced0;border-radius:8px;padding:10px 14px;color:#213033}
-button:disabled{opacity:.42;cursor:default}button:not(:disabled):hover{border-color:#b14d17}button[aria-pressed=true],.action{color:white;background:#202e34;border-color:#202e34}
-select{max-width:100%;width:100%;font-size:15px}aside{padding:21px;background:white;border-radius:14px}p{margin:8px 0 16px}
-#stage{min-width:0;position:relative;overflow:hidden;border-radius:15px;background:radial-gradient(ellipse at 42% 38%,#36454b,#121b20 91%);height:clamp(530px,68vh,880px)}
-canvas{height:100%;width:100%;display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
-.tools{position:absolute;bottom:12px;right:12px}.tools button{background:#1b262ddd;border-color:#62757d;color:#fff;padding:6px 11px;font-size:15px}
-#status{position:absolute;top:15px;left:15px;letter-spacing:.04em;font:600 14px ui-monospace,monospace;color:#f4f5f2;pointer-events:none}
-.tag{display:block;color:#a33d0e;font-size:12px;letter-spacing:.12em;font-weight:760;text-transform:uppercase}
-h2{font-size:22px;letter-spacing:-.03em;line-height:1.16;margin:.3em 0}.row{justify-content:space-between}
-input[type=range]{width:100%;accent-color:#ba4d14;margin:12px 0}output{font-variant-numeric:tabular-nums;font-weight:650}
-#pull{min-width:100%;margin:12px 0}#pull[aria-pressed=true]{background:#98400e}
-small{display:block;color:#505f64;margin:8px 0 14px}hr{border:none;border-bottom:1px solid #dfe3e4;margin:16px 0}
-#tip{margin-top:0;font-size:15px}#fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#162024}
-[hidden]{display:none!important}.summary{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px;color:#43535a;margin-top:14px}
-@media(max-width:850px){.wrap{grid-template-columns:1fr}#stage{height:clamp(316px,48vh,560px)}.tabs button{flex:1;padding:9px 5px;font-size:14px}nav{margin:14px 0}.tools{gap:4px;bottom:6px;right:6px}aside{padding:16px}#status{font-size:12px}main{width:94%}#tip{margin-bottom:8px}}
-#animate,#section{width:100%;margin:12px 0 0}.stepper .row button{font-size:15px;padding:8px 11px}#partText{min-height:5.4em;font-size:16px}#motionLegend{margin-top:16px}#note{margin-top:15px;font-size:15px}#pull:disabled{opacity:.55}.stepper{border-top:1px solid #e1e4e6;padding-top:16px}
-</style></head>
-<body><main>
-<nav><strong>BETA C45PRO &nbsp; / &nbsp; FIXTURES</strong><a href="../../index.html#clamp">Back to print plates</a></nav>
+main{width:min(1360px,96%);margin:0 auto 42px}
+h1{font-size:clamp(28px,4vw,47px);letter-spacing:-.05em;line-height:1.04;margin:6px 0 20px}
+.tabs,.row,.tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 325px;gap:16px;margin-top:12px}
+button,select{font-weight:600;cursor:pointer;border:1px solid var(--line);border-radius:8px;padding:10px 14px}
+button:disabled{opacity:.42;cursor:default}
+select{max-width:100%;width:100%;font-size:15px}
+aside{padding:21px;border-radius:14px}
+p{margin:8px 0 16px}
+#stage{min-width:0;position:relative;overflow:hidden;border-radius:15px;height:clamp(530px,68vh,880px)}
+canvas{height:100%;width:100%;display:block;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+.tools{position:absolute;bottom:12px;right:12px}
+.tools button{padding:6px 11px;font-size:15px}
+#status{position:absolute;top:15px;left:15px;letter-spacing:.04em;font-size:14px;pointer-events:none}
+.tag{display:block;font-size:12px;letter-spacing:.12em;font-weight:760;text-transform:uppercase}
+h2{font-size:22px;letter-spacing:-.03em;line-height:1.16;margin:.3em 0}
+.row{justify-content:space-between}
+input[type=range]{width:100%;margin:12px 0}
+output{font-variant-numeric:tabular-nums;font-weight:650}
+#pull{min-width:100%;margin:12px 0}
+small{display:block;margin:8px 0 14px}
+hr{border:none;border-bottom:1px solid var(--line);margin:16px 0}
+#tip{margin-top:0;font-size:15px}
+#fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.summary{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px;margin-top:14px}
+@media(max-width:850px){.wrap{grid-template-columns:1fr}
+#stage{height:clamp(316px,48vh,560px)}
+.tabs button{flex:1;padding:9px 5px;font-size:14px}
+.tools{gap:4px;bottom:6px;right:6px}
+aside{padding:16px}
+#status{font-size:12px}
+main{width:94%}
+#tip{margin-bottom:8px}
+}#animate,#section{width:100%;margin:12px 0 0}
+.stepper .row button{font-size:15px;padding:8px 11px}
+#partText{min-height:5.4em;font-size:16px}
+#motionLegend{margin-top:16px}
+#note{margin-top:15px;font-size:15px}
+#pull:disabled{opacity:.55}
+.stepper{border-top:1px solid var(--line);padding-top:16px}
+</style>
+<link rel="stylesheet" href="../../site.css?v=5195a791abb9">
+<script defer src="../../navigation.js?v=9e30d10e3550"></script>
+<link rel="stylesheet" href="../../guide.css?v=8c0884611931">
+<meta name="theme-color" content="#070910">
+</head>
+<body class="clamp">
+<div class="mast">
+<nav class="bound" aria-label="Main">
+<a href="../../index.html" class="signature"><img src="../../brand/logo.svg" width="720" height="196" alt="Loom Service"></a>
+<button id="menu" aria-expanded="false" aria-controls="links">Menu <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 7H22M2 16H22"/></svg></button>
+<div id="links"><a href="../../index.html#setup">How it works</a><a href="../../index.html#first-mount">First print</a><a href="../../index.html#plates">Print library</a><a href="../../index.html#guides" aria-current="location">Build guides</a></div>
+<a class="git" href="https://github.com/3rd-Eden/loomservice"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.82-.25.82-.57v-2.24c-3.34.72-4.04-1.42-4.04-1.42-.55-1.4-1.34-1.77-1.34-1.77-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.3 3.49 1 .11-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.66 11.66 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.22v3.32c0 .32.22.68.83.57A12 12 0 0 0 12 .5Z"/></svg>GitHub <span aria-hidden="true">↗</span></a>
+</nav>
+</div>
+<main>
+<div class="local-nav"><span class="eyebrow"><i></i>Beta C45PRO DW</span><a href="../../index.html#clamp">Clamp plates</a></div>
 <h1>Connector clamp</h1>
 <div class="tabs" role="group" aria-label="View"><button data-mode="use" aria-pressed="true">In use</button><button data-mode="parts">Spindle</button><button data-mode="arm">Thread</button><button data-mode="toe">Pad</button></div>
 <div class="wrap">

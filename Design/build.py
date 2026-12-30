@@ -9,7 +9,7 @@ import rectpack as rp
 import fork_view, named_plate, viewer, sections, hold_view, pair_view, recesses
 from catalog import components, plates
 from guide import page
-from guide_pages import publish_guides
+from guide_pages import publish_pages
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -137,16 +137,13 @@ def generate(stage):
             plate_views[name] = hold_view.plate(name, items, dims)
         print(name, len(items), dims, flush=True)
     (dest / "index.html").write_text(page(details, models))
-    view = dest / "Guides/Clamp/View.html"
-    view.parent.mkdir(parents=True, exist_ok=True)
-    view.write_text(viewer.page())
-    diagram = dest / "Guides/Loom/Use.svg"
-    diagram.parent.mkdir(parents=True, exist_ok=True)
-    diagram.write_text(sections.svg())
-    (diagram.parent / "Hold.html").write_text(hold_view.page(plate_views))
-    (diagram.parent / "Twist.html").write_text(pair_view.page(plate_views))
+    publish_pages(dest, {
+        Path("Guides/Clamp/View.html"): viewer.page(),
+        Path("Guides/Loom/Hold.html"): hold_view.page(plate_views),
+        Path("Guides/Loom/Twist.html"): pair_view.page(plate_views),
+    })
+    (dest / "Guides/Loom/Use.svg").write_text(sections.svg())
     fork_view.publish(dest / "Guides/Forks")
-    publish_guides(ROOT / "docs" / "Guides", dest / "Guides")
     files = {
         str(f.relative_to(stage)): digest(f)
         for f in sorted(stage.rglob("*"))

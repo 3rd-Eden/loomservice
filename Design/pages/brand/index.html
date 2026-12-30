@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loom Service · Logos and artwork</title>
+<meta name="description" content="Download the Loom Service logo in color or one ink, the six-wire symbol and the wiring illustration.">
+<link rel="icon" href="../loom.svg" type="image/svg+xml">
+<style>
+
+main{width:min(94%,1060px);margin:auto;padding:20px 10px 56px}
+main nav,footer,.links,figcaption{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+main nav,footer,figcaption{justify-content:space-between}
+
+a:focus-visible{outline:2px solid #ff77bd;outline-offset:4px}
+main nav{border-bottom:1px solid #343665;padding:6px 0 18px;font-size:15px}
+h1{font-size:clamp(36px,5vw,58px);letter-spacing:-.05em;line-height:1.04;margin:44px 0 14px}
+p{color:#c6cce3;max-width:71ch}
+section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:28px 0}
+figure{margin:0}
+.panel{display:grid;place-items:center;aspect-ratio:2.16;border-radius:6px;border:1px solid #343665}
+.panel img{width:80%;max-height:100%}.light{background:#f5f6ff}
+.symbol img{width:28%}
+figcaption{padding:12px 0;font-size:15px}
+.colors{display:flex;flex-wrap:wrap;gap:14px 28px;font:14px ui-monospace,Menlo,monospace}
+.colors span{display:flex;align-items:center;gap:10px}
+.colors span::before{content:'';background:var(--ink);height:22px;width:22px;box-shadow:0 0 0 1px #ffffff42 inset}
+footer{padding-top:18px;border-top:1px solid #343665;font-size:14px;margin-top:30px}
+@media(max-width:700px){section{grid-template-columns:1fr;gap:15px}h1{margin-top:30px}}
+
+</style>
+{{site}}
+</head>
+<body class="artwork">
+{{navigation}}
+<main>
+<nav aria-label="Logo downloads"><div class="eyebrow"><i></i>Brand assets</div><a href="../Guides/Loom/START-guide.html">See the six-wire layout →</a></nav>
+<h1>Loom Service logos</h1>
+<p>Six wires leave the connector. The magenta pair turns over the round former. The four blue leads run through the comb. The split stays visible in one color.</p>
+<section aria-label="Logo downloads">
+<figure><div class="panel"><img src="logo.svg" alt="Loom Service with a magenta and blue six-wire split"></div>
+<figcaption><strong>For dark surfaces</strong><span class="links"><a download href="logo.svg">SVG ↓</a><a download href="logo.png">PNG ↓</a></span></figcaption></figure>
+<figure><div class="panel light"><img src="logo-ink.svg" alt="One-color Loom Service logo"></div>
+<figcaption><strong>For light surfaces</strong><span class="links"><a download href="logo-ink.svg">SVG ↓</a><a download href="logo-ink.png">PNG ↓</a></span></figcaption></figure>
+<figure><div class="panel symbol"><img src="signal.svg" alt="Two leads above and four below"></div>
+<figcaption><strong>Symbol</strong><span class="links"><a download href="signal.svg">Color ↓</a><a download href="split.svg">One ink ↓</a></span></figcaption></figure>
+<figure><div class="panel"><img src="route.svg" alt="Diagram of the harness split"></div>
+<figcaption><strong>Artwork</strong><span class="links"><a download href="route.svg">Diagram ↓</a><a download href="cover.png">Cover ↓</a></span></figcaption></figure>
+</section>
+<div class="colors"><span style="--ink:#ff389e">#FF389E</span><span style="--ink:#439bff">#439BFF</span><span style="--ink:#09091a">#09091A</span><span style="--ink:#f5f6ff">#F5F6FF</span></div>
+<p>The SVGs use paths. The PNG logos have transparent backgrounds. Use your own filament colors for the prints.</p>
+<footer><span>© 2026 Loom Service contributors · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span><a href="https://github.com/3rd-Eden/loomservice/blob/main/LICENSE.md">How to give credit →</a></footer>
+</main></body></html>

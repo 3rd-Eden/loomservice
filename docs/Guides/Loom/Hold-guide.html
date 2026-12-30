@@ -3,25 +3,29 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Spring hold-down and braid guides · Loom Service</title>
 <link rel="icon" href="../../loom.svg" type="image/svg+xml">
-<style>
-@font-face{font-family:Space;src:url(../../fonts/SpaceGrotesk.woff2) format("woff2");font-weight:300 700;font-display:swap}
-*{box-sizing:border-box}body{margin:0;color:#181d30;background:#eef1f8;font:17px/1.58 system-ui,sans-serif}
-nav{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;background:#070910;padding:17px max(5vw,calc((100vw - 900px)/2))}
-nav a:hover{color:#ff83c4}nav a{font-size:15px;color:#fff;text-decoration:none}nav a:first-child{font-size:19px;font-weight:750;display:flex;gap:10px;align-items:center}
-nav,h1,h2,h3{font-family:Space,system-ui,sans-serif}nav img{width:134px;height:auto}a{color:#1746ab;text-underline-offset:3px}a:hover{color:#ad146f}
-main{width:min(960px,100%);margin:28px auto 60px;padding:clamp(18px,4vw,48px);background:white;border-radius:8px;overflow-wrap:anywhere}
-h1,h2,h3{letter-spacing:-.03em;line-height:1.15;scroll-margin-top:16px}
-h1{font-size:clamp(32px,5vw,48px);margin:0 0 16px}h2{border-top:1px solid #e0e4ef;margin-top:1.5em;padding-top:1em}
-main img{display:block;width:100%;height:auto;border-radius:10px}main img[src="Fit.gif"]{max-width:384px;margin:0 auto}
-table{border-collapse:collapse;display:block;overflow-x:auto;font-size:15px}
-th,td{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid #dee2f1;min-width:94px;overflow-wrap:normal}
-th{background:#e8edfb}tr:nth-child(even){background:#f7f8fc}ul,ol{padding-left:1.4em}li{margin:7px 0}
-footer{padding-top:20px;margin-top:32px;border-top:1px solid #dee2f1}a:focus-visible{outline:3px solid #ed278d;outline-offset:3px}
-@media(max-width:600px){main{margin:0;border-radius:0}body{font-size:16px}nav a{font-size:14px}nav img{width:120px}}
-@media print{body{background:white}nav,footer{display:none}table{font-size:11px;overflow:visible}main{padding:0}tr,img{break-inside:avoid}}
-</style></head>
-<body><nav><a href="../../index.html"><img src="../../brand/logo.svg" width="720" height="196" alt="Loom Service"></a><a href="../../index.html#plates">Choose a plate →</a></nav>
-<main><h1 id="spring-hold-down-and-braid-guides">Spring hold-down and braid guides</h1>
+<link rel="stylesheet" href="../../site.css?v=5195a791abb9">
+<script defer src="../../navigation.js?v=9e30d10e3550"></script>
+<link rel="stylesheet" href="../../guide.css?v=8c0884611931">
+<meta name="theme-color" content="#070910">
+</head>
+<body class="manual" id="top">
+<a class="skip" href="#content">Skip to content</a>
+<div class="mast">
+<nav class="bound" aria-label="Main">
+<a href="../../index.html" class="signature"><img src="../../brand/logo.svg" width="720" height="196" alt="Loom Service"></a>
+<button id="menu" aria-expanded="false" aria-controls="links">Menu <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 7H22M2 16H22"/></svg></button>
+<div id="links"><a href="../../index.html#setup">How it works</a><a href="../../index.html#first-mount">First print</a><a href="../../index.html#plates">Print library</a><a href="../../index.html#guides" aria-current="location">Build guides</a></div>
+<a class="git" href="https://github.com/3rd-Eden/loomservice"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.82-.25.82-.57v-2.24c-3.34.72-4.04-1.42-4.04-1.42-.55-1.4-1.34-1.77-1.34-1.77-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.3 3.49 1 .11-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.66 11.66 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.22v3.32c0 .32.22.68.83.57A12 12 0 0 0 12 .5Z"/></svg>GitHub <span aria-hidden="true">↗</span></a>
+</nav>
+</div>
+<main id="content" class="bound">
+<div class="eyebrow"><i></i><a href="../../index.html#guides">Build guides</a><span>/</span> Beta C45PRO DW</div>
+<div class="reader">
+<h1 id="spring-hold-down-and-braid-guides">Spring hold-down and braid guides</h1>
+<aside class="contents" aria-label="On this page">
+<details open><summary>On this page</summary><ol><li><a href="#choose-one-plate">Choose one plate</a></li><li><a href="#print-and-inspect">Print and inspect</a></li><li><a href="#fit-the-jaw-from-the-front">Fit the jaw from the front</a></li><li><a href="#choose-the-braid-guide">Choose the braid guide</a></li><li><a href="#before-you-print-more">Before you print more</a></li></ol></details>
+<a href="#top">Back to top ↑</a></aside>
+<article>
 <p><a href="Hold.html">Move the jaw and wire</a> · <a href="../../index.html#wrapping">Print library</a> · <a href="Checks-guide.html">Checks and slice estimates</a> · <a href="../Concept/Options.html">Five concept renders</a></p>
 <p>Use the jaw to hold a small branch while you put tape around the split. Use the two loose guides to put expandable braid over wire ends before you fit the terminals. These parts are prototypes. Test them with an offcut first.</p>
 <p><img loading="lazy" alt="One spring jaw holds the trunk. Two more hold the outgoing branches. The middle of the split is clear." src="Junction.png" /></p>
@@ -154,6 +158,7 @@ footer{padding-top:20px;margin-top:32px;border-top:1px solid #dee2f1}a:focus-vis
 </tr>
 </tbody>
 </table>
-<p>If a test fails, keep the short sample. Record the outside diameter, the part, the print settings and the point where it failed. Empty the jaws after use.</p>
-<footer><a href="../../index.html#parts">Find a spare part</a> · <a href="https://github.com/3rd-Eden/loomservice">GitHub</a> · <a href="https://github.com/3rd-Eden/loomservice/blob/main/LICENSE.md">Licences</a></footer>
+<p>If a test fails, keep the short sample. Record the outside diameter, the part, the print settings and the point where it failed. Empty the jaws after use.</p></article>
+</div>
+<footer><a href="../../index.html#plates">Choose a plate →</a><a href="../../index.html#parts">Find a spare part</a><a href="https://github.com/3rd-Eden/loomservice/blob/main/LICENSE.md">Licences</a><a href="#top">Back to top ↑</a></footer>
 </main></body></html>

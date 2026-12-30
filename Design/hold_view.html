@@ -3,73 +3,100 @@
 <title>Loom Service · Use the spring jaw and braid guides · Beta C45PRO DW</title>
 <link rel="icon" href="../../loom.svg" type="image/svg+xml">
 <style>
-*{box-sizing:border-box}
-:root{color-scheme:light;--ink:#172a31;--accent:#ff8c43;--rust:#9c3c0d;--muted:#43545d}
-body{margin:0;color:var(--ink);background:#f3f2ee;font:17px/1.49 system-ui,sans-serif}
 main{width:min(1360px,100%);margin:auto;padding:0 clamp(16px,3vw,40px) 36px}
-a{color:var(--rust);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
-nav,.heading,.row,.keys,.steps{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-nav{border-bottom:1px solid #cbd2d0;padding:19px 0;font-weight:650;font-size:15px;gap:8px 18px}
-nav strong{margin-right:auto}nav a{color:inherit;text-decoration:none}nav a:hover{text-decoration:underline}
-nav strong,.label{font-weight:770;letter-spacing:.1em;text-transform:uppercase;font-size:13px}
+.heading,.row,.keys,.steps{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.label{font-weight:770;letter-spacing:.1em;text-transform:uppercase;font-size:13px}
 h1,h2,h3,p,figure,ol{margin:0}
-h1,h2,h3{letter-spacing:-.043em;line-height:1.1}h1{font-size:clamp(34px,4.2vw,55px)}h2{font-size:clamp(26px,3vw,38px)}h3{font-size:23px}
-p+p{margin-top:10px}.heading{margin:25px 0 16px;justify-content:space-between}
+h1,h2,h3{letter-spacing:-.043em;line-height:1.1}
+h1{font-size:clamp(34px,4.2vw,55px)}
+h2{font-size:clamp(26px,3vw,38px)}
+h3{font-size:23px}
+p+p{margin-top:10px}
+.heading{margin:25px 0 16px;justify-content:space-between}
 .heading a,footer a{font-weight:650}
-.tool,.wide{display:grid;grid-template-columns:1.7fr 1fr;border-radius:16px;overflow:hidden;background:white}
-.drawing{background:#152730;color:#e3edf0;align-content:center;min-width:0}
-.drawing svg{display:block;width:100%;height:auto}.drawing text{font:650 20px system-ui,sans-serif;fill:#dcebef}
+.tool,.wide{display:grid;grid-template-columns:1.7fr 1fr;border-radius:16px;overflow:hidden}
+.drawing{align-content:center;min-width:0}
+.drawing svg{display:block;width:100%;height:auto}
+.drawing text{font:650 20px system-ui,sans-serif;fill:#dcebef}
 .drawing .key{font-size:16px;letter-spacing:1px;fill:#a7bac5}
 .control{padding:clamp(19px,2.1vw,30px);display:flex;flex-direction:column;justify-content:center;gap:15px}
-.label{color:var(--rust);display:block}.keys,.steps{gap:7px}.row{gap:10px}.steps{justify-content:space-between}
-button{color:inherit;font:inherit;font-size:16px;font-weight:640;cursor:pointer;background:#e8edeb;border:0;border-radius:8px;padding:9px 13px}
-button:hover{background:#cfdee0}button[aria-pressed=true]{background:#223944;color:white}
-button.action{background:var(--accent);color:#15252b;flex:1}button.action:hover{background:#ffb079}
-button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #0787ad;outline-offset:3px}
-input[type=range]{accent-color:#c94c0c;display:block;width:100%;height:28px;cursor:grab;margin:4px 0 0}
-.steps button{border:0;padding:5px 0;background:none;color:var(--muted);font-size:14px}
-.steps button[aria-current=true]{color:var(--rust);text-decoration:underline;text-underline-offset:4px}
-#instruction{min-height:5.8em}.sub{color:var(--muted);font-size:15px}
-figure,.card{overflow:hidden;background:#fff;border-radius:13px}img{width:100%;height:auto;display:block}
+.label{display:block}
+.keys,.steps{gap:7px}
+.row{gap:10px}
+.steps{justify-content:space-between}
+button{font-size:16px;font-weight:640;cursor:pointer;border:0;border-radius:8px;padding:9px 13px}
+button.action{flex:1}
+input[type=range]{display:block;width:100%;height:28px;cursor:grab;margin:4px 0 0}
+.steps button{border:0;padding:5px 0;font-size:14px}
+.steps button[aria-current=true]{text-decoration:underline}
+#instruction{min-height:5.8em}
+.sub{font-size:15px}
+figure,.card{overflow:hidden;border-radius:13px}
+img{width:100%;height:auto;display:block}
 figure>a,.wide>a{display:block;cursor:zoom-in}
-figcaption,.card{padding:18px 22px 22px}figcaption b,h3{display:block;margin-bottom:7px;font-size:22px;letter-spacing:-.025em}
+figcaption,.card{padding:18px 22px 22px}
+figcaption b,h3{display:block;margin-bottom:7px;font-size:22px;letter-spacing:-.025em}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
 .grid.three{grid-template-columns:repeat(3,1fr)}
-.wide{grid-template-columns:1.42fr 1fr;align-items:center}.wide .card{padding:24px}.wide li+li{margin-top:9px}
-ol{padding-left:22px}li::marker{font-weight:740;color:var(--rust)}
-aside{border-left:4px solid #ed742c;margin:18px 0;padding:16px 21px;background:#eae7df}
-table{width:100%;border-collapse:collapse;line-height:1.4;text-align:left;background:#fff}
-td,th{font-variant-numeric:tabular-nums;padding:11px 15px;border-bottom:1px solid #d5dad9}
-th{font-size:15px;background:#e1e6e3}td:first-child{font-weight:675}
-footer{border-top:1px solid #cbd2d0;padding-top:16px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
-@media(max-width:1020px){
-.tool{grid-template-columns:1.45fr 1fr}.wide{grid-template-columns:1fr 1fr}
-.control{padding:16px;gap:10px}.keys button{padding:8px 12px}.card,figcaption{padding:17px}
-#instruction{min-height:6em}}
-@media(max-width:820px){
-.tool,.wide,.grid.three{grid-template-columns:1fr}.grid.three{gap:16px}.control{padding:21px}
-#instruction{min-height:auto}.grid.three figure{display:grid;grid-template-columns:1fr 1fr;align-items:center}
-.grid{gap:12px}.drawing svg{max-height:440px}.keys button{flex:1}}
-@media(max-width:630px){
-nav strong{width:100%}nav{gap:7px 15px}body{font-size:16px}.heading{margin:22px 0 13px;gap:9px}
-.grid,.grid.three figure{grid-template-columns:1fr}.grid,.grid.three{gap:14px}
-td,th{padding:9px 7px;font-size:14px}.control,.wide .card,.card,figcaption{padding:16px}.steps button{font-size:13px}
-.keys button,.row button{font-size:15px;padding:9px 10px}.drawing text{font-size:25px}.drawing .key{font-size:20px}
-aside{padding:13px 15px}footer{font-size:15px}}
-
-.plates{margin:18px 0 25px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.kit{border-radius:13px;background:#fff;overflow:hidden;display:flex;flex-direction:column}
-.kit svg{width:100%;height:183px;display:block;background:#edf1f0}
+.wide{grid-template-columns:1.42fr 1fr;align-items:center}
+.wide .card{padding:24px}
+.wide li+li{margin-top:9px}
+ol{padding-left:22px}
+li::marker{font-weight:740}
+aside{border-left:4px solid var(--line);margin:18px 0;padding:16px 21px}
+table{width:100%;border-collapse:collapse;line-height:1.4;text-align:left}
+td,th{font-variant-numeric:tabular-nums;padding:11px 15px;border-bottom:1px solid var(--line)}
+th{font-size:15px}
+td:first-child{font-weight:675}
+footer{border-top:1px solid var(--line);padding-top:16px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+@media(max-width:1020px){.tool{grid-template-columns:1.45fr 1fr}
+.wide{grid-template-columns:1fr 1fr}
+.control{padding:16px;gap:10px}
+.keys button{padding:8px 12px}
+.card,figcaption{padding:17px}
+#instruction{min-height:6em}
+}
+@media(max-width:820px){.tool,.wide,.grid.three{grid-template-columns:1fr}
+.grid.three{gap:16px}
+.control{padding:21px}
+#instruction{min-height:auto}
+.grid.three figure{display:grid;grid-template-columns:1fr 1fr;align-items:center}
+.grid{gap:12px}
+.drawing svg{max-height:440px}
+.keys button{flex:1}
+}
+@media(max-width:630px){.heading{margin:22px 0 13px;gap:9px}
+.grid,.grid.three figure{grid-template-columns:1fr}
+.grid,.grid.three{gap:14px}
+td,th{padding:9px 7px;font-size:14px}
+.control,.wide .card,.card,figcaption{padding:16px}
+.steps button{font-size:13px}
+.keys button,.row button{font-size:15px;padding:9px 10px}
+.drawing text{font-size:25px}
+.drawing .key{font-size:20px}
+aside{padding:13px 15px}
+footer{font-size:15px}
+}.plates{margin:18px 0 25px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.kit{border-radius:13px;overflow:hidden;display:flex;flex-direction:column}
+.kit svg{width:100%;height:183px;display:block}
 .kit>div{flex:1;display:flex;flex-direction:column;padding:17px}
 .kit .label{font-size:13px;letter-spacing:.02em;text-transform:none}
-.kit h3{margin:6px 0 11px}.kit p{flex:1;font-size:16px;margin-bottom:12px}
-.downloads{display:flex;gap:8px}.downloads a{font-size:15px;font-weight:650;text-decoration:none;background:#e8edeb;border-radius:7px;padding:8px 13px;color:var(--ink)}.downloads a:first-child{color:#fff;background:#1e3640}
-.downloads a:hover{background:#a53c0c;color:#fff}
-@media(max-width:1060px){.plates{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:580px){.plates{grid-template-columns:1fr}.kit svg{height:170px}}
-</style></head>
-<body><main>
-<nav><strong>Loom Service &nbsp; / &nbsp; Beta C45PRO DW</strong><a href="../../index.html#wrapping">Library</a><a href="#plates">Plates</a><a href="#branch">Branch</a><a href="#braid">Braid</a><a href="../Concept/Options.html">Five concepts</a></nav>
+.kit h3{margin:6px 0 11px}
+.kit p{flex:1;font-size:16px;margin-bottom:12px}
+.downloads{display:flex;gap:8px}
+.downloads a{font-size:15px;font-weight:650;text-decoration:none;border-radius:7px;padding:8px 13px}
+@media(max-width:1060px){.plates{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:580px){.plates{grid-template-columns:1fr}
+.kit svg{height:170px}
+}
+</style>
+{{site}}
+</head>
+<body class="spring">
+{{navigation}}
+<main>
+<div class="local-nav"><span class="eyebrow"><i></i>Beta C45PRO DW</span><a href="../../index.html#wrapping">Wrapping plates</a><a href="#plates">Plates</a><a href="#branch">Branch</a><a href="#braid">Braid</a><a href="../Concept/Options.html">Five concepts</a></div>
 <div class="heading"><h1>Spring hold-down</h1><a href="../../Print/Hold_trial.3mf">Trial plate for one existing base ↗</a></div>
 <section class="tool" aria-label="Interactive side view">
 <div class="drawing">
