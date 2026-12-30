@@ -1,5 +1,6 @@
 """Generate the landing page from the same recipes as the printable models."""
 
+from hashlib import sha256
 from html import escape
 from pathlib import Path
 import ams, recesses
@@ -211,7 +212,12 @@ def page(info, models):
     s = s.replace("<!--layout-kits-->", "".join(kits))
     s = s.replace("<!--part-total-->", str(len(models)))
     s = s.replace("<!--plate-total-->", str(len(info)))
-    route = Path(__file__).resolve().parents[1] / "docs/brand/route.svg"
+    public = Path(__file__).resolve().parents[1] / "docs"
+    # A browser can cache an old selector after the markup for a wire path changes.
+    for name in ("library.css", "library.js"):
+        version = sha256((public / name).read_bytes()).hexdigest()[:12]
+        s = s.replace(f'"{name}"', f'"{name}?v={version}"')
+    route = public / "brand/route.svg"
     # The same drawing appears in the README and in the wire path selector.
     s = s.replace("<!--loom-route-->", route.read_text().replace('xlink:href=', 'href='))
     for token, plate in (("trial", "Fork_trial"), ("mount", "Mount")):

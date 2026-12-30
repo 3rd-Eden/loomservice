@@ -85,6 +85,9 @@ def links():
     for plate, items in (shown | twister).items():
         assert items == recipes[plate]["parts"], (plate, items)
     start = set(content[SITE / "index.html"].urls)
+    for asset in ("library.css", "library.js"):
+        version = hashlib.sha256((SITE / asset).read_bytes()).hexdigest()[:12]
+        assert f"{asset}?v={version}" in start
     for folder in ("Print", "Parts"):
         for p in (SITE / folder).iterdir():
             if p.suffix in {".stl", ".3mf"}:
