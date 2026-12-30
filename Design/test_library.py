@@ -44,6 +44,8 @@ def links():
         *SITE.rglob("*.md"),
         ROOT / "Design/README.md",
         ROOT / "README.md",
+        ROOT / "LICENSE.md",
+        ROOT / "NOTICE.md",
         ROOT / "Start.html",
     ]
     content = {}
@@ -119,6 +121,9 @@ def recipes():
     assert parts["Pull_set"] == parts["Pull_cut"] + parts["Tape"]
     assert parts["Tape_park"] == Counter(Tape_rack=1, Plug=2)
     assert parts["Mount"] == wall
+    trial = wall + Counter(["Open", "Closed", "Retaining", "Bridge"])
+    assert parts["Fork_trial"] == trial
+    assert (trial + wall + wall).total() == 16
     assert parts["Tape"] == Counter(Tape_holder=1, Plug=2)
     assert parts["Tape_cut"] == Counter(
         Press_body=1, Press_tray=1, Press_lid=1, Press_key=1, Press_blank=1, Plug=4

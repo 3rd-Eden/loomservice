@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="462" viewBox="0 0 1600 462">
+<title>Loom Service</title>
+<defs>
+<pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#5c63a1" opacity=".37"/></pattern>
+<radialGradient id="wash"><stop stop-color="#161c50"/><stop offset="1" stop-color="#09091a"/></radialGradient>
+</defs>
+<rect width="1600" height="462" fill="#09091a"/>
+<ellipse cx="1160" cy="234" rx="603" ry="396" fill="url(#wash)"/>
+<rect width="980" x="620" height="462" fill="url(#grid)"/>
+<image x="80" y="85" width="84" height="74" xlink:href="../../docs/brand/signal.svg"/>
+<text x="198" y="132" font-family="Menlo,monospace" font-size="30" fill="#c3d5ff" letter-spacing="4">BETA C45PRO DW</text>
+<image x="80" y="194" width="486" height="194" xlink:href="../../docs/brand/wordmark.svg"/>
+<image x="663" y="9" width="870" height="444" xlink:href="../../docs/brand/route.svg"/>
+</svg>

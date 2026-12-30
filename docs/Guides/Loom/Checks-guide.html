@@ -4,21 +4,21 @@
 <title>Fixture checks · 26 December 2026 · Loom Service</title>
 <link rel="icon" href="../../loom.svg" type="image/svg+xml">
 <style>
-*{box-sizing:border-box}body{margin:0;color:#19272e;background:#f3f2ee;font:17px/1.58 system-ui,sans-serif}
-nav{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;background:#142028;padding:17px max(5vw,calc((100vw - 900px)/2))}
-nav a{font-size:15px;color:#fff;text-decoration:none}nav a:first-child{font-size:19px;font-weight:750;display:flex;gap:10px;align-items:center}
-nav img{width:29px;height:29px}a{color:#8e360e;text-underline-offset:3px}a:hover{color:#cc5816}
+*{box-sizing:border-box}body{margin:0;color:#19272e;background:#eef1f8;font:17px/1.58 system-ui,sans-serif}
+nav{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;background:#09091a;padding:17px max(5vw,calc((100vw - 900px)/2))}
+nav a:hover{color:#ff83c4}nav a{font-size:15px;color:#fff;text-decoration:none}nav a:first-child{font-size:19px;font-weight:750;display:flex;gap:10px;align-items:center}
+nav img{width:29px;height:29px}a{color:#1746ab;text-underline-offset:3px}a:hover{color:#ad146f}
 main{width:min(960px,100%);margin:28px auto 60px;padding:clamp(18px,4vw,48px);background:white;border-radius:16px;overflow-wrap:anywhere}
 h1,h2,h3{letter-spacing:-.03em;line-height:1.15;scroll-margin-top:16px}
 h1{font-size:clamp(32px,5vw,48px);margin:0 0 16px}h2{border-top:1px solid #e0e5e3;margin-top:1.5em;padding-top:1em}
 main img{display:block;width:100%;height:auto;border-radius:10px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:15px}
 th,td{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid #dee4e3;min-width:94px;overflow-wrap:normal}
 th{background:#e8efef}tr:nth-child(even){background:#f8f8f6}ul,ol{padding-left:1.4em}li{margin:7px 0}
-footer{padding-top:20px;margin-top:32px;border-top:1px solid #dee4e3}a:focus-visible{outline:3px solid #e8702c;outline-offset:3px}
+footer{padding-top:20px;margin-top:32px;border-top:1px solid #dee4e3}a:focus-visible{outline:3px solid #ed278d;outline-offset:3px}
 @media(max-width:600px){main{margin:0;border-radius:0}body{font-size:16px}nav a{font-size:14px}}
 @media print{body{background:white}nav,footer{display:none}table{font-size:11px;overflow:visible}main{padding:0}tr,img{break-inside:avoid}}
 </style></head>
-<body><nav><a href="../../index.html"><img src="../../loom.svg" alt="">Loom Service</a><a href="../../index.html#plates">Choose a plate →</a></nav>
+<body><nav><a href="../../index.html"><img src="../../brand/signal.svg" alt="">Loom Service</a><a href="../../index.html#plates">Choose a plate →</a></nav>
 <main><h1 id="fixture-checks--26-december-2026">Fixture checks · 26 December 2026</h1>
 <p><a href="../../index.html">Print library</a> · <a href="../Clamp/START-guide.html">Clamp instructions</a> · <a href="START-guide.html">Routing instructions</a> · <a href="Hold-guide.html">Spring and braid checks</a> · <a href="https://github.com/3rd-Eden/loomservice/blob/main/Design/README.md">Test scripts</a></p>
 <p><strong>Prototype status.</strong> The threaded carrier, one-piece pad, routing heads, spring jaw and two braid guides passed the digital checks below. They still need a physical print. For an existing spring clamp, start with the <a href="../../Print/Clamp_update.3mf">two-piece upgrade</a>. Keep the original thumbwheel and pivot hardware.</p>
@@ -195,5 +195,5 @@ footer{padding-top:20px;margin-top:32px;border-top:1px solid #dee4e3}a:focus-vis
 <p>The spring hold-down trial slice had 5, 5, 4 and 3 extrusion paths across the leaf at 24, 35, 48 and 52 mm from the panel in the mounted coordinates. These counts held through 83 interior layers at 0.16 mm and 66 interior layers at 0.20 mm. Studio estimated 20.45 g and 1 h 11 min for the trial at 0.20 mm. The estimated clear socket widths on the X axis were 4.78 and 11.18 mm. The straight parts of the windows stayed open at 1.92 and 3.60 mm. The values come from the paths and the requested line widths. They are not measurements of a print.</p>
 <p>At 0.16 mm the sampled paths for the screw and bore gave about 0.25 mm minimum radial clearance. This estimate compares rounded extrusion profiles at the same phase of the helix. The check sampled the bore and a section of the male thread. The actual screw may differ. The comb throats and pad relief slots stayed open at the sample points in the 0.16 mm slice and a second 0.20 mm slice. These checks cannot predict sag, first-layer flare, extrusion error, grip, wall retention, material creep or spring life.</p>
 <p>Studio returned success for the slices. Its command-line log also reported missing full machine and process preset files and flagged <code>T65279</code> and <code>T65535</code> from the X2D end script. Both commands were already in the local machine profile. The current two-color 3MF projects include the X2D machine templates and two Generic PETG profiles. They do not include sliced tool paths. The STL plates contain geometry only. Open the selected plate in Studio, select your usual printer and filament and review the slice there. No job was sent to a printer.</p>
-<footer><a href="../../index.html#parts">Find a spare part</a> · <a href="https://github.com/3rd-Eden/loomservice">GitHub</a></footer>
+<footer><a href="../../index.html#parts">Find a spare part</a> · <a href="https://github.com/3rd-Eden/loomservice">GitHub</a> · <a href="https://github.com/3rd-Eden/loomservice/blob/main/LICENSE.md">Licences</a></footer>
 </main></body></html>

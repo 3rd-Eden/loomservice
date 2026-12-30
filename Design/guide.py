@@ -197,6 +197,9 @@ def page(info, models):
 
     s = Path(__file__).with_name("library.html").read_text()
     s = s.replace("<!--palette-->", "".join(f"<span>{dot(i)}</span>" for i in (1, 2)))
+    for token, plate in (("trial", "Fork_trial"), ("mount", "Mount")):
+        count = sum(info[plate]["parts"].values())
+        s = s.replace(f"<!--{token}-count-->", str(count))
     for title, keys in groups.items():
         s = s.replace("<!--" + title + "-->", "".join(card(k) for k in keys))
     rows = []

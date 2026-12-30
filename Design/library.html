@@ -5,35 +5,56 @@
 <link rel="icon" href="loom.svg" type="image/svg+xml">
 <meta property="og:title" content="Loom Service · Wiring harness fixtures for the Beta C45PRO">
 <meta property="og:description" content="Build your loom above a clear workbench. Choose a print plate, inspect the parts and follow the assembly steps.">
-<meta property="og:image" content="https://3rd-eden.github.io/loomservice/Guides/Loom/Board.png">
-<meta property="og:image:alt" content="A six-wire loom divides into two branches on a Beta wall panel.">
-<style>
-*{box-sizing:border-box}body{font:16px/1.53 system-ui,sans-serif;background:#f3f2ee;color:#19272e;margin:0}main{max-width:1320px;margin:auto;padding:0 3vw 60px}a{color:#8e360e;text-underline-offset:3px}a:hover{color:#c94c0c}nav,.flex,.downloads{display:flex;align-items:center;gap:12px;flex-wrap:wrap}nav{justify-content:space-between;padding:18px 0;gap:8px 20px}nav a{font-size:15px;color:#213239;text-decoration:none;font-weight:600}b,.tag{font-size:12px;font-weight:750;letter-spacing:.13em;text-transform:uppercase}nav b{margin-right:auto}.hero{background:#142028;border-radius:20px;overflow:hidden;color:#f8faf6;display:grid;grid-template-columns:31% 1fr}.hero>div{padding:clamp(22px,2.4vw,36px);align-self:center}.hero img{width:100%;height:100%;object-fit:cover}img{display:block;width:100%;height:auto}.hero .tag{color:#ffa35c}h1,h2,h3{letter-spacing:-.035em;line-height:1.13;margin:0}h1{font-size:clamp(37px,3.8vw,60px);margin:7px 0 16px;letter-spacing:-.055em}h2{font-size:clamp(26px,2.5vw,36px);margin:38px 0 12px}h3{font-size:21px}p{margin:8px 0 16px}.hero p{color:#dbe4e6}.hero a.cta,.cta{display:inline-block;padding:10px 15px;border-radius:8px;background:#ff8c43;color:#151c21;font-weight:700;text-decoration:none}.hero a.cta:hover,.cta:hover{background:#ffad70}
-section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(243px,100%),1fr));gap:13px;margin:12px 0}article,figure,.layout,.fold{margin:0;background:#fff;border-radius:13px;overflow:hidden}article{padding:20px;display:flex;flex-direction:column;border:1px solid #e8e7e1}article p{flex:1;font-size:15px}article:first-child:target,article:target{outline:2px solid #cf6121}#plate-Hold_trial,#plate-Clamp_update{border-top:4px solid #ed742c;padding-top:17px}small{display:block;color:#54626a;font-size:14px}summary{cursor:pointer;font-weight:600}article summary{font-size:14px;margin:3px 0 14px}article ul{font-size:14px;padding-left:17px}.downloads{gap:9px}.downloads a{font-size:15px;font-weight:690;padding:7px 15px;background:#ecf0ef;border-radius:7px;color:#25383e;text-decoration:none}.downloads a:first-child{background:#1c3038;color:white}.downloads a:hover{background:#cc5314;color:white}#plate-Hold_trial .downloads a:first-child,#plate-Clamp_update .downloads a:first-child{background:#a23a09}
-.fold{padding:15px 19px;margin:12px 0}.layout{display:grid;grid-template-columns:1.35fr 1fr;gap:16px;align-items:center;margin-top:16px}.layout div{padding:18px 28px 18px 7px}.layout li{margin:10px 0}.layout ol{padding-left:22px;margin-top:0}figure img{aspect-ratio:1.48;object-fit:cover}figcaption{padding:16px 18px 19px}figcaption strong{display:block;margin-bottom:4px}aside{padding:17px 20px;border-left:4px solid #ed742c;background:#ebe8e1;margin:18px 0}summary::marker{color:#a8491a}table{width:100%;font-size:15px;border-collapse:collapse;line-height:1.5}td,th{padding:10px;text-align:left;border-bottom:1px solid #d5d9d9}th{background:#e2e4df}td:first-child{width:34%;font-weight:620}td small{font-weight:400;overflow-wrap:anywhere}input{font:inherit;border:1px solid #b5bdbe;max-width:100%;border-radius:8px;padding:8px 15px;margin-bottom:10px}footer{margin-top:32px}.step img{aspect-ratio:auto}.step figure{align-self:start}.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:space-between}.row h2{margin-bottom:6px}.row a{margin-top:26px}.eyebrow{color:#92400e;font-size:13px;font-weight:650}summary:focus-visible,a:focus-visible{outline:3px solid #20708d;outline-offset:3px}
-@media(max-width:1010px){.hero{grid-template-columns:1fr}.hero>div{padding:20px}.hero h1{margin-bottom:6px}.hero p{margin:0 0 12px}.hero img{height:auto}.layout{grid-template-columns:1fr;gap:0}.layout div{padding:18px}nav b{width:100%}section{grid-template-columns:1fr 1fr}}
-@media(max-width:585px){section{grid-template-columns:1fr}td,th{font-size:14px;padding:8px 5px}main{padding:0 14px 40px}nav{gap:7px 14px}.row a{margin-top:0}.hero{border-radius:14px}.fold{padding:14px}h2{margin-top:25px}article{padding:16px}article details[open] ul{columns:2}td small{font-size:12px}}
-@media print{body{background:white}main{padding:0}nav,.downloads,input,.cta,footer,.hero>div{display:none!important}.hero{display:block}figure,article,aside,.layout{break-inside:avoid}a{color:inherit}}
-.preview{display:grid;place-items:center;margin:-8px -8px 14px;background:#f5f6f5;border-radius:8px}.preview img{display:block;width:100%;height:174px;object-fit:contain;padding:7px;transition:transform .15s}.preview:hover img{transform:scale(1.05)}.swatch{display:inline-block;width:.87em;height:.87em;border-radius:50%;margin-right:7px;vertical-align:-.02em;box-shadow:inset 0 0 0 1px #0001}.palette{display:flex;flex-wrap:wrap;gap:7px 22px;align-items:center;font-weight:650}article details strong{font-size:14px}article details ul{margin:2px 0 10px 12px}.ams{padding:18px 22px;border-radius:12px;background:#fff;margin-bottom:16px}.ams p{font-size:15px;margin:9px 0 0}.ams details{font-size:14px;margin-top:8px}
-nav b{display:flex;align-items:center;gap:10px;font-size:15px;text-transform:none;letter-spacing:-.02em}nav b img{width:32px;height:32px}
-.hero .try{display:block;width:fit-content;color:#fff;margin-top:13px;font-size:15px}
-.first{display:grid;grid-template-columns:125px 1fr auto;align-items:center;gap:20px;background:#fff;margin-top:16px;padding:10px 24px 10px 12px;border-radius:14px;scroll-margin-top:14px}
-.first img{height:125px;object-fit:contain}.first h2{margin:0;font-size:21px}.first p{font-size:15px;line-height:1.45;margin:5px 0}
-.first div>a{font-size:15px;font-weight:650}.first .downloads{justify-content:end}
-@media(max-width:800px){.first{grid-template-columns:95px 1fr;gap:12px;padding:16px}.first .downloads{grid-column:1/-1;justify-content:start}}
-@media(max-width:520px){.first{display:block}.first img{width:88px;height:88px;float:right;margin-left:10px}.first .downloads{margin-top:12px}nav{gap:6px 14px}nav a{font-size:14px}}
-</style></head>
+<meta property="og:url" content="https://3rd-eden.github.io/loomservice/">
+<meta property="og:image" content="https://3rd-eden.github.io/loomservice/brand/cover.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Loom Service. Six wires split into a magenta pair over a former and four blue leads through a comb.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#09091a">
+<link rel="stylesheet" href="library.css">
+</head>
 <body><main id="top">
-<nav><b><img src="loom.svg" width="32" height="32" alt="">Loom Service</b><a href="#plates">Plates</a><a href="#wrapping">Wrap and sleeve</a><a href="#pairs">Pairs</a><a href="#clamp">Clamp</a><a href="#branch">Routing</a><a href="#reel">Reels</a><a href="#parts">Spares</a><a href="https://github.com/3rd-Eden/loomservice">GitHub ↗</a></nav>
-<header class="hero"><div><span class="tag">Beta C45PRO DW</span><h1>Loom Service</h1>
-<p>Build your wiring loom above a clear bench. Print the fixtures you need and fit them from the front of the panel.</p>
-<a class="cta" href="#first-mount">Check the fit first ↓</a><a class="try" href="Guides/Clamp/View.html">Try the clamp in 3D ↗</a></div>
-<a href="Guides/Loom/Board.png"><img src="Guides/Loom/Board.png" alt="Six wires from a DT-style connector divide at the saddle. Two turn over the former and four enter the comb."></a></header>
+<nav aria-label="Print library"><b><img src="brand/signal.svg" width="40" height="35" alt="">Print library</b><a href="#plates">Plates</a><a href="#wrapping">Wrap and sleeve</a><a href="#pairs">Pairs</a><a href="#clamp">Clamp</a><a href="#branch">Routing</a><a href="#reel">Reels</a><a href="#parts">Spares</a><a href="https://github.com/3rd-Eden/loomservice">GitHub ↗</a></nav>
+<header class="hero">
+<div class="intro">
+<span class="tag">Beta C45PRO DW</span>
+<h1><img src="brand/wordmark.svg" width="490" height="196" alt="Loom Service"></h1>
+<p>Build your wiring loom above a clear bench. Print the fixtures and fit them from the front of the panel.</p>
+<div class="flex"><a class="cta" href="#first-mount">Check the fit ↓</a><a class="try" href="Guides/Clamp/View.html">Try the clamp in 3D ↗</a></div>
+</div>
+<div class="diagram" role="group" aria-label="View the six-wire example">
+<input class="sr" type="radio" name="route" id="drawing" checked>
+<label for="drawing">Diagram</label>
+<input class="sr" type="radio" name="route" id="bench">
+<label for="bench">CAD view</label>
+<div class="route-view">
+<a class="schematic" href="brand/route.svg"><img src="brand/route.svg" width="820" height="418" alt="Two magenta leads turn over the round former. Four blue leads run through the comb."></a>
+<a class="actual" href="Guides/Loom/Board.png"><img src="Guides/Loom/Board.png" width="2250" height="980" alt="The same six wires in the clamp, saddle, comb and former on the wall. The CAD view shows individual wire colors."></a>
+</div>
+<a class="route-link" href="Guides/Loom/START-guide.html">Route the six wires →</a>
+</div>
+</header>
 <div id="first-mount" class="first">
 <img src="Guides/AMS/Mount.png" width="384" height="384" alt="One base, two split plugs and the long key">
-<div><h2>Start with one mount</h2><p>Print one base, one key and two split plugs. Put the long hole on your right. Leave one panel hole between the plugs. Check that the base sits flat and stays in place before you add a head.</p>
+<div><h2>Start with one mount</h2><p>Put the long hole on your right. Leave one panel hole between the two plugs. Push them in from the front. Check that the base sits flat and stays in place before you add a head.</p>
 <a href="Guides/Forks/README-guide.html#fit-to-the-panel">See the fitting steps →</a></div>
 <div class="downloads"><a download href="Print/Mount.3mf">AMS 3MF ↓</a><a download href="Print/Mount.stl">STL ↓</a></div></div>
+<details class="fold forks" id="forks">
+<summary>Three fork heads. How many mounts do I need?</summary>
+<section aria-label="Assembled forks">
+<figure><img loading="lazy" src="Guides/Forks/Open.png" alt="Open U-shaped fork"><figcaption><strong>Open</strong>Lift the bundle straight out of the 24 mm gap.</figcaption></figure>
+<figure><img loading="lazy" src="Guides/Forks/Retaining.png" alt="Two flexible tips curve inward"><figcaption><strong>Retaining</strong>Feed one wire at a time through the 3.2 mm gap.</figcaption></figure>
+<figure><img loading="lazy" src="Guides/Forks/Closed.png" alt="A ribbed bridge slides over the rails"><figcaption><strong>Closed</strong>Lay the bundle in the fork. Slide the bridge on from the right.</figcaption></figure>
+</section>
+<p>The trial includes one mount, three heads and one bridge. Swap heads on the same base. To use all three at once, add two mounts. Count your fit-check mount if it is free.</p>
+<div id="planner" hidden>
+<label>Heads in use <select id="stations"><option value="1">One at a time</option><option value="2">Two together</option><option value="3" selected>All three</option></select></label>
+<label>Spare mounts <select id="spares"><option>0</option><option>1</option><option value="2">2 or more</option></select></label>
+<output for="stations spares" id="order" aria-live="polite"></output>
+</div>
+<div class="flex"><a href="#plate-Fork_trial">Fork trial plate ↓</a><a href="#first-mount">Mount plate ↑</a><a href="Guides/Forks/README-guide.html#try-each-head">Fit each head →</a></div>
+</details>
 <h2 id="plates">Choose a plate</h2>
 <div class="ams"><div class="palette"><!--palette--></div>
 <p><strong>Choose your own colors.</strong> The previews show one example. Open the 3MF as a project in Bambu Studio. Choose a main color for the bodies and an accent color for controls and small parts. The cutter arrows, clamp grooves and two large finger openings on the handwheel use the opposite filament for contrast. For one color, use the STL.</p>
@@ -144,8 +165,19 @@ nav b{display:flex;align-items:center;gap:10px;font-size:15px;text-transform:non
 <h2 id="parts">Individual parts</h2><p>The connector clamp, forks and routing heads use the same base, long key and two plugs. The 30 and 62 mm guides are optional. The short drop keys fit the reel arms.</p>
 <label for="filter">Find a part or plate &nbsp; </label><input id="filter" type="search" placeholder="Carrier, comb, clamp…">
 <table><thead><tr><th>One STL</th><th>Included on these plates</th></tr></thead><tbody><!--rows--></tbody></table>
-<footer><a href="#top">Back to top</a> · <a href="Guides/Concept/Index.html">Earlier concepts</a> · <a href="Guides/Clamp/START-guide.html#reference-checks">Connector widths</a> · <a href="Guides/Loom/Checks-guide.html">Slice results and test limits</a></footer>
+<footer><a href="#top">Back to top</a> · <a href="Guides/Concept/Index.html">Earlier concepts</a> · <a href="Guides/Clamp/START-guide.html#reference-checks">Connector widths</a> · <a href="Guides/Loom/Checks-guide.html">Slice results and test limits</a> · <a href="https://github.com/3rd-Eden/loomservice/blob/main/LICENSE.md">Licences</a>
+<p>© 2026 Loom Service contributors · Designs, guides and artwork <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Code <a href="https://github.com/3rd-Eden/loomservice/blob/main/LICENSES/MIT.txt">MIT</a></p></footer>
 <script>
+const planner=document.getElementById('planner');
+const updateOrder=()=>{
+  const mounts=Math.max(0,Number(document.getElementById('stations').value)-1-Number(document.getElementById('spares').value));
+  const extra=['',' + 1 mount plate',' + 2 mount plates'][mounts];
+  const parts=Number('<!--trial-count-->')+mounts*Number('<!--mount-count-->');
+  document.getElementById('order').value='Print 1 fork trial'+extra+' ('+parts+' parts).';
+};
+planner.addEventListener('change',updateOrder);
+updateOrder();
+planner.hidden=false;
 const filter=document.getElementById('filter');
 filter.addEventListener('input',()=>{for(const r of document.querySelectorAll('tbody tr'))r.hidden=!r.textContent.toLowerCase().includes(filter.value.trim().toLowerCase())});
 function reveal(){const target=document.getElementById(location.hash.slice(1));if(!target)return;const d=target.closest('details');if(d){d.open=true;target.scrollIntoView()}}

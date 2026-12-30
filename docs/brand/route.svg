@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 820 418" role="img" aria-labelledby="name">
+<title id="name">Six leads leave the connector. One pair turns over the former. Four leads pass through the comb.</title>
+<defs>
+ <linearGradient id="steel" x2="0" y2="1">
+  <stop stop-color="#7f93c7"/><stop offset=".08" stop-color="#222b4b"/><stop offset=".32" stop-color="#495b87"/><stop offset=".62" stop-color="#192142"/><stop offset=".88" stop-color="#0e1028"/><stop offset="1" stop-color="#43466f"/>
+ </linearGradient>
+ <linearGradient id="gold" x2="0" y2="1">
+  <stop stop-color="#775c6e"/><stop offset=".19" stop-color="#fff3cd"/><stop offset=".4" stop-color="#e4b580"/><stop offset=".68" stop-color="#915357"/><stop offset="1" stop-color="#ffdea4"/>
+ </linearGradient>
+ <pattern id="weave" width="12" height="12" patternUnits="userSpaceOnUse">
+  <rect width="12" height="12" fill="#141730"/>
+  <path d="M-1 1L11 13M5-5L17 7M-2 10L2 14" stroke="#616598" stroke-width="2"/>
+  <path d="M-1 11L11-1M5 17L17 5M-2 2L2-2" stroke="#343961" stroke-width="3"/>
+ </pattern>
+ <pattern id="knurl" width="9" height="10" patternUnits="userSpaceOnUse"><path d="M2 0V10" stroke="#7e8dba" stroke-width="2"/><path d="M5 0V10" stroke="#06081b" stroke-width="3"/></pattern>
+ <filter id="light" color-interpolation-filters="sRGB" x="-35%" y="-70%" width="180%" height="250%"><feGaussianBlur stdDeviation="9"/></filter>
+ <g id="pair" fill="none">
+   <path d="M140 183H272C356 183 355 65 452 65H697A72 72 0 0 1 769 137V337"/>
+   <path d="M140 195H276C363 195 362 77 454 77H697A60 60 0 0 1 757 137V280Q757 290 752 295L748 299Q742 305 742 315"/>
+ </g>
+ <g id="four" fill="none">
+   <path d="M140 207H377C434 207 455 196 510 196H634"/>
+   <path d="M140 219H377C434 219 455 237 510 237H610"/>
+   <path d="M140 231H377C434 231 455 278 510 278H642"/>
+   <path d="M140 243H377C434 243 455 319 510 319H618"/>
+ </g>
+ <g id="terminal" stroke="#0d0e24" stroke-width="1">
+   <path d="M0-6H10V-4H19L21-5H31V-3H49L53-1V1L49 3H31V5H21L19 4H10V6H0Z" fill="url(#gold)"/>
+   <path d="M4-5V5M10-4V4M15-4V4M23-4V4M31-4V4"/>
+   <path d="M33-1H48" stroke="#ffe2bd"/>
+ </g>
+ <g id="stud">
+  <circle r="8" fill="#0b0c1a" stroke="#5d6596"/><path fill="#525678" d="M-3.5-2V2L0 4 3.5 2V-2L0-4Z"/>
+ </g>
+ <g id="tooth">
+  <path d="M-8-13H8V11L-8 17Z" fill="#141632" stroke="#6680bf"/>
+  <path d="M-7-11H7V-7H-7Z" fill="#687bbc"/>
+ </g>
+</defs>
+<!-- A peg panel, shown as a registration grid. -->
+<g fill="none" stroke="#6776b4" stroke-width="1" opacity=".58">
+ <path d="M23 146V110H280M60 282V350H394M476 372H714M382 28H696M794 172V377"/>
+ <path d="M22 104V116M275 105V115M60 344V356M394 344V356M476 366V378M714 366V378M382 22V34M696 22V34"/>
+ <path stroke-dasharray="3 7" d="M697 44V276M566 137H796M432 50V343M26 133H328M190 105V315"/>
+</g>
+<!-- The post and comb stay behind the highlighted wire runs. -->
+<g>
+ <g transform="translate(697 137) scale(.67) translate(-672 -162)">
+ <circle cx="672" cy="162" r="77" fill="#12142b" stroke="#b84298" stroke-width="2"/>
+ <circle cx="672" cy="162" r="70" fill="none" stroke="#693a79" stroke-width="7" stroke-dasharray="1 4"/>
+ <circle cx="672" cy="162" r="60" fill="#090b20" stroke="#623c71" stroke-width="2"/>
+ <circle cx="672" cy="162" r="51" fill="none" stroke="#392c58"/>
+ <path fill="none" stroke="#ff3495" stroke-width="3" d="M672 85A77 77 0 0 1 749 162"/>
+ <path fill="none" stroke="#ff78b9" d="M673 92A70 70 0 0 1 742 162"/>
+ <use xlink:href="#stud" x="672" y="162"/>
+ </g>
+ <rect x="521" y="156" width="38" height="205" rx="8" stroke="#526fae" fill="#161f42"/>
+ <path fill="#283f72" d="M525 164H532V354H525Z"/>
+ <path stroke="#4860a2" d="M553 167V352"/>
+</g>
+<g stroke-linejoin="round">
+ <g filter="url(#light)" stroke-width="15" opacity=".8"><use xlink:href="#pair" stroke="#ff008d"/><use xlink:href="#four" stroke="#1164ff"/></g>
+ <use xlink:href="#pair" stroke="#360c35" stroke-width="11"/><use xlink:href="#four" stroke="#071332" stroke-width="11"/>
+ <use xlink:href="#pair" stroke="#ff208f" stroke-width="8"/><use xlink:href="#four" stroke="#257cff" stroke-width="8"/>
+ <use xlink:href="#pair" y="-1.4" stroke="#ffafdc" stroke-width="2.2"/><use xlink:href="#four" y="-1.4" stroke="#88e3ff" stroke-width="2.2"/>
+</g>
+<use xlink:href="#terminal" x="634" y="196"/><use xlink:href="#terminal" x="610" y="237"/>
+<use xlink:href="#terminal" x="642" y="278"/><use xlink:href="#terminal" x="618" y="319"/>
+<use xlink:href="#terminal" transform="translate(769 337) rotate(90)"/><use xlink:href="#terminal" transform="translate(742 315) rotate(90)"/>
+<g>
+ <use xlink:href="#tooth" x="541" y="175"/><use xlink:href="#tooth" x="541" y="216"/><use xlink:href="#tooth" x="541" y="257"/><use xlink:href="#tooth" x="541" y="298"/><use xlink:href="#tooth" x="541" y="339"/>
+ <!-- Sleeving with its end bands. -->
+ <rect x="199" y="175" width="83" height="76" rx="5" fill="url(#weave)"/>
+ <rect x="199" y="175" width="83" height="76" rx="5" fill="url(#steel)" opacity=".37"/>
+ <rect x="195" y="173" width="15" height="80" rx="3" fill="url(#steel)" stroke="#7789bb"/>
+ <rect x="271" y="173" width="15" height="80" rx="3" fill="url(#steel)" stroke="#7789bb"/>
+ <!-- Sealed connector and latch -->
+ <rect x="97" y="169" width="54" height="88" rx="11" fill="url(#steel)" stroke="#a3a9dc"/>
+ <path fill="url(#knurl)" d="M118 171H144V255H118Z"/>
+ <path d="M31 154H103L118 166V260L104 272H31Z" fill="url(#steel)" stroke="#a4b3e4" stroke-width="2"/>
+ <rect x="14" y="150" width="25" height="126" rx="5" fill="url(#steel)" stroke="#99a7cd" stroke-width="2"/>
+ <path d="M49 148V134H99L107 141V170H61V148Z" fill="#2f385c" stroke="#98addd" stroke-width="2"/>
+ <path d="M58 141H97V148H58ZM67 155H100V161H67Z" fill="#0b0e26"/>
+ <path d="M51 185H106V242H51Z" fill="#1e2644" stroke="#7282be"/>
+ <path d="M57 191H100V235H57Z" fill="url(#knurl)"/>
+ <path d="M46 159V267M109 176V250" stroke="#bcc3db" stroke-width="2"/>
+</g>
+</svg>

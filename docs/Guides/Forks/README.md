@@ -1,6 +1,8 @@
 # Beta C45PRO DW • Interchangeable fork trial
 
-Print Fork_trial.stl once. The eight pieces let you test three heads on one base. The assembled comparison shows three copies of the base to show the differences. For three simultaneous stations, print two extra bases, two extra keys and four extra plugs from Parts.
+Print the fork trial once in [3MF](../../Print/Fork_trial.3mf) or [STL](../../Print/Fork_trial.stl). The eight pieces let you test three heads on one base.
+
+To fit all three at once, use the trial mount and two other mounts. Count the mount from your fit check if it is free. Each [mount plate](../../index.html#first-mount) gives you one base, one key and two plugs. [Check how many plates you need](../../index.html#forks).
 
 ## Print
 
@@ -17,6 +19,10 @@ Print Fork_trial.stl once. The eight pieces let you test three heads on one base
 4. To swap heads, unload the fork. Push the key tip up, pull the key out and slide the fork right. Leave the base in place.
 
 ## Try each head
+
+![Slide the closed head in from the right, insert the key from above and slide the bridge over both rails.](Fit.gif)
+
+[Replay the assembly](Fit.gif) · [Compare all three heads](Assembly.png)
 
 - **Open** — Lower the bundle into the 24 mm gap. This head gives quick access at a branch.
 - **Retaining** — Add individual wires through the approximately 3.2 mm gap. Feed larger wires end first. Avoid forcing an entire bundle through the spring fingers.

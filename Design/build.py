@@ -6,7 +6,7 @@ from collections import Counter
 import numpy as np
 import trimesh as tm
 import rectpack as rp
-import named_plate, viewer, sections, hold_view, pair_view, recesses
+import fork_view, named_plate, viewer, sections, hold_view, pair_view, recesses
 from catalog import components, plates
 from guide import page
 from guide_pages import publish_guides
@@ -145,6 +145,7 @@ def generate(stage):
     diagram.write_text(sections.svg())
     (diagram.parent / "Hold.html").write_text(hold_view.page(plate_views))
     (diagram.parent / "Twist.html").write_text(pair_view.page(plate_views))
+    fork_view.publish(dest / "Guides/Forks")
     publish_guides(ROOT / "docs" / "Guides", dest / "Guides")
     files = {
         str(f.relative_to(stage)): digest(f)

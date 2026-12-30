@@ -62,23 +62,29 @@ def draw(surface, vertices, faces, material):
     np.maximum.at(surface, (y[j], x), key)
 
 
-def render(items, size=384):
+def render(items, size=384, *, eye=(0.24, -0.43, 0.87), up=(0, 0, 1), frame=None):
     side = size * 2
-    eye = np.array([0.24, -0.43, 0.87])
+    eye = np.array(eye, dtype=float)
     eye /= np.linalg.norm(eye)
-    right = np.cross([0, 0, 1], eye)
+    right = np.cross(up, eye)
     right /= np.linalg.norm(right)
     matrix = np.array([right, np.cross(eye, right), eye]).T
     meshes = [(np.asarray(m.vertices) @ matrix, m) for _, m in items]
     lo = np.min([v.min(0) for v, _ in meshes], 0)
     hi = np.max([v.max(0) for v, _ in meshes], 0)
     scale = side * 0.94 / max((hi - lo)[:2])
+    center = (lo + hi) / 2
+    if frame is not None:
+        # Keep the camera still while the parts move.
+        target, width = frame
+        center = np.asarray(target) @ matrix
+        scale = side / width
     surface = np.zeros((side, side), dtype=np.int64)
     for v, m in meshes:
         faces = np.asarray(m.faces)
         material = slot(m.metadata["part"]) - 1
         mask = m.face_attributes.get("recess")
-        projected = (v - (lo + hi) / 2) * scale + [side / 2, side / 2, side * 2]
+        projected = (v - center) * scale + [side / 2, side / 2, side * 2]
         if mask is not None:
             draw(surface, projected, faces[mask], 1 - material)
             faces = faces[~mask]

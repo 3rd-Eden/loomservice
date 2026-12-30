@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="640" viewBox="0 0 1280 640">
+<title>Loom Service · Printable wiring fixtures</title>
+<defs>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.25" fill="#5c63a1" opacity=".37"/></pattern>
+<radialGradient id="wash"><stop stop-color="#161c50"/><stop offset="1" stop-color="#09091a"/></radialGradient>
+</defs>
+<rect width="1280" height="640" fill="#09091a"/>
+<ellipse cx="903" cy="333" rx="558" ry="415" fill="url(#wash)"/>
+<rect width="880" x="416" height="640" fill="url(#grid)"/>
+<path stroke="#394271" d="M66 141H1212M66 533H1212"/>
+<path stroke="#ff389e" stroke-width="4" d="M66 141H179"/>
+<path stroke="#439bff" stroke-width="4" d="M1100 533H1212"/>
+<image x="66" y="58" width="72" height="63" xlink:href="../../docs/brand/signal.svg"/>
+<g fill="#c3d5ff" font-family="Menlo,monospace" font-size="24" letter-spacing="3">
+<text x="159" y="99">BETA C45PRO DW</text>
+<text x="1212" y="99" text-anchor="end">3MF / STL</text>
+</g>
+<image x="65" y="206" width="440" height="176" xlink:href="../../docs/brand/wordmark.svg"/>
+<image x="534" y="159" width="704" height="360" xlink:href="../../docs/brand/route.svg"/>
+<g font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-weight="bold" font-size="34" fill="#f3f5ff" letter-spacing="-0.6">
+<text x="65" y="447">Print the fixtures.</text><text x="65" y="489">Build your wiring loom.</text></g>
+<g fill="#ff68ba"><circle cx="74" cy="579" r="6"/><circle cx="95" cy="579" r="6"/></g>
+<g fill="#539dff"><circle cx="133" cy="579" r="6"/><circle cx="154" cy="579" r="6"/><circle cx="175" cy="579" r="6"/><circle cx="196" cy="579" r="6"/></g>
+<path d="M1154 569h60M1154 577h60M1154 585h60" stroke="#424978" stroke-width="3"/>
+</svg>

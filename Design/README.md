@@ -161,3 +161,13 @@ The [one-hand guide](../docs/Guides/Pull/Use.html) is separate from the button p
 ```
 
 Review the pictures before publication. Update the assembly steps and estimates in Guides/Pull/Use.html when the design changes. The modeled strip bends at the edge. The post-cut view shows the cut strip after you place it on the rest. The model cannot predict adhesion, tear force or blade safety.
+
+## Maintain the library artwork
+
+Edit [the library template](library.html) and [its stylesheet](../docs/library.css) for the front page. The [symbol](../docs/brand/signal.svg) follows the six leads in the routing example. The two magenta lines go to the former. The four blue lines go to the comb. Use [the single-color mark](../docs/brand/split.svg) and [dark lettering](../docs/brand/wordmark-ink.svg) on light backgrounds. The colors in this diagram have no effect on the AMS assignments.
+
+The normal build updates the three assembled fork views. If the fork assembly changes, run `.venv/bin/python -B Design/fork_view.py` from the repository root with FFmpeg on the path. Review [the animation](../docs/Guides/Forks/Fit.gif) before publication. The animation shows assembly positions. It does not test the printed fit.
+
+The [header](Artwork/header.svg) and [link preview](Artwork/cover.svg) refer to the same vector artwork as the site. To export the PNGs, make `@resvg/resvg-js` 2.6.2 available to Node and run `node Design/Artwork/export.cjs`. The captions use Menlo and Helvetica Neue on macOS. Check the preview at card size and update the social preview in the repository settings if it changes.
+
+Read the [licence guide](../LICENSE.md) before you share a revision. Use the applicable licence for each contribution and retain third-party notices.
