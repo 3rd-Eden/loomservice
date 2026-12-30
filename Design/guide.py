@@ -197,6 +197,23 @@ def page(info, models):
 
     s = Path(__file__).with_name("library.html").read_text()
     s = s.replace("<!--palette-->", "".join(f"<span>{dot(i)}</span>" for i in (1, 2)))
+    # Derive the station count and the two download paths from the actual plates.
+    kits = []
+    for key in ("Harness", "Loom_kit"):
+        counts = info[key]["parts"]
+        kits.append(
+            f'<div class="kit-result" data-result="{key}">'
+            f'<img src="Guides/AMS/{key}.png" width="384" height="384" alt="{descriptions[key][0]} on the print plate">'
+            f'<div><strong>{descriptions[key][0]}</strong><small>{sum(counts.values())} parts · {counts["Base"]} mounts</small></div>'
+            f'<div class="downloads"><a download href="Print/{key}.3mf">3MF ↓</a>'
+            f'<a download href="Print/{key}.stl">STL ↓</a></div></div>'
+        )
+    s = s.replace("<!--layout-kits-->", "".join(kits))
+    s = s.replace("<!--part-total-->", str(len(models)))
+    s = s.replace("<!--plate-total-->", str(len(info)))
+    route = Path(__file__).resolve().parents[1] / "docs/brand/route.svg"
+    # The same drawing appears in the README and in the wire path selector.
+    s = s.replace("<!--loom-route-->", route.read_text().replace('xlink:href=', 'href='))
     for token, plate in (("trial", "Fork_trial"), ("mount", "Mount")):
         count = sum(info[plate]["parts"].values())
         s = s.replace(f"<!--{token}-count-->", str(count))

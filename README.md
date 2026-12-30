@@ -4,7 +4,7 @@
 
 Build an automotive wiring harness above a clear workbench. Print a reel for your wire, a clamp for the connector and forks for the branches. Fit each fixture from the front of a **Beta C45PRO DW** panel.
 
-**[Open the print library →](https://3rd-eden.github.io/loomservice/)** · [Check the panel fit](https://3rd-eden.github.io/loomservice/#first-mount) · [Try the clamp in 3D](https://3rd-eden.github.io/loomservice/Guides/Clamp/View.html)
+**[Explore the wall →](https://3rd-eden.github.io/loomservice/)** · [Print library](https://3rd-eden.github.io/loomservice/#plates) · [Check the panel fit](https://3rd-eden.github.io/loomservice/#first-mount) · [Try the clamp in 3D](https://3rd-eden.github.io/loomservice/Guides/Clamp/View.html)
 
 ## Start with one mount
 
@@ -64,6 +64,8 @@ These are workshop prototypes. [Digital checks](docs/Guides/Loom/Checks.md) cove
 Download the repository and open [docs/index.html](docs/index.html) locally to use the library offline. The [build guide](Design/README.md) explains how to change one part and regenerate all affected plates. The [project vision](VISION.md) describes the scope.
 
 ## Licences
+
+[Download the logos and artwork](https://3rd-eden.github.io/loomservice/brand/) in color or one ink.
 
 [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt) covers the original designs, STL and 3MF files, documentation and artwork. [MIT](LICENSES/MIT.txt) covers the software. See the [licence guide and example credit](LICENSE.md) and [third-party notices](NOTICE.md).
 

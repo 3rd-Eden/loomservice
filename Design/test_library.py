@@ -41,6 +41,7 @@ class Links(HTMLParser):
 def links():
     files = [
         *SITE.rglob("*.html"),
+        SITE / "library.css",
         *SITE.rglob("*.md"),
         ROOT / "Design/README.md",
         ROOT / "README.md",
@@ -55,6 +56,9 @@ def links():
         text = path.read_text()
         if path.suffix == ".html":
             page.feed(text)
+            page.urls += re.findall(r'url\(([^()]+\.woff2)\)', text)
+        elif path.suffix == ".css":
+            page.urls = re.findall(r'url\(([^()]+)\)', text)
         else:
             page.urls = re.findall(r"\]\(([^)]+)\)", text)
             for name in re.findall(r"^#+ (.+)$", text, re.M):
@@ -130,6 +134,17 @@ def recipes():
     )
     assert parts["Tape_set"] == parts["Tape_cut"] + parts["Tape"]
     assert parts["Loom_kit"] == heads + wall + wall + wall
+    home = (SITE / "index.html").read_text()
+    for recipe in ("Harness", "Loom_kit"):
+        counts = parts[recipe]
+        result = home.split(f'data-result="{recipe}"', 1)[1].split('</div></div>', 1)[0]
+        for extension in ("3mf", "stl"):
+            assert f'href="Print/{recipe}.{extension}"' in result, recipe
+        assert f'{counts.total()} parts · {counts["Base"]} mounts' in result
+    assert "<!--loom-route-->" not in home and 'id="pair"' in home and 'id="four"' in home
+    assert set(re.findall(r'data-kit="([^"]+)"', home)) == {"Harness", "Loom_kit"}
+    groups = set(re.findall(r'data-group="([^"]+)"', home))
+    assert groups == {"all", *re.findall(r'data-kind="([^"]+)"', home)}
     assert parts["Harness"] == parts["Clamp_with_base"] + parts["Loom_kit"]
     jaw = Counter(["Hold_down"])
     sleeves = Counter(["Braid_small", "Braid_large"])

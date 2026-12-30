@@ -12,4 +12,8 @@ Loom Service is an independent project for the Beta C45PRO DW workshop panel. Re
 
 The lettering, six-wire symbol and routing illustration use original vector paths. The illustration shows how the six leads divide in the [routing example](docs/Guides/Loom/START.md). Its colors identify the two routes. Use the assembly views for the printed parts and your own circuit list for the connections.
 
+## Fonts
+
+The site serves [Space Grotesk](docs/fonts/SpaceGrotesk.txt) and [IBM Plex Mono](docs/fonts/PlexMono.txt) locally. Each font file comes from Fontsource and retains its own copyright notice and SIL Open Font License 1.1.
+
 See [the licence guide](LICENSE.md) for the terms that apply to the original designs, documentation, artwork and software.

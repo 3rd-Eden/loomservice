@@ -4,21 +4,23 @@
 <title>{{title}} · Loom Service</title>
 <link rel="icon" href="{{root}}loom.svg" type="image/svg+xml">
 <style>
-*{box-sizing:border-box}body{margin:0;color:#19272e;background:#eef1f8;font:17px/1.58 system-ui,sans-serif}
-nav{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;background:#09091a;padding:17px max(5vw,calc((100vw - 900px)/2))}
+@font-face{font-family:Space;src:url({{root}}fonts/SpaceGrotesk.woff2) format("woff2");font-weight:300 700;font-display:swap}
+*{box-sizing:border-box}body{margin:0;color:#181d30;background:#eef1f8;font:17px/1.58 system-ui,sans-serif}
+nav{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;background:#070910;padding:17px max(5vw,calc((100vw - 900px)/2))}
 nav a:hover{color:#ff83c4}nav a{font-size:15px;color:#fff;text-decoration:none}nav a:first-child{font-size:19px;font-weight:750;display:flex;gap:10px;align-items:center}
-nav img{width:29px;height:29px}a{color:#1746ab;text-underline-offset:3px}a:hover{color:#ad146f}
-main{width:min(960px,100%);margin:28px auto 60px;padding:clamp(18px,4vw,48px);background:white;border-radius:16px;overflow-wrap:anywhere}
+nav,h1,h2,h3{font-family:Space,system-ui,sans-serif}nav img{width:134px;height:auto}a{color:#1746ab;text-underline-offset:3px}a:hover{color:#ad146f}
+main{width:min(960px,100%);margin:28px auto 60px;padding:clamp(18px,4vw,48px);background:white;border-radius:8px;overflow-wrap:anywhere}
 h1,h2,h3{letter-spacing:-.03em;line-height:1.15;scroll-margin-top:16px}
-h1{font-size:clamp(32px,5vw,48px);margin:0 0 16px}h2{border-top:1px solid #e0e5e3;margin-top:1.5em;padding-top:1em}
-main img{display:block;width:100%;height:auto;border-radius:10px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:15px}
-th,td{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid #dee4e3;min-width:94px;overflow-wrap:normal}
-th{background:#e8efef}tr:nth-child(even){background:#f8f8f6}ul,ol{padding-left:1.4em}li{margin:7px 0}
-footer{padding-top:20px;margin-top:32px;border-top:1px solid #dee4e3}a:focus-visible{outline:3px solid #ed278d;outline-offset:3px}
-@media(max-width:600px){main{margin:0;border-radius:0}body{font-size:16px}nav a{font-size:14px}}
+h1{font-size:clamp(32px,5vw,48px);margin:0 0 16px}h2{border-top:1px solid #e0e4ef;margin-top:1.5em;padding-top:1em}
+main img{display:block;width:100%;height:auto;border-radius:10px}main img[src="Fit.gif"]{max-width:384px;margin:0 auto}
+table{border-collapse:collapse;display:block;overflow-x:auto;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid #dee2f1;min-width:94px;overflow-wrap:normal}
+th{background:#e8edfb}tr:nth-child(even){background:#f7f8fc}ul,ol{padding-left:1.4em}li{margin:7px 0}
+footer{padding-top:20px;margin-top:32px;border-top:1px solid #dee2f1}a:focus-visible{outline:3px solid #ed278d;outline-offset:3px}
+@media(max-width:600px){main{margin:0;border-radius:0}body{font-size:16px}nav a{font-size:14px}nav img{width:120px}}
 @media print{body{background:white}nav,footer{display:none}table{font-size:11px;overflow:visible}main{padding:0}tr,img{break-inside:avoid}}
 </style></head>
-<body><nav><a href="{{root}}index.html"><img src="{{root}}brand/signal.svg" alt="">Loom Service</a><a href="{{root}}index.html#plates">Choose a plate →</a></nav>
+<body><nav><a href="{{root}}index.html"><img src="{{root}}brand/logo.svg" width="720" height="196" alt="Loom Service"></a><a href="{{root}}index.html#plates">Choose a plate →</a></nav>
 <main>{{content}}
 <footer><a href="{{root}}index.html#parts">Find a spare part</a> · <a href="https://github.com/3rd-Eden/loomservice">GitHub</a> · <a href="https://github.com/3rd-Eden/loomservice/blob/main/LICENSE.md">Licences</a></footer>
 </main></body></html>

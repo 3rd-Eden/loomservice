@@ -166,8 +166,20 @@ Review the pictures before publication. Update the assembly steps and estimates 
 
 Edit [the library template](library.html) and [its stylesheet](../docs/library.css) for the front page. The [symbol](../docs/brand/signal.svg) follows the six leads in the routing example. The two magenta lines go to the former. The four blue lines go to the comb. Use [the single-color mark](../docs/brand/split.svg) and [dark lettering](../docs/brand/wordmark-ink.svg) on light backgrounds. The colors in this diagram have no effect on the AMS assignments.
 
+The [page generator](guide.py) inserts [the routing drawing](../docs/brand/route.svg), part counts and download links. Edit [the controls](../docs/library.js) for the fixture gallery, route selection and filters. Run `./Rebuild.command` to refresh the library and the assembly guides. Keep the two font licences with the [local fonts](../docs/fonts/). Use the Latin files from `@fontsource-variable/space-grotesk` and `@fontsource/ibm-plex-mono` 6.0.2.
+
+To update the landing page images, use the Blender environment above. Check the preview files in `.venv/figures/site` before you replace the [published images](../docs/studio/).
+
+```sh
+.venv/bin/python -B Design/draw_parts.py
+"$VISUAL_PYTHON" -B Design/draw_site.py --preview
+"$VISUAL_PYTHON" -B Design/draw_site.py
+```
+
+Append one or more names to select specific views. Use `Lead`, `Split`, `Comb`, `Turn`, `Path` or `Mount`.
+
 The normal build updates the three assembled fork views. If the fork assembly changes, run `.venv/bin/python -B Design/fork_view.py` from the repository root with FFmpeg on the path. Review [the animation](../docs/Guides/Forks/Fit.gif) before publication. The animation shows assembly positions. It does not test the printed fit.
 
-The [header](Artwork/header.svg) and [link preview](Artwork/cover.svg) refer to the same vector artwork as the site. To export the PNGs, make `@resvg/resvg-js` 2.6.2 available to Node and run `node Design/Artwork/export.cjs`. The captions use Menlo and Helvetica Neue on macOS. Check the preview at card size and update the social preview in the repository settings if it changes.
+The [header](Artwork/header.svg) and [link preview](Artwork/cover.svg) refer to the same vector artwork as the site. To export the PNGs and [combined logos](../docs/brand/index.html), make `@resvg/resvg-js` 2.6.2 available to Node and run `node Design/Artwork/export.cjs`. The captions use Menlo and Helvetica Neue on macOS. Check the preview at card size and update the social preview in the repository settings if it changes.
 
 Read the [licence guide](../LICENSE.md) before you share a revision. Use the applicable licence for each contribution and retain third-party notices.
