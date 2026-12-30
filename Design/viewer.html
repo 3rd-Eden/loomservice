@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loom Service · Connector clamp • Beta C45PRO</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3ef;color:#192429;font:16px/1.45 system-ui,sans-serif}
+main{width:min(1360px,96%);margin:0 auto 42px}a{color:#81350e;text-underline-offset:3px}h1{font-size:clamp(28px,4vw,47px);letter-spacing:-.05em;line-height:1.04;margin:6px 0 20px}
+nav,.tabs,.row,.tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}nav{justify-content:space-between;margin:22px 0}
+nav strong{font-size:12px;letter-spacing:2px}.wrap{display:grid;grid-template-columns:minmax(0,1fr) 325px;gap:16px;margin-top:12px}
+button,select{font:inherit;font-weight:600;cursor:pointer;background:white;border:1px solid #c9ced0;border-radius:8px;padding:10px 14px;color:#213033}
+button:disabled{opacity:.42;cursor:default}button:not(:disabled):hover{border-color:#b14d17}button[aria-pressed=true],.action{color:white;background:#202e34;border-color:#202e34}
+select{max-width:100%;width:100%;font-size:15px}aside{padding:21px;background:white;border-radius:14px}p{margin:8px 0 16px}
+#stage{min-width:0;position:relative;overflow:hidden;border-radius:15px;background:radial-gradient(ellipse at 42% 38%,#36454b,#121b20 91%);height:clamp(530px,68vh,880px)}
+canvas{height:100%;width:100%;display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+.tools{position:absolute;bottom:12px;right:12px}.tools button{background:#1b262ddd;border-color:#62757d;color:#fff;padding:6px 11px;font-size:15px}
+#status{position:absolute;top:15px;left:15px;letter-spacing:.04em;font:600 14px ui-monospace,monospace;color:#f4f5f2;pointer-events:none}
+.tag{display:block;color:#a33d0e;font-size:12px;letter-spacing:.12em;font-weight:760;text-transform:uppercase}
+h2{font-size:22px;letter-spacing:-.03em;line-height:1.16;margin:.3em 0}.row{justify-content:space-between}
+input[type=range]{width:100%;accent-color:#ba4d14;margin:12px 0}output{font-variant-numeric:tabular-nums;font-weight:650}
+#pull{min-width:100%;margin:12px 0}#pull[aria-pressed=true]{background:#98400e}
+small{display:block;color:#505f64;margin:8px 0 14px}hr{border:none;border-bottom:1px solid #dfe3e4;margin:16px 0}
+#tip{margin-top:0;font-size:15px}#fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#162024}
+[hidden]{display:none!important}.summary{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px;color:#43535a;margin-top:14px}
+@media(max-width:850px){.wrap{grid-template-columns:1fr}#stage{height:clamp(316px,48vh,560px)}.tabs button{flex:1;padding:9px 5px;font-size:14px}nav{margin:14px 0}.tools{gap:4px;bottom:6px;right:6px}aside{padding:16px}#status{font-size:12px}main{width:94%}#tip{margin-bottom:8px}}
+#animate,#section{width:100%;margin:12px 0 0}.stepper .row button{font-size:15px;padding:8px 11px}#partText{min-height:5.4em;font-size:16px}#motionLegend{margin-top:16px}#note{margin-top:15px;font-size:15px}#pull:disabled{opacity:.55}.stepper{border-top:1px solid #e1e4e6;padding-top:16px}
+</style></head>
+<body><main>
+<nav><strong>BETA C45PRO &nbsp; / &nbsp; FIXTURES</strong><a href="../../index.html#clamp">Back to print plates</a></nav>
+<h1>Connector clamp</h1>
+<div class="tabs" role="group" aria-label="View"><button data-mode="use" aria-pressed="true">In use</button><button data-mode="parts">Spindle</button><button data-mode="arm">Thread</button><button data-mode="toe">Pad</button></div>
+<div class="wrap">
+<div id="stage">
+<canvas id="model" tabindex="0" aria-label="3D model. Drag or use arrow keys to orbit. Press Home to reset the view."></canvas>
+<img id="fallback" hidden src="Working.png" alt="Clamp holding a connector">
+<span id="status">Loading the assembly…</span>
+<div class="tools" role="group" aria-label="Camera"><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button><button id="reset">Reset view</button></div></div>
+<aside>
+<span class="tag" id="step">Position the housing</span><h2 id="title">Grip the solid sides</h2><p id="tip">Face the latch toward you. Leave the seals and mating lip clear.</p>
+<div id="controls">
+<label for="size" class="tag">Reference housing</label><select id="size"><option value="">Empty jaws</option></select>
+<small id="ref"></small>
+<div class="row"><label for="gap">Jaw opening</label><output id="mm"></output></div><input id="gap" type="range" min="8" max="50" value="18.19" step="0.01">
+<div class="row"><button id="fit">Fit width</button><button id="open">Open jaws</button></div>
+<div id="orient"><hr><div class="row"><strong>Index angle</strong><output id="degrees"></output></div>
+<button id="pull" class="action" aria-pressed="false">Pull forward 3 mm</button>
+<div class="row"><button id="ccw" disabled>↺ +30°</button><button id="cw" disabled>↻ −30°</button></div>
+<small id="hint">Support the base. Pull the solid frame to free the pins.</small></div>
+</div>
+<div id="pivotControls" class="stepper" hidden>
+<div class="row"><label for="pivot" class="tag">Assembly step</label><output id="partStep"></output></div>
+<input type="range" id="pivot" min="0" max="5" value="0" step="1">
+<div class="row"><button id="prev">← Back</button><button id="next" class="action">Next step →</button></div>
+<p id="partText" aria-live="polite"></p>
+</div>
+<div id="padControls" class="stepper" hidden>
+<div class="row"><label for="slide" class="tag">Slide toward wall</label><output id="distance"></output></div>
+<input type="range" id="slide" min="0" max="60" step="1" value="0">
+<div class="row"><button data-pose="0">Start</button><button data-pose="44">Flex</button><button data-pose="60">Seat</button></div>
+<button id="animate" class="action">Play insertion</button>
+<button id="section" aria-pressed="false">Show section</button>
+<small id="motionLegend"></small>
+</div>
+<p id="note" hidden></p>
+</aside></div>
+<div class="summary"><span>Drag to orbit. Use + or − to zoom. <a href="START-guide.html">Open assembly instructions</a>.</span><span>Geometric reference only. Verify fit on your own housings.</span></div>
+</main>
+<script>
+'use strict';
+const by=id=>document.getElementById(id);
+const refs=__REFS__;
+const parts=__DATA__;
+const slide=by('slide'),pivot=by('pivot');
+const footPath=__SLIDE__,spindlePath=__PIVOT__;
+const mountNotes=[
+ 'The carrier and leaf spring print as one piece. Identify the round washer and the U-shaped spindle keeper.',
+ 'Face the spindle toward you. Slide the carrier onto it with the threaded arm at the top. Seat all four locating pins.',
+ 'Slide the washer over the spindle until it rests against both contact points on the leaf spring.',
+ 'Hold the washer back just enough to expose the groove. Align the open end of the keeper above the groove.',
+ 'Keep pressure on the washer. Push the keeper down by its crossbar until both arms close around the groove.',
+ 'Ease off the washer. Check both keeper arms. Leave the keeper in place when you pull and turn the clamp.'
+];
+let cutaway=false,playing=false,frame=0,staticOnly=false;
+const modes=['use','parts','arm','toe'];
+const names=Object.keys(refs);
+const gap=by('gap'),size=by('size'),canvas=by('model'),gl=canvas.getContext('webgl2',{antialias:true});
+const segments={
+ use:['Position the housing','Grip the solid sides','Keep the latch facing you. Leave the seal and mating lip clear.',''],
+ parts:['Fit the spindle','Work from the base out','Use the six steps to see how the washer and keeper hold the spring.',''],
+ arm:['Upper arm section','Start the screw by hand','The thread is in the upper arm. The extra clearance on one side helps the roof print sideways.','The thumbwheel and screw print as one piece. Move the slider to turn the screw. One full turn moves it 3 mm. Stop if it binds.'],
+ toe:['Pressure pad','Slide the pad in from the front','Face the fingers toward the wall. Keep the flat face down. Align the floor of the pocket with the end of the screw.','The fingers are part of the pad. Their flex is approximate. Tug gently on the fitted pad and check that it rises with the screw.']
+};
+for(const name of names)refs[name].forEach((a,i)=>size.add(new Option(name+' · '+(i?'receptacle':'plug'),name+'/'+i)));
+size.value="DT 6/0";
+let mode='use',yaw,pitch,zoom,angle=0,pull=0,scene={},ready=false;
+const rad=a=>a*Math.PI/180;
+function m4(a,b){const r=new Float32Array(16);for(let i=0;i<16;i++)for(let j=0;j<4;j++)r[i]+=a[(i%4)+j*4]*b[(i>>2)*4+j];return r}
+const stack=(...list)=>list.reduce(m4),T=(x=0,y=0,z=0)=>[1,0,0,0,0,1,0,0,0,0,1,0,x,y,z,1],
+scale=(x,y,z)=>[x,0,0,0,0,y,0,0,0,0,z,0,0,0,0,1],cs=a=>Math.cos(rad(a)),sn=a=>Math.sin(rad(a)),
+X=a=>[1,0,0,0,0,cs(a),sn(a),0,0,-sn(a),cs(a),0,0,0,0,1],
+Y=a=>[cs(a),0,-sn(a),0,0,1,0,0,sn(a),0,cs(a),0,0,0,0,1],
+Z=a=>[cs(a),sn(a),0,0,-sn(a),cs(a),0,0,0,0,1,0,0,0,0,1];
+const orange=[1,.42,.095],grey=[.36,.42,.46],dark=[.23,.27,.32],mint=[.12,.8,.67],blue=[.23,.64,1],silver=[.75,.8,.82];
+function pipe(type,source){
+ const shader=gl.createShader(type);gl.shaderSource(shader,source);gl.compileShader(shader);
+ if(!gl.getShaderParameter(shader,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(shader));
+ return shader;
+}
+let mat,projection,color;
+async function setup(){
+ if(!gl)throw Error('WebGL is unavailable');
+ const pr=gl.createProgram();
+ gl.attachShader(pr,pipe(gl.VERTEX_SHADER,`#version 300 es
+ layout(location=0) in vec3 position;
+ uniform mat4 model,projection;
+ out vec3 pos;
+ void main(){vec4 v=model*vec4(position,1.);pos=v.xyz;gl_Position=projection*v;}`));
+ gl.attachShader(pr,pipe(gl.FRAGMENT_SHADER,`#version 300 es
+ precision highp float;
+ in vec3 pos;
+ uniform vec3 color;
+ out vec4 pixel;
+ void main(){
+  vec3 n=normalize(cross(dFdx(pos),dFdy(pos)));
+  vec3 key=normalize(vec3(-.55,.91,.44)), edge=normalize(vec3(.86,.06,.21));
+  float d=.45+.59*max(0.,dot(n,key))+.24*max(0.,dot(n,edge))+.08*n.y;
+  float spec=.14*pow(max(0.,dot(n,normalize(vec3(-.4,.62,1.)))),25.);
+  float rim=.11*pow(1.-max(0.,n.z),3.);
+  pixel=vec4(color*d+spec+rim*vec3(.69,.85,.96),1.);
+ }`));
+ gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(pr));
+ gl.useProgram(pr);gl.enable(gl.DEPTH_TEST);
+ mat=gl.getUniformLocation(pr,'model');projection=gl.getUniformLocation(pr,'projection');color=gl.getUniformLocation(pr,'color');
+ for(const [name,[n,encoded]] of Object.entries(parts)){
+   const raw=Uint8Array.from(atob(encoded),c=>c.charCodeAt(0));
+   const bytes=await new Response(new Blob([raw]).stream().pipeThrough(new DecompressionStream('deflate'))).arrayBuffer();
+   const vao=gl.createVertexArray();gl.bindVertexArray(vao);
+   gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(bytes,0,n*3),gl.STATIC_DRAW);
+   gl.vertexAttribPointer(0,3,gl.FLOAT,false,0,0);gl.enableVertexAttribArray(0);
+   const triangles=new Uint32Array(bytes,n*12);
+   gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,triangles,gl.STATIC_DRAW);
+   scene[name]={vao,count:triangles.length};
+ }
+ ready=true;render();
+}
+function reference(){
+ if(!size.value)return null;const [k,i]=size.value.split('/');return refs[k][+i];
+}
+function render(){
+ const g=mode==='toe'?27:Number(gap.value),ref=reference();
+ const step=Number(pivot.value), [dist,flex]=footPath[+slide.value];
+ const loose=ref&&g>ref[1]+.005;
+ if(mode==='toe'){
+  by('distance').textContent=dist?dist+' mm left':'Seated';
+  by('section').textContent=cutaway?'Show whole pad':'Show section';
+  by('section').setAttribute('aria-pressed',String(cutaway));
+  for(const button of document.querySelectorAll('[data-pose]'))button.setAttribute('aria-pressed',String(+button.dataset.pose===+slide.value));
+  by('motionLegend').textContent=dist===0?'The lips sit over the wide tip. Check that the narrow neck is inside the opening.':flex?'Both fingers flex around the button. Keep the heel in line with the screw.':'Slide the pad along the flat end of the screw. Keep the open end first.';
+ }
+ if(mode==='parts'){
+   by('partStep').textContent=(step+1)+' / 6';
+   by('partText').textContent=mountNotes[step];
+   by('prev').disabled=!step;by('next').disabled=step===5;
+ }
+ if(staticOnly)return;
+ by('mm').textContent=g.toFixed(2)+' mm';by('degrees').textContent=((angle%360+360)%360)+'°';
+ by('pull').textContent=pull?'Release to seat':'Pull forward 3 mm';
+ by('pull').setAttribute('aria-pressed',String(!!pull));
+ by('cw').disabled=by('ccw').disabled=!pull;
+ by('fit').disabled=!ref||!!pull; for(const node of [gap,size,by('open')])node.disabled=!!pull;
+ by('pull').disabled=!!loose&&!pull;
+ const corner=ref?2*Math.hypot(ref[0]/2,Math.max(16,ref[1]-16))*Math.sin(Math.PI/12):0;
+ const advice=ref?'Free the leads first. One step moves the far corner of this housing about '+corner.toFixed(1)+' mm.':'Brace the base. Pull the solid frame to clear the pins.';
+ by('hint').textContent=loose?'Support the loose housing. Fit the width or choose empty jaws before turning.':pull?'Turn one or more steps, then release. Keep slack in the leads.':advice;
+ by('ref').textContent=ref?'Example envelope '+ref.join(' × ')+' mm. Middle value = nominal width.':'Use the empty clamp to check travel.';
+ if(!ready)return;
+ by('status').textContent=mode==='use'?(pull?'PINS CLEAR':'SEATED')+'  /  '+by('degrees').textContent:({arm:'3 mm pitch',toe:(dist===0?'SEATED':flex?'FINGERS OPEN':'ALIGN THE TIP')+(cutaway?'  /  SECTION':''),parts:'SPINDLE  /  '+(step+1)+' OF 6'})[mode];
+ const d=Math.min(devicePixelRatio,2),W=Math.round(canvas.clientWidth*d),H=Math.round(canvas.clientHeight*d);
+ if(canvas.width!==W||canvas.height!==H){canvas.width=W;canvas.height=H}
+ gl.viewport(0,0,W,H);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+ const a=mode==='use'?angle:0,p=mode==='use'?pull:0;
+ const [cx,cy,cz,span]=({use:[-sn(a)*(g+35)/2,cs(a)*(g+35)/2,44,Math.max(145,g+122)],arm:[0,53,62,54],toe:[0,g-11,70,50],parts:[[0,14,72,172],[0,14,51,124],[0,14,38,108],[0,8,39,80],[0,6,37,74],[0,6,37,74]][step]})[mode];
+ const v=stack(X(pitch),Y(-yaw),T(-cx,-cy,-cz));
+ const z=2*zoom/span;
+ gl.uniformMatrix4fv(projection,false,scale(z*Math.min(1,H/W),z*Math.min(1,W/H),-.0025));
+ function draw(n,ma,t=T()){
+  gl.bindVertexArray(scene[n].vao);
+  gl.uniformMatrix4fv(mat,false,m4(v,t));gl.uniform3fv(color,ma);
+  gl.drawElements(gl.TRIANGLES,scene[n].count,gl.UNSIGNED_INT,0)
+ }
+ const rot=stack(T(0,0,p),Z(a));
+ if(mode==='use'||mode==='parts'){
+  if(mode==='use'){
+   draw('base',grey);draw('key',orange);draw('plugL',dark);draw('plugR',dark);
+  }
+  draw('hub',grey);
+  if(mode==='parts'){
+   const [t,q,w,y,k,spread]=spindlePath[step];
+   draw('rigid',orange,T(0,0,t));
+   draw(q===0?'unstressed':q===1.6?'pressed':'leaf',[.65,.83,.31],T(0,0,t));
+   draw('washer',silver,T(0,0,w));
+   draw(spread?'spread':'keeper',blue,T(0,y,k));
+   return;
+  }
+  draw('rigid',orange,rot);
+  draw(p?'loaded':'leaf',[.65,.83,.31],rot);
+  draw('washer',silver);
+  draw('keeper',blue);
+ }
+ if(mode==='arm')draw('cut',orange);
+ draw('wheel',dark,stack(rot,T(0,g+60.9,62),X(90),Z(-120*(g-7.1))));
+ if(mode==='toe'){
+  draw(cutaway?'half'+flex:(flex?'shoe'+flex:'shoe'),mint,stack(T(0,g-16,62+dist),X(-90)));
+ }else if(mode==='use')draw('shoe',mint,stack(rot,T(0,g-16,62),X(-90)));
+ if(ref&&mode==='use'&&(g<ref[1]+.01||angle%360===0)){
+  const [l,h,b]=ref;
+  const block=(x,y,z,i,j,k,col)=>draw('box',col,stack(rot,T(x,y+h/2-16,z+62),scale(i,j,k)));
+  block(0,0,-1.7,l,h,b-3.4,silver);
+  block(0,0,b/2-1.7,14,6,3.4,grey);
+  block(-l/2,0,-1.7,1,h-2,b-5,dark);
+  block(l/2,0,-1.7,1,h-2,b-5,dark);
+ }
+}
+function reset(){
+ [yaw,pitch]=({use:[-36,15],parts:[63,14],arm:[-75,10],toe:cutaway?[-72,14]:[-57,35]})[mode]; zoom=1;render()
+}
+function choose(next){
+ stopPlay();mode=next;pull=0;
+ for(const el of document.querySelectorAll('[data-mode]'))el.setAttribute('aria-pressed',String(el.dataset.mode===next));
+ const [step,title,tip,note]=segments[mode];
+ for(const [k,s] of Object.entries({step,title,tip,note}))by(k).textContent=s;
+ by('pivotControls').hidden=mode!=='parts';by('padControls').hidden=mode!=='toe';
+ by('controls').hidden=mode==='parts' ||mode==='toe'; by('orient').hidden=mode!=='use'; by('note').hidden=!note;
+ reset();
+}
+function stopPlay(){
+ playing=false; cancelAnimationFrame(frame); by('animate').textContent='Play insertion';
+}
+by('animate').onclick=()=>{
+ if(playing){stopPlay();return}
+ if(+slide.value===60)slide.value=0;
+ const t0=performance.now(),from=+slide.value;
+ playing=true;by('animate').textContent='Pause';
+ function tick(t){
+  if(!playing)return;
+  slide.value=Math.min(60,from+Math.floor(Math.max(0,t-t0)/65));render();
+  if(+slide.value<60)frame=requestAnimationFrame(tick);else stopPlay();
+ }
+ frame=requestAnimationFrame(tick);
+};
+by('section').onclick=()=>{cutaway=!cutaway;reset()};
+for(const button of document.querySelectorAll('[data-pose]'))button.onclick=()=>{
+ stopPlay();slide.value=button.dataset.pose;render()
+};
+slide.oninput=()=>{stopPlay();render()};
+pivot.oninput=render;
+by('next').onclick=()=>{pivot.stepUp();render()};
+by('prev').onclick=()=>{pivot.stepDown();render()};
+function fromHash(){const m=location.hash.slice(1);choose(modes.includes(m)?m:'use')}
+for(const btn of document.querySelectorAll('[data-mode]'))btn.onclick=()=>{
+ if(location.hash==='#'+btn.dataset.mode)choose(btn.dataset.mode);
+ else location.hash=btn.dataset.mode
+};
+window.onhashchange=fromHash;
+size.onchange=()=>{const r=reference();gap.min=r?r[1]:8;gap.value=r?r[1]:27;render()};
+by('pull').onclick=()=>{pull=pull?0:3;render()};
+by('ccw').onclick=()=>{if(pull)angle+=30;render()};
+by('cw').onclick=()=>{if(pull)angle-=30;render()};
+by('fit').onclick=()=>{gap.value=gap.min;render()};by('open').onclick=()=>{gap.value=50;render()};
+gap.oninput=render;by('reset').onclick=reset;
+function magnify(a){zoom=Math.min(3,Math.max(.5,zoom*a));render()}
+by('minus').onclick=()=>magnify(.8);by('plus').onclick=()=>magnify(1.25);
+let drag=null;
+function orbit(dx,dy){yaw+=dx;pitch=Math.max(-89,Math.min(89,pitch+dy));render()}
+canvas.onpointerdown=e=>{drag=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId)};
+canvas.onpointermove=e=>{if(drag){orbit((drag[0]-e.clientX)*.45,(e.clientY-drag[1])*.45);drag=[e.clientX,e.clientY]}};
+canvas.onpointerup=canvas.onlostpointercapture=()=>{drag=null};
+canvas.onkeydown=e=>{
+ let action={ArrowLeft:()=>orbit(10,0),ArrowRight:()=>orbit(-10,0),ArrowUp:()=>orbit(0,10),ArrowDown:()=>orbit(0,-10),Home:reset}[e.key];if(action){e.preventDefault();action()}
+};
+window.onresize=render;size.onchange();fromHash();
+setup().catch(e=>{stopPlay();staticOnly=true;mode='use';by('pivotControls').hidden=by('padControls').hidden=true;window.onhashchange=null;by('step').textContent='Connector clamp';by('title').textContent='Assembly guide';by('note').hidden=true;by('fallback').hidden=false;by('status').textContent='Static preview';by('controls').hidden=true;by('tip').textContent='Open the print library for the illustrated guide. This browser could not load the 3D view.';document.querySelector('.tabs').hidden=true;document.querySelector('.tools').hidden=true;console.warn(e)});
+</script></body></html>

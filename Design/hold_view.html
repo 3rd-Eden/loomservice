@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loom Service · Use the spring jaw and braid guides · Beta C45PRO DW</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#172a31;--accent:#ff8c43;--rust:#9c3c0d;--muted:#43545d}
+body{margin:0;color:var(--ink);background:#f3f2ee;font:17px/1.49 system-ui,sans-serif}
+main{width:min(1360px,100%);margin:auto;padding:0 clamp(16px,3vw,40px) 36px}
+a{color:var(--rust);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
+nav,.heading,.row,.keys,.steps{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+nav{border-bottom:1px solid #cbd2d0;padding:19px 0;font-weight:650;font-size:15px;gap:8px 18px}
+nav strong{margin-right:auto}nav a{color:inherit;text-decoration:none}nav a:hover{text-decoration:underline}
+nav strong,.label{font-weight:770;letter-spacing:.1em;text-transform:uppercase;font-size:13px}
+h1,h2,h3,p,figure,ol{margin:0}
+h1,h2,h3{letter-spacing:-.043em;line-height:1.1}h1{font-size:clamp(34px,4.2vw,55px)}h2{font-size:clamp(26px,3vw,38px)}h3{font-size:23px}
+p+p{margin-top:10px}.heading{margin:25px 0 16px;justify-content:space-between}
+.heading a,footer a{font-weight:650}
+.tool,.wide{display:grid;grid-template-columns:1.7fr 1fr;border-radius:16px;overflow:hidden;background:white}
+.drawing{background:#152730;color:#e3edf0;align-content:center;min-width:0}
+.drawing svg{display:block;width:100%;height:auto}.drawing text{font:650 20px system-ui,sans-serif;fill:#dcebef}
+.drawing .key{font-size:16px;letter-spacing:1px;fill:#a7bac5}
+.control{padding:clamp(19px,2.1vw,30px);display:flex;flex-direction:column;justify-content:center;gap:15px}
+.label{color:var(--rust);display:block}.keys,.steps{gap:7px}.row{gap:10px}.steps{justify-content:space-between}
+button{color:inherit;font:inherit;font-size:16px;font-weight:640;cursor:pointer;background:#e8edeb;border:0;border-radius:8px;padding:9px 13px}
+button:hover{background:#cfdee0}button[aria-pressed=true]{background:#223944;color:white}
+button.action{background:var(--accent);color:#15252b;flex:1}button.action:hover{background:#ffb079}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #0787ad;outline-offset:3px}
+input[type=range]{accent-color:#c94c0c;display:block;width:100%;height:28px;cursor:grab;margin:4px 0 0}
+.steps button{border:0;padding:5px 0;background:none;color:var(--muted);font-size:14px}
+.steps button[aria-current=true]{color:var(--rust);text-decoration:underline;text-underline-offset:4px}
+#instruction{min-height:5.8em}.sub{color:var(--muted);font-size:15px}
+figure,.card{overflow:hidden;background:#fff;border-radius:13px}img{width:100%;height:auto;display:block}
+figure>a,.wide>a{display:block;cursor:zoom-in}
+figcaption,.card{padding:18px 22px 22px}figcaption b,h3{display:block;margin-bottom:7px;font-size:22px;letter-spacing:-.025em}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.grid.three{grid-template-columns:repeat(3,1fr)}
+.wide{grid-template-columns:1.42fr 1fr;align-items:center}.wide .card{padding:24px}.wide li+li{margin-top:9px}
+ol{padding-left:22px}li::marker{font-weight:740;color:var(--rust)}
+aside{border-left:4px solid #ed742c;margin:18px 0;padding:16px 21px;background:#eae7df}
+table{width:100%;border-collapse:collapse;line-height:1.4;text-align:left;background:#fff}
+td,th{font-variant-numeric:tabular-nums;padding:11px 15px;border-bottom:1px solid #d5dad9}
+th{font-size:15px;background:#e1e6e3}td:first-child{font-weight:675}
+footer{border-top:1px solid #cbd2d0;padding-top:16px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+@media(max-width:1020px){
+.tool{grid-template-columns:1.45fr 1fr}.wide{grid-template-columns:1fr 1fr}
+.control{padding:16px;gap:10px}.keys button{padding:8px 12px}.card,figcaption{padding:17px}
+#instruction{min-height:6em}}
+@media(max-width:820px){
+.tool,.wide,.grid.three{grid-template-columns:1fr}.grid.three{gap:16px}.control{padding:21px}
+#instruction{min-height:auto}.grid.three figure{display:grid;grid-template-columns:1fr 1fr;align-items:center}
+.grid{gap:12px}.drawing svg{max-height:440px}.keys button{flex:1}}
+@media(max-width:630px){
+nav strong{width:100%}nav{gap:7px 15px}body{font-size:16px}.heading{margin:22px 0 13px;gap:9px}
+.grid,.grid.three figure{grid-template-columns:1fr}.grid,.grid.three{gap:14px}
+td,th{padding:9px 7px;font-size:14px}.control,.wide .card,.card,figcaption{padding:16px}.steps button{font-size:13px}
+.keys button,.row button{font-size:15px;padding:9px 10px}.drawing text{font-size:25px}.drawing .key{font-size:20px}
+aside{padding:13px 15px}footer{font-size:15px}}
+
+.plates{margin:18px 0 25px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.kit{border-radius:13px;background:#fff;overflow:hidden;display:flex;flex-direction:column}
+.kit svg{width:100%;height:183px;display:block;background:#edf1f0}
+.kit>div{flex:1;display:flex;flex-direction:column;padding:17px}
+.kit .label{font-size:13px;letter-spacing:.02em;text-transform:none}
+.kit h3{margin:6px 0 11px}.kit p{flex:1;font-size:16px;margin-bottom:12px}
+.downloads{display:flex;gap:8px}.downloads a{font-size:15px;font-weight:650;text-decoration:none;background:#e8edeb;border-radius:7px;padding:8px 13px;color:var(--ink)}.downloads a:first-child{color:#fff;background:#1e3640}
+.downloads a:hover{background:#a53c0c;color:#fff}
+@media(max-width:1060px){.plates{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:580px){.plates{grid-template-columns:1fr}.kit svg{height:170px}}
+</style></head>
+<body><main>
+<nav><strong>Loom Service &nbsp; / &nbsp; Beta C45PRO DW</strong><a href="../../index.html#wrapping">Library</a><a href="#plates">Plates</a><a href="#branch">Branch</a><a href="#braid">Braid</a><a href="../Concept/Options.html">Five concepts</a></nav>
+<div class="heading"><h1>Spring hold-down</h1><a href="../../Print/Hold_trial.3mf">Trial plate for one existing base ↗</a></div>
+<section class="tool" aria-label="Interactive side view">
+<div class="drawing">
+<svg viewBox="0 0 844 480" role="img" aria-labelledby="picture note">
+<title id="picture">Side view of the spring jaw and wire bundle</title>
+<desc id="note">The fixed stop is at the top. Lift the outer tab from below. Raise the bundle over the lip and bring it towards you.</desc>
+<defs><pattern id="grid" width="32.5" height="32.5" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.15" fill="#435762"/></pattern></defs>
+<rect width="820" height="470" fill="url(#grid)"/>
+<text class="key" x="30" y="34">WALL</text><text class="key" text-anchor="end" x="814" y="34">FRONT →</text>
+<g transform="translate(61,314) scale(6.5,-6.5)" stroke-linejoin="round" fill-rule="evenodd">
+<rect x="-2.1" y="-25" width="2.1" height="62" rx=".35" fill="#708792"/>
+<path d="{{base}}" fill="#445d69" stroke="#90a5b0" stroke-width=".2"/>
+<path id="jaw" d="{{initial}}" fill="#ff863f" stroke="#ffb378" stroke-width=".18"/>
+<path d="{{key}}" fill="#ddded3" stroke="#30434b" stroke-width=".16"/>
+<path id="track" d="" fill="none" stroke="#8fdccb" stroke-width=".52" stroke-dasharray="1.5 1.15"/>
+<g id="cable" transform="translate(61.5,-6.585) scale(3.5)">
+<circle r="1" fill="#0b242c" stroke="#83dfc6" stroke-width=".09"/>
+<circle r=".267" fill="#e1ceb5"/>
+<circle cx="0" cy=".592" r=".265" fill="#7dd9c7"/>
+<circle cx="0" cy="-.592" r=".265" fill="#8bbaf0"/>
+<circle cx=".514" cy=".296" r=".265" fill="#518fdf"/>
+<circle cx="-.514" cy=".296" r=".265" fill="#f3cb5f"/>
+<circle cx=".514" cy="-.296" r=".265" fill="#ea8357"/>
+<circle cx="-.514" cy="-.296" r=".265" fill="#f8f6df"/>
+</g></g>
+<g fill="#9ce5d2" text-anchor="middle">
+<g transform="translate({{thumb}})">
+<circle r="{{radius}}" stroke="#7ab5ac" stroke-width="2" fill-opacity=".09"/>
+<text y="-15">Thumb</text>
+<path d="M-5 0 H5 V38 H18 L0 60 L-18 38 H-5 Z"/></g>
+<g id="finger">
+<circle r="{{radius}}" stroke="#7ab5ac" stroke-width="2" fill-opacity=".09"/>
+<path id="force" d="M-5 0 H5 V-38 H18 L0 -60 L-18 -38 H-5 Z"/>
+<text y="32">Finger</text></g></g>
+</svg></div>
+<div class="control">
+<div class="label" id="diameters">Bundle diameter</div>
+<div class="keys" role="group" aria-labelledby="diameters">
+<button data-size="4" aria-pressed="false">4 mm</button><button data-size="7" aria-pressed="true">7 mm</button><button data-size="10" aria-pressed="false">10 mm</button>
+</div>
+<div id="instruction"><h3 id="step">Hold the branch</h3><p id="guide">Rest your thumb on the ribs nearest the wall. Put one finger under the outer end of the tab. Support the loom with your other hand.</p></div>
+<div><label class="label" for="cycle">Move the jaw and wire</label>
+<input id="cycle" type="range" min="0" max="{{done}}" step="1" value="0">
+<div class="steps"><button data-stop="0">Held</button><button data-stop="{{lifted}}">Open</button><button data-stop="{{removed}}">Clear</button><button data-stop="{{done}}">Empty</button></div></div>
+<div class="row"><button id="play" class="action">Play release</button><button id="load">Play loading</button></div>
+<p class="sub">The circles show 22 mm of space for each fingertip. The motion is an estimate. Check the grip on scrap.</p>
+</div></section>
+<aside><b>Use the short trial first.</b> Use the same base and long key as the forks. Slide the head in from the right and push the key down from above. Test a scrap bundle. Stop if the jaw sticks, turns white or leaves a mark.</aside>
+<div class="grid">
+<figure><a href="Seat.png"><img alt="The rounded pad rests on braid behind the raised front edge." src="Seat.png"></a><figcaption><b>Rest the bundle in the seat</b>Put the sleeve below the round pad. Release the tab slowly. Leave a little slack on both sides. Keep seals and connectors clear.</figcaption></figure>
+<figure><a href="Lift.png"><img alt="With the tab up, the bundle clears the front of the shelf." src="Lift.png"></a><figcaption><b>Lift to release</b>Brace the rear ribs. Lift the tip of the tab. Move the wire up over the lip and towards you. Let go when the wire is past your finger.</figcaption></figure>
+</div>
+<div class="heading"><h2 id="branch">Wrap a Y-junction</h2><a href="../../Print/Branch_set.3mf">Complete plate with three mounts ↗</a></div>
+<div class="wide"><a href="Junction.png"><img src="Junction.png" alt="Three spring jaws around a split leave the centre open for tape."></a>
+<div class="card"><ol>
+<li>Put one jaw on the trunk and one on each outgoing branch. Leave the split and your tape marks in the open space.</li>
+<li>Use short strips of tape in the gap. If your hand touches the next jaw, move that base farther away.</li>
+<li>Support the junction. Free the upper branch first, then the lower branch and the trunk. Take the loom off the wall for a full wrap.</li>
+</ol></div></div>
+<div class="heading"><h2 id="braid">Fit the braided sleeve</h2><a href="../../Print/Braid_guides.3mf">Both guides on one plate ↗</a></div>
+<p>Choose the smallest guide that takes the loose wire ends. Check that the open sleeve passes over the outside of that guide. Try a short offcut first.</p>
+<div class="grid three">
+<figure><a href="Noses.png"><img alt="The loose ends sit in the large guide. A small guide lies beside it." src="Noses.png"></a><figcaption><b>1 · Cover the ends</b>Line up the ends before you fit terminals. Push the wires into the flat end of the guide. Check the jackets through the window.</figcaption></figure>
+<figure><a href="Sleeve.png"><img alt="Expanded braid slides over the smooth nose." src="Sleeve.png"></a><figcaption><b>2 · Move the braid</b>Hold the wires against the inside of the nose. Bunch the sleeve to open it. Feed the braid over the tip in short steps. The guide is a loose cap.</figcaption></figure>
+<figure><a href="Free.png"><img alt="The guide comes off the exposed wire ends." src="Free.png"></a><figcaption><b>3 · Remove the guide</b>When the whole cap comes through the far end, hold the wires and slide the cap forwards. Check that you have the cap before you close the loom.</figcaption></figure>
+</div>
+<div class="heading"><h2>Choose by fit</h2><a href="Hold-guide.html">Print notes and first checks ↗</a></div>
+<table><thead><tr><th>Guide</th><th>Socket Ø</th><th>Outside Ø</th><th>Try on braid</th></tr></thead>
+<tbody>{{sizes}}</tbody></table>
+<aside>The sleeve ranges come from the C3 parts list. Actual openings vary. If the guide catches, stop and work the braid back off. Keep the cap in contact with the wires. Do not pull on it.</aside>
+<div class="heading"><h2 id="plates">Choose a plate</h2><a href="../../index.html#parts">Find a single part ↗</a></div>
+<p>The top views show the two project filaments. Choose your own colors in Studio. The smaller guide uses the accent filament. Each view is at a different scale. The dimensions give the space the parts take up.</p>
+<section class="plates" aria-label="Four print layouts">{{plates}}</section>
+<footer><a href="../../index.html#wrapping">Choose an STL or 3MF plate</a><a href="../Concept/Options.html">View the other five proposals ↗</a></footer>
+</main>
+<script>
+(()=>{
+const frames={{poses}}, end={{done}}, openAt={{lifted}}, clearAt={{removed}};
+const el=id=>document.getElementById(id);
+const slider=el('cycle'), sets=document.querySelectorAll('[data-size]'), stops=document.querySelectorAll('[data-stop]');
+let diameter=7,active=0,way=1;
+function stage(i){
+ if(active&&way<0){
+  if(i>clearAt)return ['Lift the tab','Rest your thumb on the rear ribs. Lift the tip of the tab. Leave room for the wire below your finger.'];
+  if(i>openAt)return ['Guide the bundle in','Move the wire over the lip. Lower it into the seat under the round pad.'];
+  if(i>0)return ['Let the pad settle','Keep the bundle in the seat as you slowly release the tab.'];
+ }
+ if(i===0)return ['Hold the branch','Rest your thumb on the ribs nearest the wall. Put one finger under the outer end of the tab. Support the loom with your other hand.'];
+ if(i<openAt)return ['Lift the tab','Keep the top ribs still. Lift the long tab from below. Leave the bundle in its seat.'];
+ if(i===openAt)return ['The pad is clear','Keep the tab up. Follow the green line over the lip and under your finger.'];
+ if(i<clearAt)return ['Lift over the lip','Raise the bundle slightly and bring it towards you. Keep a little slack on both sides.'];
+ if(i===clearAt)return ['Bundle clear','The wire is past your finger and the tab. You can now let go.'];
+ if(i<end)return ['Release the tab','Let the tab come down slowly. Check that the spring returns.'];
+ return ['Jaw empty','To load a new branch, lift the tab first. Move the bundle over the lip, then release the tab.'];
+}
+function draw(i){
+ slider.value=i;
+ const [path,point,x,y,angle]=frames[diameter][i],d=diameter/2;
+ el('jaw').setAttribute('d',path||frames[diameter][openAt][0]);
+ el('cable').setAttribute('transform','translate('+x+','+y+') scale('+d+')');
+ el('track').setAttribute('d','M'+frames[diameter].slice(openAt,clearAt+1).map(f=>f.slice(2,4).join(',')).join(' L'));
+ el('force').setAttribute('transform','rotate('+(-angle)+')');
+ el('track').style.opacity=i>=openAt&&i<=clearAt?1:0;
+ el('finger').setAttribute('transform','translate('+(61+6.5*point[0])+','+(314-6.5*point[1])+')');
+ const [title,guide]=stage(i);
+ el('step').textContent=title;el('guide').textContent=guide;
+ slider.setAttribute('aria-valuetext',title);
+ stops.forEach(b=>b.setAttribute('aria-current',Number(b.dataset.stop)===i));
+}
+function stop(){
+ cancelAnimationFrame(active);active=0;
+ el('play').textContent='Play release';el('load').textContent='Play loading';
+}
+function play(direction){
+ const pause=active&&way===direction;
+ stop();if(pause)return;
+ way=direction;
+ let first=Number(slider.value);
+ if(direction===1&&first===end)first=0;
+ if(direction===-1&&first===0)first=end;
+ el(way===1?'play':'load').textContent='Pause';
+ const start=performance.now();
+ function tick(now){
+   const i=Math.max(0,Math.min(end,first+direction*Math.max(0,Math.floor((now-start)/93))));
+   if((direction===1&&i===end)||(direction===-1&&i===0))stop();
+   else active=requestAnimationFrame(tick);
+   draw(i);
+ }
+ active=requestAnimationFrame(tick);
+}
+slider.oninput=()=>{stop();draw(Number(slider.value))};
+sets.forEach(b=>b.onclick=()=>{stop();diameter=Number(b.dataset.size);sets.forEach(t=>t.setAttribute('aria-pressed',t===b));draw(Number(slider.value))});
+stops.forEach(b=>b.onclick=()=>{stop();draw(Number(b.dataset.stop))});
+el('play').onclick=()=>play(1);el('load').onclick=()=>play(-1);draw(0);
+})();
+</script>
+</body></html>

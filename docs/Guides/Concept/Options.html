@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loom Service · Five ideas for the loom wall · Beta C45PRO DW</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#172a31;--rust:#a43b0f;--accent:#ff8f4e;--line:#cbd2d0}
+body{margin:0;background:#f3f2ee;color:var(--ink);font:17px/1.49 system-ui,sans-serif}
+main{width:min(1360px,100%);margin:0 auto;padding:0 clamp(16px,3vw,40px) 25px}
+a{color:inherit;text-underline-offset:3px}a:hover,summary:hover{color:var(--rust)}
+nav,header,footer,.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+nav{padding:21px 0;border-bottom:1px solid var(--line);font-size:15px;font-weight:650}
+small,nav b{font-size:12px;font-weight:770;letter-spacing:.13em;text-transform:uppercase}
+nav b{margin-right:auto}nav a{text-decoration:none}nav a+a{margin-left:10px}
+header{margin:25px 0 22px;gap:8px;align-items:end}small{display:block;color:var(--rust);margin:0 0 5px}
+h1,h2,p{margin:0}h1,h2{line-height:1.07;letter-spacing:-.043em}h1{font-size:clamp(34px,4.2vw,59px)}
+header p{font-size:16px;max-width:375px;color:#42555c}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:17px}
+article{grid-column:span 2;display:flex;flex-direction:column;background:#fff;border-radius:13px;overflow:hidden;border:1px solid #e6e5df}
+article:nth-child(-n+2){grid-column:span 3}
+article>a{position:relative;display:block;cursor:zoom-in;background:#34434c}
+article>a::after{content:"↗";position:absolute;bottom:12px;right:12px;display:grid;place-items:center;color:#fff;background:#142028cc;border-radius:50%;width:32px;height:32px}
+article>A:hover:after{background:var(--rust)}
+img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+article:nth-child(-n+2) img{aspect-ratio:1.9;object-position:50% 49%}
+.copy{display:flex;flex-direction:column;flex:1;padding:20px 21px 16px}
+h2{font-size:clamp(23px,2.1vw,30px);margin-bottom:10px}
+.copy>p{margin-bottom:17px;flex:1}
+details{border-top:1px solid #dfe4e1;padding-top:12px;font-size:15px}
+summary{cursor:pointer;font-weight:690}summary::marker{color:var(--rust)}details p{margin:9px 0;color:#41525c}
+footer{padding-top:20px;font-size:15px}footer a{color:var(--rust);font-weight:650}
+button{color:inherit;font:inherit;border:0;border-radius:7px;cursor:pointer;background:#304451;padding:7px 12px}
+button:hover{background:#436073}a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid #359fca;outline-offset:-3px}
+dialog{background:#14232a;color:white;padding:13px;border:none;border-radius:13px;max-width:min(96vw,1350px);max-height:96dvh}
+dialog::backdrop{background:#08191fec}.bar{margin-bottom:10px;font-size:16px}.bar strong{margin-right:auto}
+dialog img{object-fit:contain;max-height:68dvh;height:auto;border-radius:6px;max-width:100%}
+dialog p{margin-top:10px;max-width:82ch;font-size:16px;line-height:1.38;color:#e3e7e5}
+dialog a{color:#ffb47a;font-size:14px}
+@media(max-width:980px){
+.grid{grid-template-columns:1fr 1fr}.grid article:nth-child(n){grid-column:span 1}
+.grid article:nth-child(n) img{aspect-ratio:3/2}.grid article:last-child{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr}
+.grid article:last-child img{height:100%;object-fit:contain}header p{max-width:none}}
+@media(max-width:680px){
+.grid{display:flex;flex-direction:column}.grid article:last-child{display:flex}nav{gap:7px 14px}nav b{display:block;width:100%}header{margin:18px 0}
+.bar strong{width:100%}.copy{padding:17px}dialog img{max-height:47dvh}.bar{font-size:15px;gap:7px}dialog p{font-size:15px}}
+@media(min-width:981px){
+#sheet:target{max-width:1420px;padding:24px 26px;background:#15242b;color:white}
+#sheet:target nav,#sheet:target details,#sheet:target .copy p,#sheet:target article>a:after,#sheet:target footer{display:none}
+#sheet:target article{background:#233740;border:0;border-radius:10px}
+#sheet:target .grid{gap:14px}#sheet:target header{margin:0 0 20px;align-items:center}
+#sheet:target h1{font-size:43px}#sheet:target header small{font-size:14px;color:#ffa161;font-weight:670;margin-bottom:5px}
+#sheet:target header p{max-width:306px;font-size:18px;line-height:1.3;color:#dfebec}
+#sheet:target .copy{padding:15px 19px 18px}#sheet:target .copy small{font-size:14px;color:#ffa161;margin-bottom:3px;letter-spacing:.095em}
+#sheet:target h2{font-size:29px;margin:0}#sheet:target article:nth-child(-n+2) img{aspect-ratio:2}
+}
+
+.picture{position:relative;width:min(102dvh,100%);margin:auto}
+.picture img{max-height:none;aspect-ratio:3/2}
+#arrows{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#arrows .move{stroke:#8ffde5;fill:none;stroke-width:5.5;stroke-linecap:round;filter:drop-shadow(0 1px 2px #001318);marker-end:url(#tip)}
+#arrows rect{fill:#11232bf5;stroke:#9ae5dc;stroke-width:1}
+#arrows text{fill:white;text-anchor:middle;font-weight:650;font-size:21px}
+#markup[aria-pressed=true]{background:#8ffde5;color:#14232a}#markup{font-size:14px}
+@media(max-width:680px){#markup{padding:7px}.bar{gap:6px}.picture{width:min(71dvh,100%)}}
+@media(max-width:360px){.bar button{padding:6px 9px}dialog a{font-size:13px}}
+#twist .copy>a{display:block;color:var(--rust);font-weight:680;margin:0 0 16px}
+#twist img{object-fit:contain;background:#14232a}
+#sheet:target #twist .copy>a{display:none}
+</style>
+</head>
+<body>
+<main id="sheet">
+<nav><b>Loom Service &nbsp; / &nbsp; Beta C45PRO DW</b><a href="Five.png">Overview PNG</a><a href="../Loom/Twist.html">Try the pair twister</a><a href="../../index.html">Print library</a><a href="../Loom/Hold.html">Spring jaw &amp; braid guides</a></nav>
+<header><div><small>Loom Service &nbsp; / &nbsp; Beta C45PRO DW &nbsp; · &nbsp; Design review</small><h1>Five ideas for the loom wall</h1></div><p>B now has a rotating prototype. The other four ideas are for review.</p></header>
+<div class="grid">
+<article id="splice">
+<a href="Splice.png"><img alt="Two orange spring jaws hold the jackets. The copper ends align in the gap between the jaws." src="Splice.png"></a>
+<div class="copy"><small>A &nbsp; / &nbsp; Align two ends</small><h2>Splice fixture</h2>
+<p>Clip each insulated wire into a separate jaw. Bring the two ends into line. Keep the centre clear so you can check the fit and move the sleeve back.</p>
+<details><summary>What to try first</summary><p>Try two existing combs with their slots at the same height. A dedicated jaw would help if a single wire slides out while you position the other one. Take the wires to the bench for crimping and heat.</p></details></div>
+</article>
+<article id="twist">
+<a href="../Loom/Winding.png"><img alt="A green handwheel turns the right grip. Two cut wires run from the fixed grip to the rotating grip." src="../Loom/Winding.png"></a>
+<div class="copy"><small>B &nbsp; / &nbsp; Rotating prototype</small><h2>Twisted-pair fixture</h2>
+<p>Pinch the grips to load two wires. Lift the blue button. Turn the green wheel and let it move left as the pair gets shorter. Park the wheel to tape both ends.</p>
+<a href="../Loom/Twist.html">Turn the wheel in 3D and see both plates ↗</a>
+<details><summary>What changed</summary><p>The right base supports the drive and keeps it in line with the left grip. The spindle slides 55 mm. The wire slots line up for front removal. See the <a href="Twist.png">original hand paddle</a>.</p></details></div>
+</article>
+<article id="portal">
+<a href="Portal.png"><img alt="A sleeved trunk runs through a split ring with a dark inner rim and a wide opening towards the operator." src="Portal.png"></a>
+<div class="copy"><small>C &nbsp; / &nbsp; Set a passage</small><h2>Bulkhead simulator</h2>
+<p>Set the ring at the firewall mark on the layout. Check where each branch leaves the trunk. Bring the loom out through the front gap with the connectors in place.</p>
+<details><summary>What to measure</summary><p>Copy the passage location and direction from the car. This example has a 35 mm inside diameter and a 23 mm opening. The opening must clear the wrapped trunk. The ring is a layout aid only.</p></details></div>
+</article>
+<article id="park">
+<a href="Parking.png"><img alt="Long insulated leads loop loosely around two deep orange posts. Both ends hang down." src="Parking.png"></a>
+<div class="copy"><small>D &nbsp; / &nbsp; Keep leads clear</small><h2>Long-lead parking</h2>
+<p>Loop the unused length of a flying lead over two posts. Leave both ends free. Lift one turn off the front rim when you need more wire.</p>
+<details><summary>Try the current parts</summary><p>Start with two round formers if the bend radius suits the wire. Space them to fit the slack. Deeper posts would help only if the turns crowd the rims. Keep heavy branches off the wall plugs.</p></details></div>
+</article>
+<article id="clock">
+<a href="Clock.png"><img alt="The latch of a grey six-way housing points to a green reference mark on an orange dial." src="Clock.png"></a>
+<div class="copy"><small>E &nbsp; / &nbsp; Match the latch</small><h2>Connector clocking gauge</h2>
+<p>Look into the mating face. Support the housing by hand and mark the latch angle on the ring. Match that mark on the next loom before you wrap the last section.</p>
+<details><summary>How it differs from the clamp</summary><p>The clamp turns the run across the wall. This gauge shows rotation about the wire bundle. Use the same viewing end each time. The ring gives a visual reference. It does not grip the housing.</p></details></div>
+</article>
+</div>
+<footer><span>Select a render to see the movement. Use the arrow keys to change views.</span><a href="../../index.html#wrapping">Open the new print plates ↗</a></footer>
+</main>
+<dialog aria-labelledby="heading"><div class="bar"><strong id="heading"></strong><button id="prev" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button><button id="markup" type="button" aria-label="Show movement arrows" aria-pressed="true">Arrows</button><a id="openPng">Full PNG</a><button id="close">Close</button></div><div class="picture">
+<img id="photo" alt="">
+<svg id="arrows" viewBox="0 0 655 436.67" aria-hidden="true">
+<defs><marker id="tip" markerWidth="5" markerHeight="5" refX="4.25" refY="2.5" orient="auto" markerUnits="strokeWidth">
+<path d="M.2 .3L4.6 2.5 .2 4.7 1.3 2.5Z" fill="#8ffde5"/></marker></defs>
+<g data-mode="splice">
+<path class="move" d="M215 179L295 201"/><path class="move" d="M428 183L346 202"/>
+<g transform="translate(321 301)"><rect x="-76" width="152" y="-19" height="38" rx="8"/><text y="7">Align ends</text></g>
+</g>
+<g data-mode="twist">
+<path class="move" d="M553 197C627 173 622 309 578 323"/><path class="move" d="M511 325L316 325"/>
+<g transform="translate(511 140)"><rect x="-86" width="172" y="-19" height="38" rx="8"/><text y="7">Turn by hand</text></g>
+<g transform="translate(406 374)"><rect x="-108" width="216" y="-19" height="38" rx="8"/><text y="7">Let it slide left</text></g>
+</g>
+<g data-mode="portal">
+<path class="move" d="M348 250 Q472 228 590 282"/>
+<g transform="translate(523 342)"><rect x="-111" width="222" y="-19" height="38" rx="8"/><text y="7">Out through gap</text></g>
+</g>
+<g data-mode="park">
+<path class="move" d="M181 118C168 53 89 58 76 129"/><path class="move" d="M499 152C489 78 402 79 390 150"/>
+<g transform="translate(306 43)"><rect x="-124" width="248" y="-19" height="38" rx="8"/><text y="7">Lift one loose turn</text></g>
+</g>
+<g data-mode="clock">
+<path class="move" d="M337 188L405 116"/>
+<g transform="translate(540 56)"><rect x="-104" width="208" y="-19" height="38" rx="8"/><text y="7">Match the latch</text></g>
+</g>
+</svg></div>
+<p id="desc"></p></dialog>
+<script>
+const frames=[...document.querySelectorAll('article')], box=document.querySelector('dialog'), el=id=>document.getElementById(id);
+let n=0;
+function show(i){
+ n=(i+frames.length)%frames.length;
+ const f=frames[n],pic=f.querySelector('img');
+ el('heading').textContent=(n+1)+' / 5   ·   '+f.querySelector('h2').textContent;
+ el('desc').textContent=f.querySelector('p').textContent;
+ el('photo').src=el('openPng').href=pic.src; el('photo').alt=pic.alt;
+ document.querySelectorAll('#arrows [data-mode]').forEach(g=>g.style.display=g.dataset.mode===f.id?'':'none');
+ if(!box.open)box.showModal();
+}
+if(box.showModal)frames.forEach((f,i)=>f.querySelector('a').addEventListener('click',e=>{
+ if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+ e.preventDefault();show(i);
+}));
+el('markup').onclick=()=>{
+ const on=el('markup').getAttribute('aria-pressed')!=='true';
+ el('markup').setAttribute('aria-pressed',String(on));
+ el('arrows').style.display=on?'':'none';
+};
+el('next').onclick=()=>show(n+1);el('prev').onclick=()=>show(n-1);
+el('close').onclick=()=>box.close();
+box.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(n+1);if(e.key==='ArrowLeft')show(n-1)});
+box.addEventListener('click',e=>{if(e.target===box)box.close()});
+</script>
+</body></html>

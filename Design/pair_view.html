@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loom Service · Twist a pair by hand · Beta C45PRO DW</title>
+<style>
+:root{color-scheme:light;--ink:#172a31;--muted:#465a62;--rust:#9c390d;--teal:#086956;--border:#c6cfce;--bright:#92eed4;--orange:#ff8f4b;--deep:#13252e}
+*{box-sizing:border-box}
+html{scroll-padding-top:14px}
+body{margin:0;color:var(--ink);background:#f4f3ef;font:17px/1.49 system-ui,sans-serif}
+main{width:min(1410px,100%);margin:auto;padding:0 clamp(16px,3vw,42px) 34px}
+a{color:var(--rust);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #1f8dff;outline-offset:3px}
+nav,header,.row,.menu,.controls,.modes,.zoom,.downloads,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+nav,footer{border-bottom:1px solid var(--border);padding:19px 0;font-weight:650;font-size:15px;gap:8px 19px}
+nav strong,footer strong{margin-right:auto}nav a,footer a{color:inherit;text-decoration:none}
+nav a:hover,footer a:hover{text-decoration:underline}
+nav strong,.label,.tag,.meter span{font-size:12px;font-weight:770;letter-spacing:.115em;text-transform:uppercase}
+h1,h2,h3,p,figure,ol,ul,dl,dd{margin:0}
+header{margin:24px 0 22px;justify-content:space-between}
+h1,h2,h3{font-weight:725;line-height:1.12;text-wrap:balance}
+h1{font-size:clamp(34px,4.7vw,65px);letter-spacing:-.049em}
+h2{font-size:clamp(26px,3.05vw,39px);letter-spacing:-.038em}
+h3{font-size:22px;letter-spacing:-.025em}
+header p{font-size:clamp(16px,1.5vw,19px);color:var(--muted);margin-top:7px}
+.tag{color:#8e3409;border-radius:4px;padding:7px 10px;background:#ffe4ce;letter-spacing:.075em}
+button,.jump,.downloads a{font:650 15px/1.2 system-ui,sans-serif;cursor:pointer;background:white;color:var(--ink);border:1px solid var(--border);border-radius:8px;min-height:42px;padding:9px 14px;touch-action:manipulation}
+button:hover,.downloads a:hover{background:#e5efec}button:disabled{opacity:.42;cursor:default}
+.jump,.downloads a{display:inline-flex;align-items:center;text-decoration:none}
+.jump,.downloads a:first-child{background:var(--ink);border:1px solid var(--ink);color:white}
+.jump:hover,.downloads a:first-child:hover{background:var(--teal)}
+.viewer{display:grid;grid-template-columns:minmax(0,1fr) clamp(286px,25vw,337px);border:1px solid #c5cdcd;border-radius:17px;overflow:hidden;background:white}
+.stage{display:flex;position:relative;flex-direction:column;background:#142731;color:white;min-width:0}
+.menu,.controls,.modes,.zoom{gap:6px}
+.menu{justify-content:space-between;position:relative;z-index:1;padding:13px 15px;border-bottom:1px solid #ffffff24}
+.menu button,.controls button{font-size:14px;min-height:37px;background:#203944;color:#f8fbfc;border-color:#58717c;padding:8px 11px}
+.menu button:hover,.controls button:hover{background:#31505c}
+.menu button[aria-pressed=true],.controls .play{color:#0e352e;background:var(--bright);border-color:transparent}
+.controls .play{min-width:115px}.controls .play:hover{background:white}
+.zoom button{min-width:34px;padding:6px 9px}
+.scene{position:relative;isolation:isolate;flex:1;min-height:clamp(310px,27vw,400px);background-color:#1b303a;background-image:radial-gradient(circle,#ffffff1a 1.15px,transparent 1.35px),radial-gradient(ellipse at 38% 38%,#26434e,#12252f);background-size:20px 20px,100% 100%}
+canvas,.scene>img,.scene svg{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.scene canvas{touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+[hidden]{display:none!important}
+#cut{background:#13262e}
+#hint{position:absolute;bottom:10px;left:16px;right:16px;color:#c3dadf;font-size:13px;pointer-events:none;line-height:1.3}
+.stats{position:absolute;left:16px;right:14px;top:11px;display:flex;gap:clamp(13px,3vw,34px);pointer-events:none;font-variant-numeric:tabular-nums}
+.meter{display:grid;gap:1px}
+.meter span{font-size:10px;color:#b9cdd5}
+.meter strong{font-size:clamp(16px,1.55vw,21px);line-height:1.1;font-weight:620;letter-spacing:-.025em}
+#state{color:var(--bright)}
+.timeline{border-top:1px solid #ffffff26;padding:12px 16px 15px}
+.scrub{position:relative;display:grid;gap:3px;margin:3px 4px 11px}
+input[type=range]{width:100%;margin:0;cursor:ew-resize;accent-color:var(--bright);height:22px;border:none;padding:0}
+.ticks{font-size:12px;display:flex;justify-content:space-between;color:#c3d6dc;font-weight:560}
+#speed{color:#bdd2da;font-size:13px;margin-left:auto}
+.workflow{display:flex;flex-direction:column;padding:17px 15px;gap:9px}
+.workflow .label{padding:1px 5px;color:var(--muted)}
+.workflow button{display:grid;grid-template-columns:26px 1fr;align-items:flex-start;gap:10px;text-align:left;border:1px solid transparent;border-radius:10px;background:transparent;padding:10px 9px;min-height:auto;flex:1}
+.workflow button:hover{background:#f1f3f2}
+.workflow button[aria-pressed=true]{background:#e1f4ee;border-color:#a6d4c8}
+.workflow b{background:#e6ebe9;border-radius:50%;height:26px;width:26px;display:grid;place-items:center;font-size:14px}
+.workflow button[aria-pressed=true] b{color:white;background:#026452}
+.workflow strong{display:block;font-size:16px;line-height:1.34;margin:1px 0 5px;letter-spacing:-.015em}
+.workflow small{display:block;font-size:14px;font-weight:450;color:#374e55;line-height:1.43}
+.notice,.basis{color:var(--muted);font-size:15px;margin-top:12px;max-width:107ch}
+.notice b,.basis b{color:var(--ink)}
+section{padding-top:37px}
+.row{margin-bottom:17px;justify-content:space-between;align-items:baseline}
+.row a,.basis a{font-weight:610;font-size:15px}
+.grid3,.two,.layout,.plates,.calc{display:grid;gap:clamp(14px,1.8vw,23px)}
+.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.two,.plates,.calc{grid-template-columns:repeat(2,minmax(0,1fr))}
+.layout{grid-template-columns:1.18fr 1fr;align-items:center}
+img{display:block;width:100%;border-radius:12px}
+figure img{aspect-ratio:1.43;object-fit:cover}
+figcaption{font-size:16px;margin-top:13px;color:var(--muted)}
+figcaption strong{display:block;font-size:18px;margin-bottom:4px;color:var(--ink)}
+ol,ul{padding-left:1.35em}
+li{margin:0 0 .56em}li:last-child{margin:0}li::marker{font-weight:700;color:var(--rust)}
+.layout h2,.box h3{margin-bottom:13px}
+.layout p{margin-bottom:12px}
+.layout .basis{margin-top:15px}
+.box,.kit,.calc{background:white;border:1px solid var(--border);border-radius:14px;padding:clamp(16px,1.7vw,25px)}
+.box p{margin-bottom:12px}.box p:last-child{margin-bottom:0}
+.wide{margin-top:17px;background:#ffead9;border-left:4px solid var(--orange);padding:13px 17px;border-radius:0 7px 7px 0}
+.kit{padding:0;overflow:hidden;display:grid;grid-template-columns:42% 1fr}
+.kit svg{width:100%;height:100%;min-height:215px;background:#edf1f0;padding:12px;max-height:350px}
+.kit>div{padding:clamp(15px,1.4vw,25px);align-self:center}
+.kit .label{letter-spacing:.045em;font-size:12px;color:#50666d}
+.kit h3{margin:9px 0}.kit p{font-size:15px;color:var(--muted);margin:5px 0 16px}
+.downloads{gap:8px}.downloads a{min-height:39px}
+.calc{align-items:center}
+.calc p{margin:7px 0 11px;font-size:15px;color:var(--muted)}
+.inputs{display:flex;gap:10px;flex-wrap:wrap}
+.inputs label{flex:1;min-width:105px;font-size:14px;line-height:1.35;color:#415258;font-weight:580}
+input[type=number]{display:block;border:1px solid #aebebe;font:600 19px system-ui;color:var(--ink);background:#fcfcfc;width:100%;padding:8px 10px;border-radius:7px;margin-top:5px}
+.results{background:#e8f5f0;padding:16px 17px;border-radius:10px;min-width:0}
+.results.warn{background:#fff0df}
+.results .read{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;color:#244840}
+.read>div{display:grid;gap:3px;font-size:14px}.read strong{font-size:clamp(22px,2.1vw,30px);letter-spacing:-.035em;color:#103e34}
+.results p{color:#1e443d;font-size:15px;margin-bottom:0}.warn p{color:#783000}
+details{margin-top:13px}summary{cursor:pointer;font-weight:650;color:var(--rust)}
+details p{margin-top:8px;color:var(--muted)}
+footer{margin-top:30px;border-top:1px solid var(--border);border-bottom:0}
+@media(max-width:1090px){.menu{padding:10px}.menu button{font-size:13px;padding:7px}.viewer{grid-template-columns:minmax(0,1fr) 278px}.workflow{padding:13px 9px;gap:3px}#speed{display:none}.kit{grid-template-columns:37% 1fr}.calc{grid-template-columns:1fr 1fr}.read>div{max-width:45%}}
+@media(max-width:885px){.viewer,.layout,.calc{grid-template-columns:1fr}.workflow{display:grid;grid-template-columns:1fr 1fr;padding:12px}.workflow .label{display:none}.workflow button{flex:none}.grid3{grid-template-columns:1fr 1fr}.grid3 figure:last-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:15px}.kit{grid-template-columns:1fr}.kit svg{height:210px;min-height:0}.read>div{max-width:none}.layout{gap:18px}.scene{min-height:315px}#hint{font-size:12px}}
+@media(max-width:610px){
+ body{font-size:16px}nav,footer{font-size:14px;gap:8px 13px}nav strong,footer strong{width:100%}header{margin:19px 0 15px;gap:9px}.modes{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;width:100%;gap:5px}.modes button{min-width:0}.zoom{position:absolute;bottom:-48px;right:10px}.zoom button{font-size:14px;min-height:32px;min-width:32px;padding:6px}.zoom button:first-child{font-size:12px}.scene{min-height:278px}.stats{gap:12px;left:10px;right:7px;top:9px}.meter span{font-size:9px}.meter strong{font-size:15px}#hint{left:10px;bottom:7px;right:10px}
+ .timeline{padding:9px 10px 12px}.controls{gap:5px}.controls button{padding:9px;font-size:13px}.controls .play{min-width:97px}.workflow{grid-template-columns:1fr;padding:7px}.workflow small{font-size:14px}.workflow button{padding:8px}.workflow button:not([aria-pressed=true]) small{display:none}.workflow strong{margin-bottom:1px}.notice{font-size:14px}
+ .grid3,.two,.layout,.plates,.grid3 figure:last-child{display:grid;grid-template-columns:1fr}.grid3 figure:last-child{gap:0}.grid3,.two{gap:23px}.row{margin-bottom:14px}section{padding-top:30px}.tag{font-size:11px}.kit{grid-template-columns:37% 1fr}.kit svg{height:100%;max-height:290px}.kit>div{padding:13px}.kit .label{font-size:11px}
+ .kit h3{font-size:19px}.kit p{font-size:14px;margin-bottom:11px}.kit .downloads a{font-size:13px;padding:8px}.inputs label{min-width:79px;font-size:12px}.results .read{gap:8px}.read>div{font-size:12px}.read strong{font-size:20px}.results{padding:12px}.basis{font-size:14px}
+}
+@media(max-width:440px){.stats .meter:nth-child(3){display:none}.zoom{bottom:-45px;gap:3px}.zoom button{padding:5px;min-width:28px}.meter strong{font-size:14px}.menu .modes button{font-size:12px;padding:5px}.controls button{padding:7px}.controls .play{min-width:89px}.timeline .controls{justify-content:space-between}.scene{min-height:249px}.meter span{letter-spacing:.045em}}
+@media(max-width:360px){.zoom button:first-child{display:none}.controls button{padding:6px;font-size:12px}.controls .play{min-width:79px}.kit{grid-template-columns:1fr}.kit svg{height:185px}.stats{gap:8px}}
+@media print{body{background:white}nav,.viewer,.jump,.downloads,footer,.tag,.notice{display:none!important}main{padding:0}figure,.box,.kit,.layout,.calc{break-inside:avoid}a{color:inherit}img{max-height:305px;object-fit:contain}header{margin-top:0}}
+.controls #lock{min-width:80px;color:#99cfef;border-color:#6398b6}
+@media(max-width:610px){.controls{display:grid;grid-template-columns:repeat(5,max-content);gap:4px}.controls button{padding:7px}.controls #lock{min-width:68px}.controls .play{min-width:81px}}
+@media(max-width:450px){.controls{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:6px}.controls button{padding:7px;font-size:13px;width:100%}.controls #lock{grid-column:2/4}.controls #home{grid-column:1;grid-row:2}.scene{min-height:250px}}
+</style></head>
+<body>
+<main id="top">
+<nav><strong>Loom Service &nbsp; / &nbsp; Beta C45PRO DW</strong><a href="../../index.html#pairs">Print library</a><a href="#use">Use</a><a href="#build">Assembly</a><a href="#length">Travel</a><a href="#print">Plates</a></nav>
+<header><div><h1>Twist a pair by hand</h1><p>Hold the left end. Turn the right grip. Let it slide as the pair gets shorter.</p></div><div class="tag">Prototype · Test on scrap</div></header>
+<div class="viewer">
+<div class="stage">
+<div class="menu">
+<div class="modes" aria-label="View" role="group">
+<button data-camera="both" aria-pressed="true">Both grips</button>
+<button data-camera="left" aria-pressed="false">Left grip</button>
+<button data-camera="right" aria-pressed="false">Wheel</button>
+<button data-camera="cut" aria-pressed="false">Lock section</button>
+</div>
+<div class="zoom" id="zoom"><button id="reset">Reset view</button><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button></div>
+</div>
+<div class="scene">
+<img id="standby" src="Winding.png" alt="The pair twists between the fixed grip and sliding spindle.">
+<canvas id="model" hidden aria-label="Twister assembly. Drag to turn the view. Use the cycle slider to move the parts."></canvas>
+<svg id="cut" hidden viewBox="-58 -74 126 116" role="img" aria-label="Axial section through the shaft and park button. The button goes into the narrow groove at the top.">
+<g transform="scale(-1 -1)" fill-rule="evenodd">
+<path id="seat" fill="#9aacbe" stroke="#bccfda" stroke-width=".27"/>
+<path id="shaft" fill="#f57b32" stroke="#ffae6f" stroke-width=".28"/>
+<path id="key" fill="#4898fb" stroke="#8ec0fa" stroke-width=".26"/>
+</g>
+<g fill="#e2eceb" font-size="4.3" font-weight="570">
+<text x="-28" y="30" text-anchor="middle">← Front</text>
+<text x="34" y="30" text-anchor="middle">Wall →</text>
+</g></svg>
+<div class="stats">
+<div class="meter"><span>Turns</span><strong id="turns">0</strong></div>
+<div class="meter"><span>Slide</span><strong id="slide">0 mm</strong></div>
+<div class="meter"><span>Pitch</span><strong id="pitch">—</strong></div>
+<div class="meter"><span>Button</span><strong id="state">Up</strong></div>
+</div>
+<div id="hint">Drag to look around. Select a step to see it in place.</div>
+</div>
+<div class="timeline">
+<div class="scrub"><input id="time" type="range" min="0" max="17" step="0.01" value="8.125" aria-label="Assembly cycle"><div class="ticks"><span>Load</span><span>Turn the wheel</span><span>Park</span><span>Lift out</span></div></div>
+<div class="controls"><button type="button" class="play" id="play">Play cycle</button><button id="back" aria-label="Back one turn">− 1 turn</button><button id="next" aria-label="Forward one turn">+ 1 turn</button><button id="lock">Align slot</button><button id="home" aria-label="Go to the start">Start</button><span id="speed">10-turn example</span></div>
+</div>
+</div>
+<div class="workflow" role="group" aria-label="Jump to step">
+<div class="label">Try each step</div>
+<button data-time="0" aria-pressed="false"><b>1</b><span><strong>Load from the front</strong><small>Pinch the two rear tabs. Put one wire above the web and one below. Release the tabs. Repeat at the right grip.</small></span></button>
+<button data-time="8.125" aria-pressed="true"><b>2</b><span><strong>Lift and turn</strong><small>Lift the park button. Turn the handwheel. Keep light tension to the right as the spindle moves left.</small></span></button>
+<button data-time="14.38" aria-pressed="false"><b>3</b><span><strong>Park and tape</strong><small>Hold the wheel. Face the slots towards you. Press the button down. Tape the pair just inside both grips.</small></span></button>
+<button data-time="16.1" aria-pressed="false"><b>4</b><span><strong>Lift the pair out</strong><small>Support the pair. Pinch one grip at a time. Take the right end out first, then the left.</small></span></button>
+</div>
+</div>
+<p class="notice"><b>Motion example only.</b> The model shows two 2.2 mm jackets and ten turns. It estimates the slide from the wire path. In this view, drag the wheel and select <b>Align slot</b> to reach a full turn. Select <b>Park</b> to test the lock. The printed wheel has no motor, counter or tension spring. Use the pitch and end allowances from your circuit drawing.</p>
+<noscript><p>Use the pictures below to see how to load, turn and release the wires.</p></noscript>
+<section id="use">
+<div class="row"><h2>At the wall</h2><a href="Winding.png">Full view of both grips ↗</a></div>
+<div class="grid3">
+<figure><a href="Feed.png"><img src="Feed.png" loading="lazy" alt="The fixed orange grip opens at the front. One jacket goes on each side of the centre web."></a><figcaption><strong>Pinch the ribs near the wall</strong>Open both jaws. Lift each jacket over the small lip. Seat the wires under the round pads, one on each side of the web. Keep the same colour on top at both ends.</figcaption></figure>
+<figure><a href="Crank.png"><img src="Crank.png" loading="lazy" alt="Green handwheel, raised blue button and orange spindle in a grey bearing."></a><figcaption><strong>Count each return of the slot</strong>Use the rim or a large finger recess. Keep your fingers clear of the bearing. One full turn of the wheel gives one turn at the moving grip. Stop if the spindle binds or a grip slips.</figcaption></figure>
+<figure><a href="Lock.png"><img src="Lock.png" loading="lazy" alt="The button is down. The open slots line up. Blue tape holds the pair near the right grip."></a><figcaption><strong>Hold the wheel until it locks</strong>Let the pair relax under hand control. Align the slots at the front and press the button. The button stops rotation. The spindle can still slide. Support the wires as you tape them.</figcaption></figure>
+</div>
+<p class="wide"><b>Use loose, cut wires with intact insulation.</b> Disconnect them from the reels first. Keep contacts, connectors and the installed loom out of the grips. Keep the right tails short enough to stay inside the spindle. Keep the free ends clear of the bearing. Turn the wheel by hand only.</p>
+</section>
+<section class="layout" id="wall">
+<a href="Pairbench.png"><img loading="lazy" src="Pairbench.png" alt="Two mounts hold the pair twister below five parked supply reels. The bench is clear."></a>
+<div><h2>Use two bases on one row</h2>
+<p>Put the fixed grip on the left. Choose the distance to the right base to suit the two cut wires. The picture shows a nominal <b>344 mm between base centres</b> and about <b>286 mm between grip faces</b> at the start. Use the actual panel holes. Measure between the grips before you cut wire.</p>
+<p>Start with about <b>5 mm</b> between the spindle cone and the bearing. Leave about <b>5 mm</b> at the wheel hub when you finish. The spindle has 55 mm of travel. These margins leave about <b>45 mm</b> for the twist.</p>
+<p>Keep at least 60 mm clear around the rotation axis, plus space for your hands. Leave the right side clear for the slide and the wheel. Keep reel tails out of the way.</p>
+<p class="basis">The drawing uses the same base, long key, split plugs and spools as the <a href="START-guide.html">loom layout</a>. The drawing uses colours to identify the parts. Choose your own colours when you print.</p></div>
+</section>
+<section id="build">
+<div class="row"><h2>Assemble the drive once</h2><a href="Fit.png">Open the exploded view ↗</a></div>
+<div class="two">
+<figure><a href="Fit.png"><img src="Fit.png" loading="lazy" alt="Orange shaft at left, grey bearing and blue button at centre, green wheel and yellow pin at right."></a><figcaption><strong>1 &nbsp; Fit the button and shaft</strong>Work on the bench. The base in the picture shows the mounting direction. Press the park button into the top of the bearing until its legs catch. Lift it to the upper stop. Slide the bare shaft in from the left. Keep the flat up and both slots towards you.</figcaption></figure>
+<figure><a href="Pin.png"><img src="Pin.png" loading="lazy" alt="Cut through the hub. A yellow pin crosses the solid side of the shaft. Its two hooks engage under the green hub."></a><figcaption><strong>2 &nbsp; Secure the handwheel</strong>Slide the wheel onto the flat from the right. Keep the hub towards the bearing. Align the slots and the pin holes. Push the pin down through the hub from the flat side. Both hooks must come through and open under the hub. Leave the pin installed.</figcaption></figure>
+<div class="box"><h3>3 &nbsp; Fit both heads from the front</h3>
+<ol><li>On each base, keep the elongated hole at the upper right. Push in two split plugs with one empty panel hole between them.</li>
+<li>Slide each foot in from the right. Fit a long key from above on each base. Leave 55 mm free above each key.</li>
+<li>Pull gently on each base. Stop if it lifts, moves or comes off the panel.</li></ol>
+<p class="basis"><a href="../Clamp/Foot.png">Mount orientation</a> · <a href="../Clamp/Key.png">Long key</a> · <a href="../../Parts/Base.stl">Base</a></p></div>
+<div class="box"><h3>4 &nbsp; Check it empty, then with scrap</h3>
+<ol><li>Lift the park button. Turn the wheel through a full revolution and move the shaft from stop to stop. The pin must stay in the hub.</li>
+<li>Face the slots forwards. Press the button down. Check that the wheel stops in both directions. Never force it into place.</li>
+<li>Try two matching offcuts. Make one turn, stop and check for slip, white marks on the plastic or damage to the jackets. Release each end and inspect it.</li></ol></div>
+</div>
+</section>
+<section id="length">
+<div class="row"><h2>Will the slide be long enough?</h2><button id="sample">Use example</button></div>
+<div class="calc">
+<div><h3>Estimate the travel</h3><p>Use the finished twisted section only. Measure across the insulation of one wire. Pitch is the distance along the pair for one complete turn. All three inputs are in mm.</p>
+<div class="inputs"><label>Length<input id="lengthIn" type="number" step="any" min="0.01" value="250" inputmode="decimal"></label><label>Jacket Ø<input id="diameter" type="number" step="any" min="0.01" value="2.2" inputmode="decimal"></label><label>Pitch<input id="spacing" type="number" step="any" min="0.01" value="25" inputmode="decimal"></label></div></div>
+<div class="results" role="status" aria-live="polite">
+<div class="read"><div>Ideal turns<strong id="count">10</strong></div><div>Travel<strong id="loss">9.4 mm</strong></div><div>Spare travel<strong id="spare">35.6 mm</strong></div></div>
+<p id="advice"></p></div></div>
+<details><summary>What the estimate leaves out</summary>
+<p>The estimate treats two equal round jackets as touching helices. Divide the finished length by pitch to get turns. Multiply the finished length by (√(1 + (π × jacket diameter / pitch)²) − 1) to get travel. Both wires use the same extra length.</p>
+<p>Add your own lengths for the straight ends, grip areas, terminal work, bends and service loops. The example uses a 14 mm grip and a 19 mm tail on each end. These lengths are for the picture. The calculator does not change the ten-turn demonstration.</p>
+<p>Only complete turns bring the slots back to the front. Do not round a required twist count to fit this tool. Check the relaxed pitch over several turns on a scrap pair. If the run, pitch or material does not suit the fixture, use another process.</p>
+</details>
+<p class="basis">The moving spindle follows the same principle as the moving carrier on the <a href="https://www.schleuniger.com/fileadmin/schleuniger.com/products/wire-twisting/wiretwister-3300-ad/datasheets/WT_3300_AD_DS_2017_10_24_EN_US.pdf#page=2">Schleuniger WireTwister 3300 AD</a>. The <a href="https://www.tknust.de/en/tools-systems/wire-twisting-system">tknust Lead Twist</a> also compensates for length change and can reverse to relax the pair. On this fixture you control the tension and any reverse movement by hand.</p>
+</section>
+<section id="print">
+<div class="row"><h2>Choose one prototype plate</h2><a href="../../Parts/Turn_anchor.stl" download>Fixed grip only · STL ↓</a></div>
+<div class="plates">{{plates}}</div>
+<p class="notice"><b>Estimated print time on the X2D</b> &nbsp; Fixed grip alone · 21 g, 1 h 08 min. &nbsp; Six parts · 154 g, 8 h 33 min. &nbsp; With the mounts · 180 g, 9 h 46 min. <a href="Checks-guide.html#pair-twister">Slice details</a></p>
+<p class="notice"><b>Keep the supplied orientation.</b> The spindle stands 151 mm tall on its grip. Check that the plate and height fit your printer. The bearing and fixed grip lie on their sides. Print by layer at 100% in mm. Start with PETG, a 0.4 mm nozzle, 0.16 mm layers, four walls, 35% gyroid and supports off. Use the plug settings that fit your own wall.</p>
+<p class="notice">Check the first layer for flare. Keep the slots, button pocket, pin holes and spring gaps clear. Inspect the shaft for a raised seam. Open the 3MF as a project for two colors. The handwheel uses the accent filament. The two large finger openings have a contrasting rim and inner wall. Match the filaments to your spools. Use the STL for one color. Check your printer settings and the slice.</p>
+<p class="notice"><b>Physical fit is still open.</b> The digital checks cover two equal jackets from 1.5 to 3 mm outside diameter at seven sample sizes. The printed grip force, wear, surface finish and accuracy need a test. To try your own wire first, print just the fixed grip. You can use that grip in the finished set. Omit Turn_anchor from the 3MF when you print the remaining parts.</p>
+</section>
+<footer><strong>Beta C45PRO DW &nbsp; / &nbsp; Pair twister</strong><a href="Checks-guide.html">Checks</a><a href="../../index.html#parts">Spare parts</a><a href="../Concept/Options.html#twist">Original concept</a><a href="#top">Back to top ↑</a></footer>
+</main>
+<script>
+const d={{data}};
+const encoded={{parts}};
+</script>
+<script>{{script}}</script>
+</body></html>

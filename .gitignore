@@ -1,0 +1,12 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+.build-*/
+Archive.noindex/
+/bambulabs/
+
+# Local shortcuts for the original workbench folder. The files live in docs.
+/Parts
+/Print
+/Guides

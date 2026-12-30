@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Threaded connector clamp · Loom Service</title>
+<link rel="icon" href="../../loom.svg" type="image/svg+xml">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#19272e;background:#f3f2ee;font:17px/1.58 system-ui,sans-serif}
+nav{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;background:#142028;padding:17px max(5vw,calc((100vw - 900px)/2))}
+nav a{font-size:15px;color:#fff;text-decoration:none}nav a:first-child{font-size:19px;font-weight:750;display:flex;gap:10px;align-items:center}
+nav img{width:29px;height:29px}a{color:#8e360e;text-underline-offset:3px}a:hover{color:#cc5816}
+main{width:min(960px,100%);margin:28px auto 60px;padding:clamp(18px,4vw,48px);background:white;border-radius:16px;overflow-wrap:anywhere}
+h1,h2,h3{letter-spacing:-.03em;line-height:1.15;scroll-margin-top:16px}
+h1{font-size:clamp(32px,5vw,48px);margin:0 0 16px}h2{border-top:1px solid #e0e5e3;margin-top:1.5em;padding-top:1em}
+main img{display:block;width:100%;height:auto;border-radius:10px}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid #dee4e3;min-width:94px;overflow-wrap:normal}
+th{background:#e8efef}tr:nth-child(even){background:#f8f8f6}ul,ol{padding-left:1.4em}li{margin:7px 0}
+footer{padding-top:20px;margin-top:32px;border-top:1px solid #dee4e3}a:focus-visible{outline:3px solid #e8702c;outline-offset:3px}
+@media(max-width:600px){main{margin:0;border-radius:0}body{font-size:16px}nav a{font-size:14px}}
+@media print{body{background:white}nav,footer{display:none}table{font-size:11px;overflow:visible}main{padding:0}tr,img{break-inside:avoid}}
+</style></head>
+<body><nav><a href="../../index.html"><img src="../../loom.svg" alt="">Loom Service</a><a href="../../index.html#plates">Choose a plate →</a></nav>
+<main><h1 id="threaded-connector-clamp">Threaded connector clamp</h1>
+<p><a href="../../index.html#clamp">Print library</a> · <a href="View.html">Move the clamp in 3D</a> · <a href="../Loom/START-guide.html">Build a branch</a></p>
+<p><strong>For a spring clamp you already printed, use the two-part upgrade.</strong> The new carrier has the thread in its upper arm. The pressure pad has two spring fingers that close around the screw. The U-shaped keeper stays on the rotation spindle during use.</p>
+<p>Choose your own colors in Studio. The carrier uses the main filament. The two pinch grooves on each side use the accent filament. Grip the solid frame at the grooves when you pull it forward. The pad, keeper and thumbwheel use the accent filament. The drawings use extra colors to identify parts. Use the STL for one color.</p>
+<p><img loading="lazy" alt="Thread in the arm, pad installation, retaining lip and connector in the jaws" src="Update.png" /></p>
+<h2 id="choose-one-plate">Choose one plate</h2>
+<table>
+<thead>
+<tr>
+<th>What you have</th>
+<th>Plate</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Spring clamp with a loose nut or pad</td>
+<td><a href="../../Print/Clamp_update.3mf">3MF</a> · <a href="../../Print/Clamp_update.stl">STL</a></td>
+<td>Carrier and snap-on pad. Reuse the thumbwheel, spindle adapter, washer, keeper, base, key and plugs.</td>
+</tr>
+<tr>
+<td>Universal base and long key</td>
+<td><a href="../../Print/Clamp_only.3mf">3MF</a> · <a href="../../Print/Clamp_only.stl">STL</a></td>
+<td>All six clamp parts.</td>
+</tr>
+<tr>
+<td>No clamp or base</td>
+<td><a href="../../Print/Clamp_with_base.3mf">3MF</a> · <a href="../../Print/Clamp_with_base.stl">STL</a></td>
+<td>All six clamp parts, the base, the key and two plugs.</td>
+</tr>
+<tr>
+<td>No clamp or routing stations</td>
+<td><a href="../../Print/Harness.3mf">3MF</a> · <a href="../../Print/Harness.stl">STL</a></td>
+<td>The clamp, three routing heads and four mounts.</td>
+</tr>
+</tbody>
+</table>
+<p>If the old adapter lacks the four locating pins or uses a different keeper, use the six-part plate on your base. For a spare, print the <a href="../../Parts/Carrier.stl">carrier</a>, <a href="../../Parts/Click_pad.stl">pad</a> or <a href="../../Parts/Thumbwheel.stl">thumbwheel</a> separately. The <a href="Legacy-guide.html">old sleeve repair</a> applies only to a smooth bore with a square nut.</p>
+<h2 id="print">Print</h2>
+<ol>
+<li>Keep the saved orientation. Use 100% scale in mm and print by layer. Start with PETG, a 0.4 mm nozzle, 0.16 mm layers, four walls and 35% gyroid infill. Start with supports off. Use the plug settings that fit your own wall.</li>
+<li>Keep the carrier on its side. The leaf spring bends in the layer plane. The short flat roof inside the thread is intentional. Check that the slicer leaves the bore, both sides of the leaf and its lower tip open.</li>
+<li>Keep the pad flat on the bed with the fingers in the bed plane. Check both long slots near the heel. Remove loose strands. Do not cut into the lips or thin the fingers. Keep the thumbwheel flat on the bed with the screw pointing up if you print a new one.</li>
+<li>Before you mount the carrier, try the thumbwheel in the new arm by hand. Start it square. If it binds, stop, back it out and check the entry and the roof for stray filament. Do not use a wrench. Take the screw out for spindle assembly.</li>
+</ol>
+<h2 id="change-the-carrier">Change the carrier</h2>
+<p>Work on the bench over a tray. Leave the wall base and both plugs in place. If you have a new clamp, go to step 3.</p>
+<ol>
+<li>Open the jaws and unload the clamp. Hold the adapter. Lift the long wall key and slide the entire head to the right. Remove the old loose pad. If you fitted the old repair, withdraw the small pad clip first. Support the square nut and sleeve as you back the thumbwheel out. Keep the thumbwheel.</li>
+<li>Press the spindle washer toward the adapter just enough to unload the large U keeper. Slide the keeper up by its crossbar. Ease off the washer and the old carrier. Keep the adapter, washer and keeper.</li>
+<li>Hold the adapter with the spindle toward you. Slide the new carrier onto the spindle with the threaded hole at the top. Seat all four locating pins in the rear holes.</li>
+<li>Slide the washer onto the spindle against the two rounded areas of the leaf spring. Press the washer toward the adapter to expose the groove. Slide the large U keeper down into the groove, open end first. Release the washer slowly. Both keeper arms must sit in the groove, with the washer under the keeper.</li>
+</ol>
+<p><img loading="lazy" alt="Order from the back to the front is adapter, carrier, washer and keeper" src="Stack.png" /></p>
+<p><a href="View.html#parts">Step through spindle assembly</a> · <a href="Keeper.png">See the keeper close up</a></p>
+<h2 id="fit-the-screw-and-pressure-pad">Fit the screw and pressure pad</h2>
+<p><a href="View.html#toe">Play the pad insertion</a> · <a href="View.html#arm">Inspect the thread</a></p>
+<ol>
+<li>Start the thumbwheel from above. Turn it clockwise as viewed from the knob until the tip extends about 20 mm below the arm.</li>
+<li>Hold the pad with its smooth face down and its two open fingers toward the wall. Align the pocket floor with the bottom of the screw. Slide the pad <strong>from the front toward the wall</strong> until its lips close around the narrow neck. Do not push it straight up over the button.</li>
+<li>Check that both fingers have closed. The wide end sits under the lips. Tug gently downward and toward you. The pad must stay on. It should turn on the screw. Back the screw out a few turns and check that the pad rises with it.</li>
+<li>To change the pad, unload the jaws and expose the screw tip. Turn the solid heel toward you. Hold the thumbwheel steady and pull the heel straight toward you. Stop if a finger bends sideways or turns white. Do not pry under the screw.</li>
+</ol>
+<p><a href="Load.png">Pad before installation</a> · <a href="Catch.png">Section through the fitted pad</a> · <a href="Thread.png">Section through the thread</a></p>
+<h2 id="mount-and-set-the-angle">Mount and set the angle</h2>
+<ol>
+<li>On a new base, put the elongated hole at upper right. Use two split plugs from the front. Leave one unused panel hole between the plugs. Check that the heads seat against the base.</li>
+<li>Slide the adapter in from the right until it stops. Insert the narrow end of the long key from above. Check that the key seats and that the head cannot slide out.</li>
+<li>With the jaws empty, brace the base with one hand. Grip the grooves on the solid sides of the carrier. Pull straight toward you about <strong>3 mm</strong>, just until the pins clear. Keep your fingers off the spring. Leave the keeper fitted.</li>
+<li>Turn in <strong>30° steps</strong>. Release near the desired position. If necessary, turn gently until all four pins seat. The spring pulls the carrier back. Check that the face sits flush and resists a light twist. Stop if a plug lifts, the keeper moves or the carrier sticks.</li>
+</ol>
+<p><a href="Foot.png">Base and adapter</a> · <a href="Key.png">Wall key</a> · <a href="Seated.png">Seated</a> · <a href="Pulled.png">Pulled</a> · <a href="Angles.png">Three angles</a></p>
+<h2 id="try-a-spare-connector">Try a spare connector</h2>
+<ul>
+<li>First cycle the empty screw and try several index positions. Check the return again after the first night. Stop if a spring cracks, turns white, rubs or fails to return.</li>
+<li>Choose the angle before you route the wires. Keep approximately 130 mm clear around the pivot for the open thumbwheel and your fingers. Allow more space for the loom.</li>
+<li>Put two solid, parallel sides of the empty shell between the jaws. Keep the latch accessible, the mating face visible and the wire exits clear. Tighten with your fingertips only until the shell stays still. Check the shell for marks and check that the latch still moves.</li>
+<li>Support the housing by hand for contact insertion. Take it off the mount for forceful work. Before you turn a loaded clamp, free the leads from the comb and leave slack. One 30° step moves the far corner of the DT12 receptacle box about 17 mm across the panel. This is separate from the 3 mm pull. Keep the wires loose at the seals. Support the connector when you open the jaws.</li>
+</ul>
+<p><img loading="lazy" alt="The pad bears on the housing with the latch facing out" src="Working.png" /></p>
+<h2 id="reference-checks">Reference checks</h2>
+<p>The working gap in the 3D view is <strong>8–50 mm</strong>. This leaves room before the modeled stops. The printed screw has a 3 mm pitch. The arm is 12 mm thick. The entrances and roof relief reduce thread contact. The nominal radial allowance is 0.34 mm. This is a custom thread for the existing printed thumbwheel.</p>
+<p>The example uses DT-style 2, 3, 4, 6, 8 and 12-way housings and DTP-style 2 and 4-way housings. The check used plug and receptacle bounding boxes. The two numbers below are widths across the jaws in mm. Each box also has the published length and depth.</p>
+<table>
+<thead>
+<tr>
+<th>Family</th>
+<th style="text-align: right;">Plug</th>
+<th style="text-align: right;">Receptacle</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DT 2</td>
+<td style="text-align: right;">15.01</td>
+<td style="text-align: right;">17.15</td>
+</tr>
+<tr>
+<td>DT 3</td>
+<td style="text-align: right;">18.23</td>
+<td style="text-align: right;">21.13</td>
+</tr>
+<tr>
+<td>DT 4</td>
+<td style="text-align: right;">18.19</td>
+<td style="text-align: right;">20.83</td>
+</tr>
+<tr>
+<td>DT 6</td>
+<td style="text-align: right;">18.19</td>
+<td style="text-align: right;">20.83</td>
+</tr>
+<tr>
+<td>DT 8</td>
+<td style="text-align: right;">37.21</td>
+<td style="text-align: right;">36.45</td>
+</tr>
+<tr>
+<td>DT 12</td>
+<td style="text-align: right;">40.56</td>
+<td style="text-align: right;">40.56</td>
+</tr>
+<tr>
+<td>DTP 2</td>
+<td style="text-align: right;">18.59</td>
+<td style="text-align: right;">18.59</td>
+</tr>
+<tr>
+<td>DTP 4</td>
+<td style="text-align: right;">22.05</td>
+<td style="text-align: right;">22.05</td>
+</tr>
+</tbody>
+</table>
+<p>The DT dimensions come from the <a href="https://www.te.com/content/dam/te-com/documents/industrial-and-commercial-transportation/global/dt-inline-catalog.pdf#page=6">TE DT catalogue, page 6</a>. The DTP dimensions come from the <a href="https://www.te.com/en/products/connectors/automotive-connectors/intersection/deutsch-dtp-connectors.html">TE DTP size table</a>. The <a href="https://www.mouser.com/catalog/additional/TE_DEUTSCH-ICTCatalog_revised.pdf#page=115">earlier TE catalogue, page 115</a> shows 22.15 and 26.92 mm for the two DTP receptacles. The clearance check includes both extra boxes.</p>
+<p>All 18 boxes cleared the modeled parts. A box cannot reproduce the actual latch, ribs, seals, boots, surface grip or differences in kit housings. Try each housing before you use it in a loom. See the <a href="../Loom/Checks-guide.html">print and clearance checks</a> for limits.</p>
+<footer><a href="../../index.html#parts">Find a spare part</a> · <a href="https://github.com/3rd-Eden/loomservice">GitHub</a></footer>
+</main></body></html>

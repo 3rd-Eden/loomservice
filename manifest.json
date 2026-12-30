@@ -1,0 +1,527 @@
+{
+  "plates": {
+    "32_station": {
+      "parts": {
+        "Drum_32": 1,
+        "Lock_cap": 1,
+        "Backplate_32": 1,
+        "Arm_65": 1,
+        "Brake_arm": 1,
+        "Drop_key": 2,
+        "Guide_8": 1,
+        "Park_8": 1,
+        "Plug": 6,
+        "Release": 1
+      },
+      "mm": [
+        204,
+        205,
+        34
+      ]
+    },
+    "64_station": {
+      "parts": {
+        "Drum_64": 1,
+        "Lock_cap": 1,
+        "Backplate_64": 1,
+        "Arm_65": 1,
+        "Brake_arm": 1,
+        "Drop_key": 2,
+        "Guide_46": 1,
+        "Park_46": 1,
+        "Plug": 6,
+        "Release": 1
+      },
+      "mm": [
+        214,
+        214,
+        66
+      ]
+    },
+    "Retrofit": {
+      "parts": {
+        "Lock_cap": 1,
+        "Plain_clip": 1,
+        "Release": 1
+      },
+      "mm": [
+        145,
+        137,
+        15
+      ]
+    },
+    "Brake_32": {
+      "parts": {
+        "Drum_32": 1,
+        "Brake_arm": 1,
+        "Park_8": 1
+      },
+      "mm": [
+        100,
+        160,
+        34
+      ]
+    },
+    "Brake_64": {
+      "parts": {
+        "Drum_64": 1,
+        "Brake_arm": 1,
+        "Park_46": 1
+      },
+      "mm": [
+        100,
+        160,
+        66
+      ]
+    },
+    "Tape": {
+      "parts": {
+        "Tape_holder": 1,
+        "Plug": 2
+      },
+      "mm": [
+        57,
+        52,
+        42
+      ]
+    },
+    "Tape_cut": {
+      "parts": {
+        "Press_body": 1,
+        "Press_tray": 1,
+        "Press_lid": 1,
+        "Press_key": 1,
+        "Press_blank": 1,
+        "Plug": 4
+      },
+      "mm": [
+        146,
+        144,
+        83
+      ]
+    },
+    "Tape_set": {
+      "parts": {
+        "Tape_holder": 1,
+        "Plug": 6,
+        "Press_body": 1,
+        "Press_tray": 1,
+        "Press_lid": 1,
+        "Press_key": 1,
+        "Press_blank": 1
+      },
+      "mm": [
+        162,
+        162,
+        83
+      ]
+    },
+    "Pull_cut": {
+      "parts": {
+        "Pull_guard": 1,
+        "Pull_tray": 1,
+        "Pull_cover": 1,
+        "Press_key": 1,
+        "Press_blank": 1,
+        "Plug": 4
+      },
+      "mm": [
+        126,
+        127,
+        83
+      ]
+    },
+    "Pull_set": {
+      "parts": {
+        "Tape_holder": 1,
+        "Plug": 6,
+        "Pull_guard": 1,
+        "Pull_tray": 1,
+        "Pull_cover": 1,
+        "Press_key": 1,
+        "Press_blank": 1
+      },
+      "mm": [
+        143,
+        145,
+        83
+      ]
+    },
+    "Tape_park": {
+      "parts": {
+        "Tape_rack": 1,
+        "Plug": 2
+      },
+      "mm": [
+        92,
+        60,
+        32
+      ]
+    },
+    "Fork_trial": {
+      "parts": {
+        "Open": 1,
+        "Closed": 1,
+        "Retaining": 1,
+        "Bridge": 1,
+        "Base": 1,
+        "Key": 1,
+        "Plug": 2
+      },
+      "mm": [
+        128,
+        129,
+        17
+      ]
+    },
+    "Clamp_with_base": {
+      "parts": {
+        "Adapter": 1,
+        "Carrier": 1,
+        "Keeper": 1,
+        "Washer": 1,
+        "Thumbwheel": 1,
+        "Click_pad": 1,
+        "Base": 1,
+        "Key": 1,
+        "Plug": 2
+      },
+      "mm": [
+        108,
+        115,
+        75
+      ]
+    },
+    "Clamp_only": {
+      "parts": {
+        "Adapter": 1,
+        "Carrier": 1,
+        "Keeper": 1,
+        "Washer": 1,
+        "Thumbwheel": 1,
+        "Click_pad": 1
+      },
+      "mm": [
+        98,
+        97,
+        75
+      ]
+    },
+    "Spring_upgrade": {
+      "parts": {
+        "Adapter": 1,
+        "Carrier": 1,
+        "Keeper": 1,
+        "Washer": 1
+      },
+      "mm": [
+        85,
+        84,
+        44
+      ]
+    },
+    "Clamp_update": {
+      "parts": {
+        "Carrier": 1,
+        "Click_pad": 1
+      },
+      "mm": [
+        78,
+        84,
+        20
+      ]
+    },
+    "Clamp_repair": {
+      "parts": {
+        "Nut_sleeve": 1,
+        "Pad": 1,
+        "Pad_clip": 1
+      },
+      "mm": [
+        41,
+        52,
+        19
+      ]
+    },
+    "Mount": {
+      "parts": {
+        "Base": 1,
+        "Key": 1,
+        "Plug": 2
+      },
+      "mm": [
+        58,
+        65,
+        17
+      ]
+    },
+    "Loom_kit": {
+      "parts": {
+        "Branch": 1,
+        "Comb": 1,
+        "Former": 1,
+        "Base": 3,
+        "Key": 3,
+        "Plug": 6
+      },
+      "mm": [
+        166,
+        167,
+        76
+      ]
+    },
+    "Harness": {
+      "parts": {
+        "Adapter": 1,
+        "Carrier": 1,
+        "Keeper": 1,
+        "Washer": 1,
+        "Thumbwheel": 1,
+        "Click_pad": 1,
+        "Base": 4,
+        "Key": 4,
+        "Plug": 8,
+        "Branch": 1,
+        "Comb": 1,
+        "Former": 1
+      },
+      "mm": [
+        198,
+        199,
+        76
+      ]
+    },
+    "Hold_trial": {
+      "parts": {
+        "Hold_down": 1,
+        "Braid_small": 1,
+        "Braid_large": 1
+      },
+      "mm": [
+        90,
+        68,
+        36
+      ]
+    },
+    "Hold_pair": {
+      "parts": {
+        "Hold_down": 2,
+        "Base": 2,
+        "Key": 2,
+        "Plug": 4
+      },
+      "mm": [
+        166,
+        121,
+        17
+      ]
+    },
+    "Branch_set": {
+      "parts": {
+        "Hold_down": 3,
+        "Base": 3,
+        "Key": 3,
+        "Plug": 6,
+        "Braid_small": 1,
+        "Braid_large": 1
+      },
+      "mm": [
+        166,
+        184,
+        36
+      ]
+    },
+    "Braid_guides": {
+      "parts": {
+        "Braid_small": 1,
+        "Braid_large": 1
+      },
+      "mm": [
+        38,
+        15,
+        36
+      ]
+    },
+    "Turn_trial": {
+      "parts": {
+        "Turn_wheel": 1,
+        "Turn_bearing": 1,
+        "Turn_anchor": 1,
+        "Turn_spindle": 1,
+        "Turn_park": 1,
+        "Turn_pin": 1
+      },
+      "mm": [
+        200,
+        163,
+        151
+      ]
+    },
+    "Turn_set": {
+      "parts": {
+        "Turn_wheel": 1,
+        "Turn_bearing": 1,
+        "Turn_anchor": 1,
+        "Turn_spindle": 1,
+        "Turn_park": 1,
+        "Turn_pin": 1,
+        "Base": 2,
+        "Key": 2,
+        "Plug": 4
+      },
+      "mm": [
+        200,
+        235,
+        151
+      ]
+    }
+  },
+  "sha256": {
+    "docs/Guides/AMS/32_station.png": "e2f7c928021756fb59963c4b638f95f4808b972c3ebe3e92697d61925dd58846",
+    "docs/Guides/AMS/64_station.png": "1ccd7c52f6f027fda072ca7eb0c9cc55e4c99d2f687a4abb455995ce345c0e8a",
+    "docs/Guides/AMS/Braid_guides.png": "0a4644347f716cc2532a1055070e40b9a4d24fcd01a9c0123d4a6a986343287d",
+    "docs/Guides/AMS/Brake_32.png": "08b1765568e719663e09d061d0764232a2e23212cf369cc654b8aed919280ddc",
+    "docs/Guides/AMS/Brake_64.png": "c2e6eb4cb91e0ee24ad0ab7cbdf49ba1662e457543087b509a12a7a378389633",
+    "docs/Guides/AMS/Branch_set.png": "21a982b187990e7fcc9414ebedddd4879fb28f0b1810d9d7365c6df0d03d7de1",
+    "docs/Guides/AMS/Clamp_only.png": "e7c6d2767fcae6b33e88bc176dad6d3da6186e9275dd774f525786fd4f488d7e",
+    "docs/Guides/AMS/Clamp_repair.png": "05fbb159ac87c80e33d6afa90a831feacbe5cad5ad37ab489288c6ff3566574d",
+    "docs/Guides/AMS/Clamp_update.png": "7f6a96894df1b15e172949071d348f9d4b2c884399458fd85ba205380225df4b",
+    "docs/Guides/AMS/Clamp_with_base.png": "4dbf01c691a32236cc0288e31acb8129791e6493a157377e7c33355da3d433ad",
+    "docs/Guides/AMS/Fork_trial.png": "e2db7f6c515acb8d56f6e3c5cb41070f87e0eab9303fa19ee56c6dc22b228cd9",
+    "docs/Guides/AMS/Harness.png": "68ecdc798d2d2ab949c4ed515eeccb2db2ba5e9b41bc913297967ea029922258",
+    "docs/Guides/AMS/Hold_pair.png": "203e607f48959424fbc9736889cd6fcadc4ed719749848ff1dc1db1d0cf7c3d9",
+    "docs/Guides/AMS/Hold_trial.png": "5374b288c164301ca16eb5f77fa849d0b9b8b8af5dbf269bb1f80a62765bf570",
+    "docs/Guides/AMS/Loom_kit.png": "98bc855e89809fab0b212f52c66a546222ceaf1aaf3fa6bbeb2659d76e8ee6af",
+    "docs/Guides/AMS/Mount.png": "0a115d8ceb3db6887847fe669dc0d6a9a8c7e28fac1a216b942d66658f1855ae",
+    "docs/Guides/AMS/Pull_cut.png": "fe643b62078bc32495c1e9467e3c10b8598376e398fa70b937a4ddb2995c4f7f",
+    "docs/Guides/AMS/Pull_set.png": "47f5d242563563867a43bb7d17150a916a36e7f38443cf2cf173768ffb326cc3",
+    "docs/Guides/AMS/Retrofit.png": "4ab2a371cd92366d12fdd12e56ad2f8a44f50c84848c2e087a1e37f3c947fcf8",
+    "docs/Guides/AMS/Spring_upgrade.png": "037628b07bc841cf727b0a46e9f5addf768df73149416aae88a423429490c971",
+    "docs/Guides/AMS/Tape.png": "0e5759dd6f87509ba7f857506d70ab63272692654cac604a543ca53d84a825c3",
+    "docs/Guides/AMS/Tape_cut.png": "d5544481c7640983baf0bb9e76c6325132554323a5b39f407334dc375ac3cf85",
+    "docs/Guides/AMS/Tape_park.png": "62f5de1ba7d85f538a51d4ef709ff83920667a5e9b614e641eb962484dcb3ea3",
+    "docs/Guides/AMS/Tape_set.png": "cf5df4944fd565e53f0d34d48d972f1e7429d9a260ebd4f1dbd8227dd1994908",
+    "docs/Guides/AMS/Turn_set.png": "cf0503125f9037922df97c54dfcdef582eae5cf649aa31d433526418a52ac4aa",
+    "docs/Guides/AMS/Turn_trial.png": "a5a5077a42e254241de51302156a76212081841206c77aa9e4bf9b822f4cea7c",
+    "docs/Guides/Clamp/Legacy-guide.html": "0a30802154d00a212584586d25bb37ecd5953d32238e61af08e103daa78e9fef",
+    "docs/Guides/Clamp/START-guide.html": "e74ef8538a0cd7be9bbcca7b4845dacc595a30f0f2a17c512a0da353eda4dc73",
+    "docs/Guides/Clamp/View.html": "28baecb6b5a25c241d3badd4ce178a20771fd8c99af8c547fafe16f2453c1361",
+    "docs/Guides/Forks/README-guide.html": "e9d290449e7f3b3dd717fc77dd9cd439391d985c2a36dbbf81b3b00c3c7efa0d",
+    "docs/Guides/Loom/Checks-guide.html": "ffd6d18cfc31d53bd7f1311556921acdfe5137b70d765f5c383869d491c36394",
+    "docs/Guides/Loom/Hold-guide.html": "3ffc8e6249f11b57cb0d8a1b8846c36955ecc98b4c0c30b2e9d64552522a5850",
+    "docs/Guides/Loom/Hold.html": "105842eaf17aeac4238b87bd03e2f1c73550fd013c6b1652c353cd4131b99db2",
+    "docs/Guides/Loom/START-guide.html": "7bb2559067d9adaa9cf89581fb527fe5ad0b5cbf8c140e51555735b4499b65f2",
+    "docs/Guides/Loom/Twist.html": "fbd624d69d8f849801fd595ea90b4c4152adc8a4bcbb2382c7346aba28f4d4db",
+    "docs/Guides/Loom/Use.svg": "d619e5430a5e99d093fac6b76ded04c3d37071142db5e928e2f41e55010bad3c",
+    "docs/Guides/Spools/START-guide.html": "2cb8fec0d5208a24948ae3af0130c7913eba406051ab02eac2d8999c8aafeb69",
+    "docs/Guides/Tape-guide.html": "fe9af88186a87a47041e7eb5a810186e5eac1cae43869292f36f7a538baea6fd",
+    "docs/Parts/Adapter.stl": "13466de9f5512b20c99c7d685531104be04f1a0f19a2ca677fc4f5e0357b1576",
+    "docs/Parts/Arm_65.stl": "15a269351606c51036d85f7ebf615bdffa7f1f14dd3180bde175d6564c3790b2",
+    "docs/Parts/Backplate_32.stl": "80c3dad5c13afc590e3cde9aac7e2f61c5c2a8c60b8130c4ad2d12539c8f4f4a",
+    "docs/Parts/Backplate_64.stl": "c32985001229a424765210dd31408e5de8e35c3a4111ba8a0cab8a2bda26472a",
+    "docs/Parts/Base.stl": "199c601aaf47aa5c9870405c4d8e2df06ef2c241bc869797b9f8182b3124a9c0",
+    "docs/Parts/Braid_large.stl": "957e6c40e2332274d52c418d82060f4798c70e642e03506a57b55f6272dbd924",
+    "docs/Parts/Braid_small.stl": "f8e72d0e445cf36b9b4f4e1c4dc2188067b9302fb2b3b82a2c6441b5730d734c",
+    "docs/Parts/Brake_arm.stl": "25bd1ba80d45961387c520a776142c87221e43370359c5b590cd1fb6d2405895",
+    "docs/Parts/Branch.stl": "073140c57eec8de458b5e1e8d2acfaff4f5f712979eed0a22eb106905951fff9",
+    "docs/Parts/Bridge.stl": "48c6ff6e1824facfc541a55cd2b1a5f9191692f08a038bec73f7e2164894c3cf",
+    "docs/Parts/Carrier.stl": "f169d9e41a628ff4d3642366d9ea6406d804f72eea84677824588ee7234d980c",
+    "docs/Parts/Click_pad.stl": "ea7db3949e6ac88f0d2dae60294a34d541e1f2fcd27c2320bf6c6080ade1606c",
+    "docs/Parts/Closed.stl": "dc6b80d911bcfd0b567e2107f33739f43ca7ee59dd561657452c0f68107cc507",
+    "docs/Parts/Comb.stl": "056eecd8831e0cb2fb5d867a85459e0812329defe59c6dd8cf5edf56fc4d131c",
+    "docs/Parts/Drop_key.stl": "6b534e4f3d2157d8648738bc7e3601d845a9bbd0c3358f0efe97bd49fbc356a4",
+    "docs/Parts/Drum_32.stl": "4bebf475ed4d7914e6ca7087bd4443f0689cfab5fb3afb7581b5d012a5ce42d6",
+    "docs/Parts/Drum_64.stl": "09d9241cd5c919179d45f70a398d343fdbaed0aa02256bf6393de66ab34cf720",
+    "docs/Parts/Former.stl": "63ec391f8b15b9700e611a4fae6050894c1dc0f287d7ee5d0c497f2b5418ff35",
+    "docs/Parts/Guide_30.stl": "8e1447706f5247d5cf7df8235b5ce3b0e3a56887de4f01a794d1240addca77f3",
+    "docs/Parts/Guide_46.stl": "8551e79b25e4e9e0aef4e635c0f58471f1eb39c6e83abb4edd234e98c7c3f24e",
+    "docs/Parts/Guide_62.stl": "74b1b9e4d865e368d1d8d0a413e3141ca0e99b48694981f993562c5b2558f8d2",
+    "docs/Parts/Guide_8.stl": "1ca68119e1848e4a8f2db04e6b77144db4d7a077c7275a0835888a6ff71e7234",
+    "docs/Parts/Hold_down.stl": "590f7a65b47f54cda55f79cc04674cba168baf72585689f16df2e5244ae457f9",
+    "docs/Parts/Keeper.stl": "911075a165f03217cdf0510d21e4c12b10ca5ad774f83c2970166a9fb94eb256",
+    "docs/Parts/Key.stl": "bb1fefe1e9d182ae441b84804e1fb93355aae7b0b3760c90ccd7dd9ffe0b0f93",
+    "docs/Parts/Lock_cap.stl": "ce3904a1ee7cec67350677a16adc6d25e157ead4356b941764e277645e05424a",
+    "docs/Parts/Nut.stl": "107278fc9535646a9c74e37c057936d96ce8f133b5cab8bb9b09a74bde464d44",
+    "docs/Parts/Nut_sleeve.stl": "dbc44c35a1971222475d9a8e151db89253202bd861d59d7aa6803e389e15c10d",
+    "docs/Parts/Open.stl": "5f6050334dbdde01bc3642d8f6572675b604ff9b735e553a1e92dc211dfd5159",
+    "docs/Parts/Pad.stl": "47804996bfea76d75b4bc4a9b2e8931eda1706459a53c325fab69d192f0278db",
+    "docs/Parts/Pad_clip.stl": "39d5e0a9a17ff6c1e10574fb927345ecf6616ba2753cb321edcef5c09c7d921c",
+    "docs/Parts/Park_46.stl": "f70fa8d688c3d937300fbc4f8b9340fcb145e6e12e90847f62e1136fe238cc0c",
+    "docs/Parts/Park_8.stl": "aa90ba784d661be047b42841ae8f52636de6317ba21dc74a5409043179017a6c",
+    "docs/Parts/Plain_clip.stl": "22b15ff61701511258e400533b42e039d6a267a621de3c10909599adfb96125c",
+    "docs/Parts/Plug.stl": "6f0e04fca861d57bf0dd07b20d3c78a3fffc5913a83ca6ba54749542e89d8ea7",
+    "docs/Parts/Press_blank.stl": "60ed69ec3a3a894f864ab5775fc135f39de8e1adc5ac82c797a7eed59e24210b",
+    "docs/Parts/Press_body.stl": "626c0fdb6545f8c1c448cbb5b129561a3bd6e50483fd77d63637b2ab42731ed0",
+    "docs/Parts/Press_key.stl": "0e91862462af5eafd794fc6f88172ee14a7702cf6f68a00283b1f2cb24475e86",
+    "docs/Parts/Press_lid.stl": "6ea7241e3ed41d885e49b79d2b3cd184b2cb32a8ee52409ca6587a964f9d7997",
+    "docs/Parts/Press_tray.stl": "343e4914718e385a53d7cedfaf7bc1b6dc4f9e0323c858399ec5ed7b86ac0dab",
+    "docs/Parts/Pull_cover.stl": "e4eb1b3d702698961c4f0032f438ee7c4ac4d6c279a1292b51691aece820a8b4",
+    "docs/Parts/Pull_guard.stl": "1b3a943a956b120f80b1d432591b27e1cc521f5432065dad529ba3b5e2177d12",
+    "docs/Parts/Pull_tray.stl": "4600eb4d135ee58daaf384597f9f3c5734ed4c920884526d062c2e14c1402731",
+    "docs/Parts/Release.stl": "eab0357f100e014e683009b737b0faea4ffd1bf8bdead8c00b2e8d0c20e4d38a",
+    "docs/Parts/Retaining.stl": "9842427e81856679605c3443598023e0ec167ee36a295da4b4336e217b12eff4",
+    "docs/Parts/Tape_holder.stl": "66d45647fd0c8feee402d29e4b1173c2b19bf54652fef8812eb1752b95a5688f",
+    "docs/Parts/Tape_rack.stl": "7144cf4bd88ee0763b7a08234d28edfd51f02944e85525806b4490834752e4b3",
+    "docs/Parts/Thumbwheel.stl": "1f9947dcca0ef11a88c653328b7afc442ff2d95c91ae983fe3140c98494559c5",
+    "docs/Parts/Turn_anchor.stl": "4904c941074f569505e9a92b40dbc0d79bd9a4be9fecb5eba35478de7b715265",
+    "docs/Parts/Turn_bearing.stl": "7fef5fbb7ca410fc529850d7d3b9e8c618ab3e79e2cbffa0b9c236ccef46fb45",
+    "docs/Parts/Turn_park.stl": "1c75b384bf46247c8a138ead1a473a392914272809b34d3b2c167cca1f5dc32b",
+    "docs/Parts/Turn_pin.stl": "0fb531dbdead30e7c6b6ce022c6cb7d720502f43be9e5690eea97cb1503ed35c",
+    "docs/Parts/Turn_spindle.stl": "4077c12de8589310547b0f95bb4f660a146302e026f924397e2985b24000f4ab",
+    "docs/Parts/Turn_wheel.stl": "3b13fecdb7d96540251e2b745b122ceb46a4103f8708f9e142820f71e0456a4f",
+    "docs/Parts/Washer.stl": "e572911a97a856377764cafcedf1536a509961503d598faafd619c63300d598c",
+    "docs/Print/32_station.3mf": "ffe2c1922f8646ec71e47c4acaa25bdf6dc5aacc42bd905a0f3856cf941a258c",
+    "docs/Print/32_station.stl": "8d03d5205d62ed39d5be33e5fee2f6dd8feaced8881e639b2528b7cb839945bd",
+    "docs/Print/64_station.3mf": "b0a5ca5cc251067c416713c0108a1d9304dae0d31bf254daf030634f5922e95e",
+    "docs/Print/64_station.stl": "3d6b651fab585b0de222abfce62ae76021137b72458cc7dad253845d7840dff8",
+    "docs/Print/Braid_guides.3mf": "f49dd145b429678abcd54d283f4bf36f5db3407694e2c1e847cc5b908df56f83",
+    "docs/Print/Braid_guides.stl": "d26765d1290d6ac39e53ee84d74bdd04bab7d7626f945ab9de6e9503da35804a",
+    "docs/Print/Brake_32.3mf": "49541ad1a772d27bca6179f3c4065859429c417930f267c7d8fccd4b1c312a9e",
+    "docs/Print/Brake_32.stl": "6db4f64275032224c01f66a3aacc22b159bd76b81c0184886c9f76a08f91600c",
+    "docs/Print/Brake_64.3mf": "2deda0f9054a8aca8e3e6c0b848502e95cb57405ed1af44d3df17f425306c59c",
+    "docs/Print/Brake_64.stl": "1a735adb56a7dfed579defcf42246a4f70399bba722fa99678655ea80ee58fd2",
+    "docs/Print/Branch_set.3mf": "8278ef03b2af04625510d4cf7524dec0843b53782a9064648fa87e09c32cf115",
+    "docs/Print/Branch_set.stl": "5d85884b4082b2fd972de03070ad7e5909352ff46455475d6c39e35adf94cc03",
+    "docs/Print/Clamp_only.3mf": "be3d76fcd6154bb931db0cefdc628f2fe73636a36a0133b932a1e87119f4b4aa",
+    "docs/Print/Clamp_only.stl": "e64a54b4c1e4b71d37635cc425f4220c72e86e458aca30e030191549183f775d",
+    "docs/Print/Clamp_repair.3mf": "38a9afb6ad20e1c7d2048522746b85818893325ddf57a1d5a8777a7235099381",
+    "docs/Print/Clamp_repair.stl": "438ab4699a835a6ae64bee28531108f7071690a8ed2c2b0cf18c4382c5dfe98d",
+    "docs/Print/Clamp_update.3mf": "a61a0242121941b69041dde9ac017241aa1158f1cbc93fc081b1658e26ca12f7",
+    "docs/Print/Clamp_update.stl": "992079eb136939377bcbed6a9840b4e58adb16e9ed9c7227d85a30150b385c0b",
+    "docs/Print/Clamp_with_base.3mf": "37eac95719dd89e2b43bfb5a9b98f6c28cf8f187ccf1ea82444ad2abf5d88bcc",
+    "docs/Print/Clamp_with_base.stl": "6e985c5aafbb35fd0244c94b0acca356e580894e33a8a506eec7e0480d66ad91",
+    "docs/Print/Fork_trial.3mf": "70a0c3834d906b2d74f63a2a6b6bbeadfd4ed6ef293255157ec4f56a16d3b74f",
+    "docs/Print/Fork_trial.stl": "312dcb9e5d1339828d830941fe3f6d878a037aa484965ac3e0e371f98eb89336",
+    "docs/Print/Harness.3mf": "0fbdd9b10417cacb787146f6652bb95dff15cab1fcb4a198a85665eb11e5864f",
+    "docs/Print/Harness.stl": "fa56327888fff1ac672dbc60534d9757639098138282f41ad76c20b906dcb05f",
+    "docs/Print/Hold_pair.3mf": "dbf5617ab2ea5519015ead80dac883d0f02142d9bb717f365254d55ae1d4e9ed",
+    "docs/Print/Hold_pair.stl": "db26993124dc171e667065d29320717a57169b9f7f13167e5dc0272386636710",
+    "docs/Print/Hold_trial.3mf": "8ed2e2d625d9fd70a1fa9d01f06bc96e4c637b359280ba6bccd8d9a089eca3c5",
+    "docs/Print/Hold_trial.stl": "2a90041c31caf22079e346ad4564d7e74a40461e994ed51b5f6c5d80e52e8c0d",
+    "docs/Print/Loom_kit.3mf": "663df63fc76328a3d2df4ce6ce2bc0eea861fdd7ee9b59133f36b3632e23c81c",
+    "docs/Print/Loom_kit.stl": "d6c651455f98c282e94628e8d5f0c62785022afbf1f8b6cd084460ebbf7a6afc",
+    "docs/Print/Mount.3mf": "b9589609000036eb219a668d44250970494b7b06b0219a5187b01f9742d83091",
+    "docs/Print/Mount.stl": "309b7e8edb673393f4a1661d5de2c367f9b03a175f1a818e3ec7c4faf65bdbbf",
+    "docs/Print/Pull_cut.3mf": "3d60490d075cf64780a28cb8014f3ec228387bc80866465d5d0974e2e997cd48",
+    "docs/Print/Pull_cut.stl": "82a9ae98361a2ad6f128237712bea45934ce9f1f3410a179717ac67a91af7c8e",
+    "docs/Print/Pull_set.3mf": "a258df0903f75bdf769776fc1560c57afccacfe2a19e3a7198ecfd91057b0cc3",
+    "docs/Print/Pull_set.stl": "859a82fd8717882c88f80b0808bfd6ae36c4ff4eb29c7c321cba35c747ef95e5",
+    "docs/Print/Retrofit.3mf": "867e4bed358348016cc8dee3bd7b960c5570c80387af9ad72047cfeb9b808be9",
+    "docs/Print/Retrofit.stl": "b5d87372d3342b1cb39ce6bac21044c16180ee8cf0d960cd297d43b37b68fd62",
+    "docs/Print/Spring_upgrade.3mf": "850a56b286e3fe31dc8062f566df9c3ad65d3434acb8cd17f74b4b6c5ee99634",
+    "docs/Print/Spring_upgrade.stl": "7562bdb35cf166ab627593de5f21f1c09e37fff96090143148dcce77348652eb",
+    "docs/Print/Tape.3mf": "6cad74f2c1e0da24bc92f5b51513ff616548bb4a87da0d2900aefe79cb84a890",
+    "docs/Print/Tape.stl": "9bd2f8e6672cf5111cf95909d6e1cdaad2152dea961f09e02e8b1cc5464ece16",
+    "docs/Print/Tape_cut.3mf": "db51dba3d8f8e26230293e862b2a465451e0b4697a41849051a8fc4278297012",
+    "docs/Print/Tape_cut.stl": "b40399e88fc6aacb82e994f9f8cd315062948d9ae5e1bcc2c2c4806e5c0502a6",
+    "docs/Print/Tape_park.3mf": "8c978435ac6b0f17676b2c517a56b8fcb7d033bc4e929ea417b35346a5a5a1ed",
+    "docs/Print/Tape_park.stl": "7f679945e653de8138eb42697934cc75ae41abe40a30d47799f7638a45f169fb",
+    "docs/Print/Tape_set.3mf": "25ff210b36089b7179e112feb0266f426a942ef224307c2169b08461cb81ccd2",
+    "docs/Print/Tape_set.stl": "5fe7c6469758bf9dd03f5571565d0ef20f6ea2efd8e78c2f31b3f41aa025bb83",
+    "docs/Print/Turn_set.3mf": "d83e90bd3be3940618e52b157242da1a36daf0ac89cc32e1fd3c636aec676920",
+    "docs/Print/Turn_set.stl": "b9ee4e7df246b9afbbdb969c7d05d69634057fca9f34a71acf329787a1957f53",
+    "docs/Print/Turn_trial.3mf": "9e20cf2f3db0063969ef0ab7d4e9a58d3d6f3602a40b7e4148988d5f615ebc8f",
+    "docs/Print/Turn_trial.stl": "954cddfa2f60cf8b08e5759e23e068b8f249955002794706cc34a54ece9952d9",
+    "docs/index.html": "21dde29ab831fd657512ad039b9a6b381b7322dff78c3dd58823eebcd82e3e92"
+  }
+}
