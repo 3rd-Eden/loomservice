@@ -69,7 +69,10 @@ h1 em{font-style:normal;color:var(--hot);background:linear-gradient(103deg,#ff46
 .rail span{color:var(--hot)}
 .rail a:hover b{color:#7cbdff}
 .flow,.first,.next{display:grid;grid-template-columns:38% 1fr;gap:6%;align-items:center;padding-block:clamp(64px,7vw,116px)}
-.flow{padding-bottom:50px}
+.flow{position:relative;padding-bottom:50px}
+/* Keep both shared links at the start of the diagram, even after the browser restores the fragment. */
+.route-start{position:absolute;inset:0 auto auto 0;width:1px;height:1px;pointer-events:none}
+#plates,#guides{scroll-margin-top:94px}
 .story h2,.first h2,.next h2,.collection>.eyebrow+h2{margin:18px 0}
 .story>p,.first p,.collection>.eyebrow+h2+p{font-size:18px;max-width:46ch}
 .paths{margin:26px 0 16px}
@@ -77,8 +80,8 @@ h1 em{font-style:normal;color:var(--hot);background:linear-gradient(103deg,#ff46
 .paths a:last-child{border-bottom:1px solid var(--line)}
 .paths strong{font-weight:600}
 .paths a span:last-child{margin-left:auto;color:var(--sub)}
-.paths #upper:is(:hover,[aria-current=true]){color:var(--hot)}
-.paths #lower:is(:hover,[aria-current=true]){color:var(--blue)}
+.paths a[href="#upper"]:is(:hover,[aria-current=true]){color:var(--hot)}
+.paths a[href="#lower"]:is(:hover,[aria-current=true]){color:var(--blue)}
 .pair-line,.four-line{display:inline-block;width:28px;height:7px;background:repeating-linear-gradient(var(--hot) 0 2px,transparent 2px 5px)}
 .four-line{height:14px;background:repeating-linear-gradient(var(--blue) 0 2px,transparent 2px 4px)}
 .text-link{font-weight:600}

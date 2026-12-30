@@ -94,7 +94,7 @@ function trace(branch) {
   const setup = document.getElementById('setup');
   setup.dataset.route = active ? branch : 'all';
   for (const path of setup.querySelectorAll('.paths a')) {
-    path.setAttribute('aria-current', String(path.id === branch));
+    path.setAttribute('aria-current', String(path.hash === '#' + branch));
   }
   for (const [index, note] of setup.querySelectorAll('.trace-note p').entries()) {
     note.hidden = index !== (active ? (branch === 'upper' ? 1 : 2) : 0);
